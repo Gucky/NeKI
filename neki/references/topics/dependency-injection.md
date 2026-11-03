@@ -4,8 +4,8 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** Dependency injection, test seams, service composition, and dependency management.
 
-- Last collected: `2026-10-22T14:54:11Z`
-- Indexed links shown: **199**
+- Last collected: `2026-11-03T16:26:50Z`
+- Indexed links shown: **201**
 
 ## Direct-source reading
 
@@ -309,6 +309,12 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [Factory](https://go.peterfriese.dev/factory-issue-107?s=web&t=ext) — Not only Swift · Issue 107 — Article · Topics: Dependency Injection · Swift · SwiftUI
+  **Published:** `2026-10-22`
+  **NeKI brief:** Factory is a Swift dependency-injection container using property wrappers and scoped registrations for SwiftUI and UIKit. Use it when dependency overrides must be concise in previews and tests, while keeping registration ownership visible.
+- [Resolver](https://go.peterfriese.dev/resolver-issue-107?s=web&t=ext) — Not only Swift · Issue 107 — Article · Topics: Dependency Injection · Swift
+  **Published:** `2026-10-22`
+  **NeKI brief:** This source repository covers Resolver's dependency-injection approach and its deprecated status. It gives iOS and Swift developers a concrete starting point to assess the workflow, implementation boundaries, operational trade-offs, and project fit before adopting it.
 - [Testing Async Code in Swift: Stop Using Task.yield() in Your Tests](https://www.nsvasilev.com/posts/testing-swift-tasks-with-itaskfactory) — Those Who Swift · Issue 288 — Article · Topics: Concurrency · Dependency Injection · Testing
   **Published:** `2026-10-14T20:03:48.235Z`
   **NeKI brief:** Injects an ITaskFactory so tests can await unstructured tasks started by synchronous lifecycle APIs. Explains why yield and callback expectations can race, and limits the approach to work whose completion the factory can observe.

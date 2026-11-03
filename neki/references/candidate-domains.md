@@ -2,7 +2,7 @@
 
 Frequently linked domains from the selected newsletters. Frequency is only a discovery signal; do not treat this list as a recommendation or quality rating.
 
-- Last collected: `2026-10-22T14:54:11Z`
+- Last collected: `2026-11-03T16:21:49Z`
 
 - `0xced.blogspot.co.at` — 1 collected links
 - `37signals.com` — 1 collected links
@@ -26,7 +26,7 @@ Frequently linked domains from the selected newsletters. Frequency is only a dis
 - `adamwulf.me` — 5 collected links
 - `adapty.io` — 1 collected links
 - `addyo.substack.com` — 1 collected links
-- `adincebic.com` — 5 collected links
+- `adincebic.com` — 6 collected links
 - `adjoe.io` — 1 collected links
 - `adrian.schoenig.me` — 1 collected links
 - `adventure-x.org` — 2 collected links
@@ -37,6 +37,7 @@ Frequently linked domains from the selected newsletters. Frequency is only a dis
 - `ai.google.dev` — 2 collected links
 - `ai.meta.com` — 1 collected links
 - `aideveu2025.sched.com` — 1 collected links
+- `aifundamentals.dev` — 1 collected links
 - `aiiconcreator.com` — 1 collected links
 - `airtable.com` — 2 collected links
 - `aistudio.google.com` — 1 collected links
@@ -52,7 +53,7 @@ Frequently linked domains from the selected newsletters. Frequency is only a dis
 - `alexking.org` — 1 collected links
 - `alexsosn.github.io` — 1 collected links
 - `alisoftware.github.io` — 9 collected links
-- `allenpike.com` — 7 collected links
+- `allenpike.com` — 8 collected links
 - `allthings.how` — 1 collected links
 - `allthingsd.com` — 1 collected links
 - `alt-tab-macos.netlify.app` — 1 collected links
@@ -91,7 +92,7 @@ Frequently linked domains from the selected newsletters. Frequency is only a dis
 - `appetize.io` — 1 collected links
 - `appfigures.com` — 9 collected links
 - `appfollow.io` — 1 collected links
-- `appforce1.net` — 4 collected links
+- `appforce1.net` — 5 collected links
 - `appgrowthacademy.com` — 1 collected links
 - `applaunch.us` — 1 collected links
 - `applaunchmap.com` — 2 collected links
@@ -99,11 +100,12 @@ Frequently linked domains from the selected newsletters. Frequency is only a dis
 - `appleinsider.com` — 7 collected links
 - `appleseed.apple.com` — 1 collected links
 - `appllama.io` — 1 collected links
+- `applore.app` — 1 collected links
 - `applovin.com` — 1 collected links
 - `applypixels.com` — 6 collected links
 - `appmanager.io` — 1 collected links
 - `appps.od.ua` — 2 collected links
-- `apps.apple.com` — 50 collected links
+- `apps.apple.com` — 52 collected links
 - `apps.chbeer.de` — 1 collected links
 - `apps.elgato.com` — 1 collected links
 - `appsplayground.com` — 1 collected links
@@ -116,7 +118,7 @@ Frequently linked domains from the selected newsletters. Frequency is only a dis
 - `arielelkin.github.io` — 1 collected links
 - `arstechnica.com` — 15 collected links
 - `artandscienceofcoding.com` — 2 collected links
-- `artemnovichkov.com` — 16 collected links
+- `artemnovichkov.com` — 17 collected links
 - `artiomgramatin.github.io` — 1 collected links
 - `artsandculture.google.com` — 1 collected links
 - `artsy.github.io` — 8 collected links
@@ -319,7 +321,7 @@ Frequently linked domains from the selected newsletters. Frequency is only a dis
 - `bugfender.com` — 3 collected links
 - `bugs.swift.org` — 6 collected links
 - `build-server-protocol.github.io` — 1 collected links
-- `build.ms` — 3 collected links
+- `build.ms` — 4 collected links
 - `buildersbox.corp-sansan.com` — 1 collected links
 - `buttondown.email` — 3 collected links
 - `byla.lt` — 3 collected links
@@ -360,7 +362,7 @@ Frequently linked domains from the selected newsletters. Frequency is only a dis
 - `chrisbreen.com` — 1 collected links
 - `chrisdownie.net` — 2 collected links
 - `chriseidhof.tumblr.com` — 1 collected links
-- `christianselig.com` — 12 collected links
+- `christianselig.com` — 13 collected links
 - `christiantietze.de` — 13 collected links
 - `chriswu.com` — 6 collected links
 - `ciechanowski.me` — 3 collected links
@@ -432,7 +434,7 @@ Frequently linked domains from the selected newsletters. Frequency is only a dis
 - `create.unity.com` — 1 collected links
 - `creativealgorithms.com` — 1 collected links
 - `crew44.io` — 1 collected links
-- `crunchybagel.com` — 5 collected links
+- `crunchybagel.com` — 6 collected links
 - `css-tricks.com` — 1 collected links
 - `ctosub.com` — 1 collected links
 - `culturedcode.com` — 2 collected links
@@ -444,7 +446,7 @@ Frequently linked domains from the selected newsletters. Frequency is only a dis
 - `danicat.dev` — 1 collected links
 - `daniel.haxx.se` — 1 collected links
 - `danielgauthier.me` — 2 collected links
-- `danielsaidi.com` — 42 collected links
+- `danielsaidi.com` — 43 collected links
 - `danieltull.co.uk` — 3 collected links
 - `danijelavrzan.com` — 1 collected links
 - `daringfireball.net` — 36 collected links
@@ -507,6 +509,7 @@ Frequently linked domains from the selected newsletters. Frequency is only a dis
 - `dimsumthinking.com` — 3 collected links
 - `discord.com` — 1 collected links
 - `discuss.circleci.com` — 1 collected links
+- `diskfox.app` — 1 collected links
 - `disneyanimation.com` — 1 collected links
 - `displaybuddy.app` — 1 collected links
 - `divyaravidev.substack.com` — 2 collected links
@@ -545,6 +548,7 @@ Frequently linked domains from the selected newsletters. Frequency is only a dis
 - `duan.ca` — 1 collected links
 - `dubdub.fitness` — 1 collected links
 - `durdn.com` — 1 collected links
+- `dxn.studio` — 1 collected links
 - `dynal.ai` — 1 collected links
 - `ebelinski.com` — 1 collected links
 - `eclecticlight.co` — 4 collected links
@@ -558,7 +562,7 @@ Frequently linked domains from the selected newsletters. Frequency is only a dis
 - `emilkowal.ski` — 1 collected links
 - `emptytheory.com` — 1 collected links
 - `emredegirmenci.substack.com` — 3 collected links
-- `en.kou-works.jp` — 2 collected links
+- `en.kou-works.jp` — 3 collected links
 - `en.wikipedia.org` — 48 collected links
 - `en.zhgchg.li` — 1 collected links
 - `endel.io` — 1 collected links
@@ -580,6 +584,7 @@ Frequently linked domains from the selected newsletters. Frequency is only a dis
 - `events.linuxfoundation.org` — 1 collected links
 - `everymove.theresumator.com` — 1 collected links
 - `evilmartians.com` — 1 collected links
+- `exploreswiftui.com` — 2 collected links
 - `exyte.com` — 1 collected links
 - `ezscreenshots.com` — 1 collected links
 - `fabernovel.github.io` — 1 collected links
@@ -588,7 +593,8 @@ Frequently linked domains from the selected newsletters. Frequency is only a dis
 - `fabric.io` — 5 collected links
 - `fancypixel.github.io` — 1 collected links
 - `faq.sealedabstract.com` — 1 collected links
-- `fatbobman.com` — 89 collected links
+- `farol.sh` — 1 collected links
+- `fatbobman.com` — 91 collected links
 - `fatbobman.medium.com` — 1 collected links
 - `fbernutz.github.io` — 1 collected links
 - `featherless.design` — 1 collected links
@@ -620,7 +626,7 @@ Frequently linked domains from the selected newsletters. Frequency is only a dis
 - `flyingmeat.com` — 2 collected links
 - `fnf.dev` — 1 collected links
 - `forums.developer.apple.com` — 3 collected links
-- `forums.swift.org` — 106 collected links
+- `forums.swift.org` — 107 collected links
 - `fosdem.org` — 3 collected links
 - `fractal-dev.com` — 1 collected links
 - `frafra077.github.io` — 1 collected links
@@ -664,7 +670,7 @@ Frequently linked domains from the selected newsletters. Frequency is only a dis
 - `git-scm.com` — 1 collected links
 - `gitbook.swiftgg.team` — 1 collected links
 - `github.blog` — 45 collected links
-- `github.com` — 1879 collected links
+- `github.com` — 1887 collected links
 - `github.github.com` — 1 collected links
 - `gizmodo.com` — 2 collected links
 - `gjinprelvukaj.github.io` — 1 collected links
@@ -676,7 +682,7 @@ Frequently linked domains from the selected newsletters. Frequency is only a dis
 - `go.clerk.com` — 1 collected links
 - `go.macstadium.com` — 1 collected links
 - `go.mobileatscale.com` — 1 collected links
-- `go.peterfriese.dev` — 79 collected links
+- `go.peterfriese.dev` — 98 collected links
 - `go.posthog.com` — 7 collected links
 - `go.thoughtleaders.io` — 2 collected links
 - `godotengine.org` — 1 collected links
@@ -715,7 +721,7 @@ Frequently linked domains from the selected newsletters. Frequency is only a dis
 - `heckj.github.io` — 1 collected links
 - `heidiroizen.tumblr.com` — 1 collected links
 - `hellosystem.github.io` — 1 collected links
-- `helm-app.com` — 9 collected links
+- `helm-app.com` — 10 collected links
 - `help.apple.com` — 4 collected links
 - `help.github.com` — 2 collected links
 - `hemi.dev` — 1 collected links
@@ -750,6 +756,7 @@ Frequently linked domains from the selected newsletters. Frequency is only a dis
 - `ignorethecode.net` — 16 collected links
 - `ijoshsmith.com` — 1 collected links
 - `ikennd.ac` — 2 collected links
+- `iknowmymac.com` — 1 collected links
 - `imadethis.app` — 1 collected links
 - `imageoptim.com` — 1 collected links
 - `images.apple.com` — 1 collected links
@@ -846,6 +853,7 @@ Frequently linked domains from the selected newsletters. Frequency is only a dis
 - `junebash.bearblog.dev` — 1 collected links
 - `juniperphoton.substack.com` — 4 collected links
 - `jury.me` — 1 collected links
+- `justcopy.app` — 1 collected links
 - `justgetflux.com` — 1 collected links
 - `justin.poehnelt.com` — 1 collected links
 - `justin.searls.co` — 1 collected links
@@ -854,7 +862,7 @@ Frequently linked domains from the selected newsletters. Frequency is only a dis
 - `kankoda.com` — 2 collected links
 - `kapeli.com` — 3 collected links
 - `karbon.agency` — 1 collected links
-- `kean.blog` — 10 collected links
+- `kean.blog` — 12 collected links
 - `kean.github.io` — 5 collected links
 - `kearwood.com` — 1 collected links
 - `keepitshot.com` — 1 collected links
@@ -883,13 +891,13 @@ Frequently linked domains from the selected newsletters. Frequency is only a dis
 - `kylebashour.com` — 2 collected links
 - `kylebrowning.com` — 6 collected links
 - `kyleye.top` — 2 collected links
-- `l.fatbobman.com` — 161 collected links
+- `l.fatbobman.com` — 180 collected links
 - `l10ngenie.com` — 1 collected links
 - `label.live` — 1 collected links
 - `labs.sentinelone.com` — 1 collected links
 - `labs.toybird.com` — 1 collected links
 - `lanyrd.com` — 2 collected links
-- `lapcatsoftware.com` — 18 collected links
+- `lapcatsoftware.com` — 19 collected links
 - `lascorbe.com` — 3 collected links
 - `latitude.so` — 1 collected links
 - `launchbuddy.app` — 1 collected links
@@ -920,7 +928,7 @@ Frequently linked domains from the selected newsletters. Frequency is only a dis
 - `littlebigdetails.com` — 2 collected links
 - `littlebitesofcocoa.com` — 16 collected links
 - `littlebitesofcocoa.tumblr.com` — 1 collected links
-- `livsycode.com` — 68 collected links
+- `livsycode.com` — 69 collected links
 - `llvm.org` — 3 collected links
 - `lmnt.me` — 5 collected links
 - `localizapp.dimitrigiani.com` — 1 collected links
@@ -1035,7 +1043,7 @@ Frequently linked domains from the selected newsletters. Frequency is only a dis
 - `mireabot.substack.com` — 1 collected links
 - `mistral.ai` — 1 collected links
 - `mixpanel.com` — 1 collected links
-- `mjtsai.com` — 43 collected links
+- `mjtsai.com` — 48 collected links
 - `ml-explore.github.io` — 1 collected links
 - `mneorr.github.io` — 1 collected links
 - `mng.bz` — 1 collected links
@@ -1083,12 +1091,13 @@ Frequently linked domains from the selected newsletters. Frequency is only a dis
 - `news.ycombinator.com` — 1 collected links
 - `newsletter.mobileengineer.io` — 2 collected links
 - `newsletter.pragmaticengineer.com` — 4 collected links
+- `nextreset.ai` — 1 collected links
 - `nfarina.com` — 3 collected links
 - `nicemohawk.com` — 1 collected links
 - `nick.zoic.org` — 1 collected links
 - `nickharris.wordpress.com` — 1 collected links
 - `nightingaledvs.com` — 1 collected links
-- `nilcoalescing.com` — 164 collected links
+- `nilcoalescing.com` — 168 collected links
 - `nilsou.com` — 1 collected links
 - `nixzhu.dev` — 1 collected links
 - `noahgilmore.com` — 6 collected links
@@ -1127,6 +1136,7 @@ Frequently linked domains from the selected newsletters. Frequency is only a dis
 - `open.substack.com` — 6 collected links
 - `openai.com` — 1 collected links
 - `openclick.sh` — 1 collected links
+- `openhistory.sh` — 1 collected links
 - `openradar.appspot.com` — 3 collected links
 - `opensource.apple.com` — 1 collected links
 - `openswiftuiproject.org` — 1 collected links
@@ -1149,6 +1159,7 @@ Frequently linked domains from the selected newsletters. Frequency is only a dis
 - `pacebar.app` — 1 collected links
 - `paddle.com` — 1 collected links
 - `padraig.org` — 2 collected links
+- `palettewright.com` — 1 collected links
 - `panic.com` — 3 collected links
 - `papereditor.app` — 2 collected links
 - `parall.ax` — 1 collected links
@@ -1165,6 +1176,7 @@ Frequently linked domains from the selected newsletters. Frequency is only a dis
 - `pcalc.com` — 1 collected links
 - `pempek.net` — 1 collected links
 - `penguinlovesmusic.de` — 1 collected links
+- `pepicrft.me` — 2 collected links
 - `peps.python.org` — 1 collected links
 - `peterfriese.dev` — 18 collected links
 - `peterfriese.github.io` — 1 collected links
@@ -1187,8 +1199,10 @@ Frequently linked domains from the selected newsletters. Frequency is only a dis
 - `plausible.coop` — 1 collected links
 - `play.date` — 1 collected links
 - `plus.google.com` — 1 collected links
+- `pockity.app` — 1 collected links
 - `podcast.going-indie.com` — 2 collected links
 - `podcasts.apple.com` — 2 collected links
+- `pointandyap.com` — 1 collected links
 - `pol.link` — 2 collected links
 - `porkbun.com` — 3 collected links
 - `possiblemobile.com` — 1 collected links
@@ -1228,6 +1242,7 @@ Frequently linked domains from the selected newsletters. Frequency is only a dis
 - `radex.io` — 6 collected links
 - `raisedbeaches.com` — 1 collected links
 - `raizlabs.theresumator.com` — 1 collected links
+- `ramback.app` — 1 collected links
 - `rambo.codes` — 10 collected links
 - `randsinrepose.com` — 1 collected links
 - `rant.monkeydom.de` — 2 collected links
@@ -1270,7 +1285,7 @@ Frequently linked domains from the selected newsletters. Frequency is only a dis
 - `robots.thoughtbot.com` — 3 collected links
 - `rodschmidt.com` — 3 collected links
 - `rogueamoeba.com` — 3 collected links
-- `roland.leth.ro` — 2 collected links
+- `roland.leth.ro` — 6 collected links
 - `rollbar.com` — 1 collected links
 - `roman.pt` — 1 collected links
 - `ronnierocha.dev` — 1 collected links
@@ -1294,6 +1309,7 @@ Frequently linked domains from the selected newsletters. Frequency is only a dis
 - `sagarunagar.com` — 2 collected links
 - `sage.me` — 1 collected links
 - `sahandnayebaziz.org` — 1 collected links
+- `sairamkotha.hashnode.dev` — 1 collected links
 - `sakunlabs.com` — 1 collected links
 - `salari.dev` — 2 collected links
 - `samcurry.net` — 1 collected links
@@ -1302,7 +1318,7 @@ Frequently linked domains from the selected newsletters. Frequency is only a dis
 - `sandofsky.com` — 1 collected links
 - `sapphire-app.tech` — 1 collected links
 - `sarahreichelt.gumroad.com` — 3 collected links
-- `sarunw.com` — 62 collected links
+- `sarunw.com` — 65 collected links
 - `satwiktungala.com` — 1 collected links
 - `scoopland.wpengine.com` — 1 collected links
 - `scottberrevoets.com` — 2 collected links
@@ -1350,9 +1366,9 @@ Frequently linked domains from the selected newsletters. Frequency is only a dis
 - `simonwillison.net` — 7 collected links
 - `simpholders.com` — 1 collected links
 - `sindresorhus.com` — 1 collected links
-- `sixcolors.com` — 10 collected links
+- `sixcolors.com` — 11 collected links
 - `sixtostart.com` — 1 collected links
-- `skarol.dev` — 1 collected links
+- `skarol.dev` — 2 collected links
 - `skills.sh` — 1 collected links
 - `skip.dev` — 2 collected links
 - `skip.tools` — 6 collected links
@@ -1414,6 +1430,7 @@ Frequently linked domains from the selected newsletters. Frequency is only a dis
 - `sudo.isl.co` — 1 collected links
 - `sudrocket.de` — 2 collected links
 - `suelan.github.io` — 1 collected links
+- `sukuji.com` — 1 collected links
 - `summerofcode.withgoogle.com` — 2 collected links
 - `sunsetlakesoftware.com` — 1 collected links
 - `supercmd.sh` — 1 collected links
@@ -1449,6 +1466,7 @@ Frequently linked domains from the selected newsletters. Frequency is only a dis
 - `swiftonserver.com` — 4 collected links
 - `swiftontap.com` — 1 collected links
 - `swiftpackageindex.com` — 1 collected links
+- `swiftpieces.com` — 1 collected links
 - `swiftrockies.com` — 1 collected links
 - `swiftrocks.com` — 22 collected links
 - `swiftsenpai.com` — 11 collected links
@@ -1458,16 +1476,17 @@ Frequently linked domains from the selected newsletters. Frequency is only a dis
 - `swiftunboxed.com` — 2 collected links
 - `swiftunwrap.com` — 3 collected links
 - `swiftweekly.github.io` — 2 collected links
-- `swiftwithmajid.com` — 143 collected links
+- `swiftwithmajid.com` — 144 collected links
 - `swiftyfinch.github.io` — 1 collected links
 - `swiftylaun.ch` — 1 collected links
 - `swiftylion.com` — 1 collected links
 - `swiftzilla.dev` — 1 collected links
+- `syncedge.tech` — 1 collected links
 - `table.studio` — 1 collected links
 - `takingnotes.co` — 1 collected links
 - `talk.objc.io` — 6 collected links
 - `tamulaitis.lt` — 1 collected links
-- `tanaschita.com` — 132 collected links
+- `tanaschita.com` — 134 collected links
 - `tapadoo.com` — 3 collected links
 - `tapfame.com` — 1 collected links
 - `tart.run` — 1 collected links
@@ -1532,6 +1551,7 @@ Frequently linked domains from the selected newsletters. Frequency is only a dis
 - `translatekit.app` — 1 collected links
 - `trelliswm.app` — 1 collected links
 - `trello.com` — 1 collected links
+- `trimymac.com` — 1 collected links
 - `troz.net` — 7 collected links
 - `trufflesecurity.com` — 1 collected links
 - `try.instabug.com` — 1 collected links
@@ -1592,7 +1612,7 @@ Frequently linked domains from the selected newsletters. Frequency is only a dis
 - `web.mit.edu` — 1 collected links
 - `web2wave.com` — 1 collected links
 - `webdesign.tutsplus.com` — 1 collected links
-- `webkit.org` — 5 collected links
+- `webkit.org` — 6 collected links
 - `weblog.rogueamoeba.com` — 8 collected links
 - `weekly.fatbobman.com` — 1 collected links
 - `wendy.sh` — 1 collected links
@@ -1621,6 +1641,7 @@ Frequently linked domains from the selected newsletters. Frequency is only a dis
 - `wwdcnotes.com` — 2 collected links
 - `wwdcnotes.github.io` — 3 collected links
 - `www.404media.co` — 1 collected links
+- `www.abc.net.au` — 1 collected links
 - `www.aboveavalon.com` — 1 collected links
 - `www.acqualia.com` — 1 collected links
 - `www.adobe.com` — 3 collected links
@@ -1655,7 +1676,7 @@ Frequently linked domains from the selected newsletters. Frequency is only a dis
 - `www.atomicbird.com` — 7 collected links
 - `www.attributedstrings.com` — 1 collected links
 - `www.aura-technologies.co` — 1 collected links
-- `www.avanderlee.com` — 99 collected links
+- `www.avanderlee.com` — 100 collected links
 - `www.avclub.com` — 1 collected links
 - `www.basbroek.nl` — 11 collected links
 - `www.bbc.co.uk` — 2 collected links
@@ -1921,7 +1942,7 @@ Frequently linked domains from the selected newsletters. Frequency is only a dis
 - `www.myappconverter.com` — 2 collected links
 - `www.naoenomoto.com` — 1 collected links
 - `www.napkin.ai` — 1 collected links
-- `www.natashatherobot.com` — 8 collected links
+- `www.natashatherobot.com` — 9 collected links
 - `www.nearinfinity.com` — 1 collected links
 - `www.neglectedpotential.com` — 7 collected links
 - `www.neilmacy.co.uk` — 5 collected links
@@ -1999,7 +2020,7 @@ Frequently linked domains from the selected newsletters. Frequency is only a dis
 - `www.runway.team` — 19 collected links
 - `www.russbishop.net` — 12 collected links
 - `www.rwapp.co.uk` — 1 collected links
-- `www.sagarunagar.com` — 37 collected links
+- `www.sagarunagar.com` — 39 collected links
 - `www.scottberrevoets.com` — 9 collected links
 - `www.screencastsonline.com` — 1 collected links
 - `www.sealiesoftware.com` — 1 collected links
@@ -2033,11 +2054,11 @@ Frequently linked domains from the selected newsletters. Frequency is only a dis
 - `www.swiftable.co` — 1 collected links
 - `www.swiftbharat.org` — 1 collected links
 - `www.swiftbyrahul.com` — 1 collected links
-- `www.swiftbysundell.com` — 84 collected links
+- `www.swiftbysundell.com` — 86 collected links
 - `www.swiftcommunitypodcast.org` — 1 collected links
 - `www.swiftdevjournal.com` — 4 collected links
 - `www.swiftdifferently.com` — 15 collected links
-- `www.swiftjectivec.com` — 66 collected links
+- `www.swiftjectivec.com` — 67 collected links
 - `www.swifttoolkit.dev` — 1 collected links
 - `www.swiftuifieldguide.com` — 2 collected links
 - `www.swiftux.app` — 1 collected links
@@ -2123,7 +2144,7 @@ Frequently linked domains from the selected newsletters. Frequency is only a dis
 - `www.xgrid.co` — 1 collected links
 - `www.xmcgraw.com` — 2 collected links
 - `www.xs-labs.com` — 1 collected links
-- `www.youtube.com` — 355 collected links
+- `www.youtube.com` — 356 collected links
 - `www.zamiang.com` — 1 collected links
 - `www.zdnet.com` — 1 collected links
 - `www.zendesk.com` — 2 collected links
@@ -2150,6 +2171,7 @@ Frequently linked domains from the selected newsletters. Frequency is only a dis
 - `zeezide.com` — 1 collected links
 - `zenangst.github.io` — 1 collected links
 - `zenn.dev` — 2 collected links
+- `zeptap.com` — 1 collected links
 - `zh.wikipedia.org` — 1 collected links
 - `zhuk.fi` — 2 collected links
 - `zottmann.org` — 1 collected links

@@ -4,11 +4,17 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** Git, command-line work, debugging, automation, and practical developer workflows.
 
-- Last collected: `2026-10-22T15:00:02Z`
-- Indexed links shown: **2567**
+- Last collected: `2026-11-03T16:26:50Z`
+- Indexed links shown: **2609**
 
 ## Direct-source reading
 
+- [Agent hooks in Claude Code, Cursor, and Codex explained](https://www.avanderlee.com/ai-development/agent-hooks-claude-code-cursor-codex) — Antoine van der Lee articles · article catalogue
+  **Published:** `2026-11-02`
+  **NeKI brief:** Explains event-driven agent hooks through a build-output filtering example and compares configuration across three coding tools. Discusses when scripts can block actions, how failure behavior and timeouts matter, and why recurring stop hooks need limits.
+- [How the Xcode 27 MCP can lead to higher token costs when navigating the Simulator](https://www.avanderlee.com/ai-development/xcode-mcp-simulator-token-costs) — Antoine van der Lee articles · article catalogue
+  **Published:** `2026-10-26`
+  **NeKI brief:** Compares Simulator accessibility output from Xcode’s MCP and RocketSim’s CLI, separating payload size from tool-call count and execution time. Explains the scripted benchmark’s limits and how compact hierarchies can reduce agent context consumption during navigation.
 - [Agentic iOS Development with RocketSim and RocketTrace](https://www.avanderlee.com/ai-development/agentic-ios-development-rocketsim-rockettrace) — Antoine van der Lee articles · article catalogue
   **Published:** `2026-10-12T15:51:12+00:00`
   **NeKI brief:** Shows four agent workflows combining simulator interaction, accessibility audits, analytics, screenshot tooling, and performance traces. Emphasizes reviewing evidence before edits and records cases where incomplete attribution or missing post-change measurements leave performance conclusions open.
@@ -126,6 +132,144 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [Run Multiple Claude Code Agents on the Same Xcode Project](https://l.fatbobman.com/w0160-7) — Fatbobman’s Swift Weekly · Issue 160 — Article · Topics: AI Development · Developer Tools · Testing · Xcode
+  **Published:** `2026-11-02T12:03:05.007Z`
+  **NeKI brief:** Demonstrates parallel coding agents silently overwriting each other’s app on a shared simulator despite separate worktrees. Uses stamped build numbers to expose the collision, then isolates simulator UDIDs and DerivedData per session.
+- [SwiftyDMG: A Native SwiftUI App for Creating DMG Images](https://l.fatbobman.com/w0160-9) — Fatbobman’s Swift Weekly · Issue 160 — Article · Topics: App Distribution & Store Operations · Developer Tools · macOS & AppKit · SwiftUI
+  **Published:** `2026-11-02T12:03:05.007Z`
+  **NeKI brief:** Provides a SwiftUI disk-image packaging workspace with draggable Finder layout, custom artwork, and detailed build logs. The repository explains Finder services and the packaging libraries, while separating current features from planned signing and reusable presets.
+- [PreviewMD: Quick Look and Markdown Reader for macOS](https://l.fatbobman.com/w0160-10) — Fatbobman’s Swift Weekly · Issue 160 — Article · Topics: Developer Tools · macOS & AppKit
+  **Published:** `2026-11-02T12:03:05.007Z`
+  **NeKI brief:** Combines native macOS document handling and Quick Look with a bundled offline Markdown renderer. The repository describes source/preview synchronization, local export workflows, test commands, and the boundary between Swift system integration and web presentation.
+- [szt: An Ultra-Fast Disk Usage Analyzer Written in Swift](https://l.fatbobman.com/w0160-11) — Fatbobman’s Swift Weekly · Issue 160 — Article · Topics: Developer Tools · Performance · Swift · Systems Programming
+  **Published:** `2026-11-02T12:03:05.007Z`
+  **NeKI brief:** Explains a Swift disk-usage scanner that batches filesystem metadata reads and distributes directory work across limited threads. Documents physical versus apparent size, hard-link and cloud-file handling, and a size-ranked tree constrained to the terminal.
+- [Nuke](https://github.com/kean/Nuke) — iOS Dev Weekly · Issue 774 — Source repository · Topics: Apple Platform Ecosystem · Developer Tools · Graphics, Media & Games
+  **Published:** `30th October 2026`
+  **NeKI brief:** Nuke provides image loading, caching, processing, and prefetching for Apple platforms, with UIKit and SwiftUI integrations. Use it when remote-image behavior needs explicit cache policy, progressive rendering, or processing pipelines beyond a minimal loader.
+- [open-source OnboardingKit](https://github.com/danielsaidi/OnboardingKit) — iOS Dev Weekly · Issue 774 — Source repository · Topics: Developer Community & Business · Developer Tools · Swift Package Manager
+  **Published:** `30th October 2026`
+  **NeKI brief:** Records the original OnboardingKit repository’s move to a commercial successor and its permanent public-archive status. Useful when identifying the maintenance boundary of older integrations and distinguishing the archived project from the actively developed SDK.
+- [Simulator Broker](https://github.com/fiveonecode/simulator-broker) — iOS Dev Tools · iOS Dev Tools: Simulator Broker, SwiftPieces, Appstead — Source repository · Topics: AI Development · CI/CD & Automation · Developer Tools · Xcode
+  **Published:** `2026-10-29T17:30:48.266Z`
+  **NeKI brief:** Coordinates shared iOS Simulators through purpose-based aliases and leases managed by one local broker. Documents readiness checks, device reset policies and CLI workflows, useful when parallel human, agent and CI sessions otherwise compete for simulator state.
+- [SwiftPieces](https://swiftpieces.com/) — iOS Dev Tools · iOS Dev Tools: Simulator Broker, SwiftPieces, Appstead — Article · Topics: AI Development · Developer Tools · SwiftUI
+  **Published:** `2026-10-29T17:30:48.266Z`
+  **NeKI brief:** Catalogues self-contained SwiftUI components that can be copied or installed through a CLI or MCP registry. Explains platform baselines and Liquid Glass fallbacks while separating the free component collection from paid screens, flows and app templates.
+- [Appstead](https://apps.apple.com/us/app/appstead-app-sales-dashboard/id6781631782) — iOS Dev Tools · iOS Dev Tools: Simulator Broker, SwiftPieces, Appstead — Article · Topics: App Distribution & Store Operations · Developer Community & Business · Developer Tools
+  **Published:** `2026-10-29T17:30:48.266Z`
+  **NeKI brief:** Describes an App Store business dashboard that connects directly with App Store Connect API credentials. Isolated workspaces, review translation, exports and proceeds trends make it a lead for monitoring independent apps or keeping client portfolios separate.
+- [NextReset](https://nextreset.ai/) — iOS Dev Tools · iOS Dev Tools: Simulator Broker, SwiftPieces, Appstead — Article · Topics: AI Development · Developer Tools
+  **Published:** `2026-10-29T17:30:48.266Z`
+  **NeKI brief:** Combines a source-linked Codex reset history with an allowance countdown and an explicitly experimental forecast. Distinguishes automatic resets from credits that require redemption, making the tool’s evidence and coverage limits visible alongside its timing utilities.
+- [Ramback](https://ramback.app/) — iOS Dev Tools · iOS Dev Tools: Simulator Broker, SwiftPieces, Appstead — Article · Topics: AI Development · Developer Tools · macOS & AppKit · Performance
+  **Published:** `2026-10-29T17:30:48.266Z`
+  **NeKI brief:** Groups simulators, containers, daemons and dev servers by their originating tool or agent, then stops them through native commands. Documents protected databases, builds and pins plus CLI/MCP access, useful for assessing cleanup of abandoned development processes.
+- [OpenHistory](https://openhistory.sh/) — iOS Dev Tools · iOS Dev Tools: Simulator Broker, SwiftPieces, Appstead — Article · Topics: AI Development · Developer Tools · macOS & AppKit · Security & Privacy
+  **Published:** `2026-10-29T17:30:48.266Z`
+  **NeKI brief:** Turns permitted macOS activity context into a local work timeline that agents can query through an authenticated MCP server. Explains capture exclusions, optional model providers and a redacted read-only agent view, useful for evaluating personal work-history tooling.
+- [DiskFox](https://diskfox.app/) — iOS Dev Tools · iOS Dev Tools: Simulator Broker, SwiftPieces, Appstead — Article · Topics: Developer Tools · macOS & AppKit · Performance
+  **Published:** `2026-10-29T17:30:48.266Z`
+  **NeKI brief:** Investigates disk growth by comparing storage scans, separating measured changes from inferred causes and recording reviewed cleanup actions. Explains local processing and regrowth monitoring, useful when large Xcode or simulator data needs evidence before removal.
+- [TrimyMac](https://trimymac.com/) — iOS Dev Tools · iOS Dev Tools: Simulator Broker, SwiftPieces, Appstead — Article · Topics: Developer Tools · macOS & AppKit · Performance
+  **Published:** `2026-10-29T17:30:48.266Z`
+  **NeKI brief:** Describes a Mac cleanup workflow covering Xcode artifacts, package caches and duplicate files. Groups candidates for review and uses a recoverable holding area; its documented scan categories and free cleanup cap help assess fit before installing.
+- [My Claude Skills Setup Was Getting Out of Control...](https://www.natashatherobot.com/p/claude-skills-plugins-setup) — Those Who Swift · Issue 290 — Article · Topics: AI Development · Developer Tools
+  **Published:** `2026-10-28T21:31:01.553Z`
+  **NeKI brief:** Describes keeping external skills in a visible folder, auditing overlaps and contradictions, and updating selected trusted repositories. Useful for reducing duplicated agent context while retaining explicit control over configuration changes.
+- [When Apps Are No Longer Tied to a Specific Operating System](https://fatbobman.com/en/weekly/issue-159) — Those Who Swift · Issue 290 — Article · Topics: AI Development · Apple Platform Ecosystem · Cross-Platform & Web · Developer Tools
+  **Published:** `2026-10-28T21:31:01.553Z`
+  **NeKI brief:** Examines compatibility layers, simulator apps in independent Mac windows, and virtualized Android integration as different routes across platform boundaries. Curated reading also covers audio concurrency, hosting-view lifecycle investigations, and measuring agent context overhead.
+- [What Bazel Thinks Has Changed](https://adincebic.com/2026/10/25/what-bazel-thinks-has-changed.html) — Those Who Swift · Issue 290 — Article · Topics: CI/CD & Automation · Developer Tools
+  **Published:** `2026-10-28T21:31:01.553Z`
+  **NeKI brief:** Shows how to inspect Bazel server-log DiffAwareness entries with ripgrep to diagnose unexpected rebuilds. Separates files detected as changed from actions actually rerun, and notes the per-event limit on listed paths.
+- [Xcode Projects for the Command Line and Coding Agents](https://artemnovichkov.com/blog/xcode-projects-for-the-command-line-and-coding-agents) — Those Who Swift · Issue 290 — Article · Topics: AI Development · Developer Tools · Xcode
+  **Published:** `2026-10-28T21:31:01.553Z`
+  **NeKI brief:** Demonstrates Apple's xcodeproj and xcprojformatter command-line tools for JSON-format projects, covering targets, synchronized groups, packages, build settings, and xcconfig files. Distinguishes raw project values from resolved settings and warns about the CocoaPods command-name collision.
+- [Xcode Projects for the Command Line and Coding Agents](https://artemnovichkov.com/blog/xcode-projects-for-the-command-line-and-coding-agents?ref=ioscodereview.com) — iOS Code Review · Issue 93 — Article · Topics: AI Development · Developer Tools · Xcode
+  **Published:** `2026-10-28T16:42:00.000Z`
+  **NeKI brief:** Demonstrates Apple's xcodeproj and xcprojformatter command-line tools for JSON-format projects, covering targets, synchronized groups, packages, build settings, and xcconfig files. Distinguishes raw project values from resolved settings and warns about the CocoaPods command-name collision.
+- [Swift Weekly #159](https://fatbobman.com/en/weekly/issue-159?ref=ioscodereview.com) — iOS Code Review · Issue 93 — Article · Topics: AI Development · Apple Platform Ecosystem · Cross-Platform & Web · Developer Tools
+  **Published:** `2026-10-28T16:42:00.000Z`
+  **NeKI brief:** Examines compatibility layers, simulator apps in independent Mac windows, and virtualized Android integration as different routes across platform boundaries. Curated reading also covers audio concurrency, hosting-view lifecycle investigations, and measuring agent context overhead.
+- [Xcode 27 MCP: higher token costs when navigating the Simulator](https://go.peterfriese.dev/ai-xcode-27-mcp-simulator-token-costs?s=web&t=ext) — Not only Swift · Issue 108 — Article · Topics: AI Development · Developer Tools · Xcode
+  **Published:** `2026-10-28`
+  **NeKI brief:** Compares Simulator accessibility output from Xcode’s MCP and RocketSim’s CLI, separating payload size from tool-call count and execution time. Explains the scripted benchmark’s limits and how compact hierarchies can reduce agent context consumption during navigation.
+- [Tokens to Deploy: Agent Skills are Great but CLIs are Better](https://go.peterfriese.dev/ai-tokens-to-deploy-skills-vs-clis?s=web&t=ext) — Not only Swift · Issue 108 — Article · Topics: AI Development · CI/CD & Automation · Developer Tools
+  **Published:** `2026-10-28`
+  **NeKI brief:** Compares token use and deployment correctness across CLI, skill, MCP, and unguided agent workflows for Cloud Run. Shows why a successful HTTP response can hide missing environment configuration, and argues for reproducible CLI-backed automation.
+- [Inside Android Skills - Built for deprecation](https://go.peterfriese.dev/ai-inside-android-skills-built-for-deprecation?s=web&t=ext) — Not only Swift · Issue 108 — Article · Topics: AI Development · Cross-Platform & Web · Developer Tools
+  **Published:** `2026-10-28`
+  **NeKI brief:** Explains why Android’s official skills target measured model knowledge gaps rather than basic programming. Describes evaluation with documentation access, token overhead, model-release retesting, and retiring skills when their knowledge becomes redundant.
+- [How to write an AGENTS.md that coding agents actually follow](https://aifundamentals.dev/articles/how-to-write-agents-md) — SwiftLee Weekly · Issue 347 — Article · Topics: AI Development · Code Quality · Developer Tools
+  **Published:** `2026-10-27T15:03:04.000Z`
+  **NeKI brief:** Explains keeping AGENTS.md focused on commands, hidden project decisions, and verification criteria while moving occasional detail into references. Compares shared instruction files and Claude imports, and recommends deterministic hooks for rules that must hold.
+- [AcceptedSE-0550@instrumentation attribute for functions](https://github.com/apple/swift-evolution/blob/main/proposals/0550-nosanitize-attribute.md) — SwiftLee Weekly · Issue 347 — Source repository · Topics: Developer Tools · Performance · Swift · Systems Programming
+  **Published:** `2026-10-27T15:03:04.000Z`
+  **NeKI brief:** Defines @instrumentation(disable:) for selectively disabling sanitizer or coverage instrumentation, with reset behavior for nested closures. Introduces moduleInstrumentation checks and explains why forced inlining conflicts with preserving an uninstrumented callee.
+- [Why Tuist should build the harness on top of compute](https://l.fatbobman.com/w0159-07) — Fatbobman’s Swift Weekly · Issue 159 — Article · Topics: AI Development · CI/CD & Automation · Developer Community & Business · Developer Tools
+  **Published:** `2026-10-26T12:04:07.007Z`
+  **NeKI brief:** Argues that Tuist’s opportunity lies in an agent experience above interchangeable compute, informed by build and test data. Proposes native mobile workflows, proactive flaky-test repair, and bring-your-own-model access as a product direction rather than an implemented contract.
+- [The remote development mirage](https://pepicrft.me/blog/remote-development-mirage) — Fatbobman’s Swift Weekly · Issue 159 — Article · Topics: AI Development · CI/CD & Automation · Developer Community & Business · Developer Tools
+  **Published:** `2026-10-26T12:04:07.007Z`
+  **NeKI brief:** Questions remote-development sandboxes by separating provider billing incentives from developers’ local tooling and artifact needs. Identifies build-farm scaling and organization-run agents as stronger uses for rented compute, presenting a developer’s perspective on the trade-offs.
+- [The automation graph agents need](https://pepicrft.me/blog/the-automation-graph-agents-need) — Fatbobman’s Swift Weekly · Issue 159 — Article · Topics: AI Development · Architecture · CI/CD & Automation · Developer Tools
+  **Published:** `2026-10-26T12:04:07.007Z`
+  **NeKI brief:** Proposes a dependency graph that tells coding agents which validation, context, and human reviews follow a change. Extends build-style fingerprinting to reusable decisions and explores fetching only the affected repository slice across providers.
+- [My Claude Code loads 39.6k tokens before I type anything — here’s where they go](https://l.fatbobman.com/w0159-08) — Fatbobman’s Swift Weekly · Issue 159 — Article · Topics: AI Development · Developer Tools
+  **Published:** `2026-10-26T12:04:07.007Z`
+  **NeKI brief:** Audits one Claude Code session’s startup context, separating loaded instructions from deferred tools and cached billing. Shows how to measure memory, skill, and agent overhead before deduplicating rules, adding path scopes, and trimming descriptions.
+- [SimRun: Run iOS Apps in Independent Mac Windows](https://l.fatbobman.com/w0159-09) — Fatbobman’s Swift Weekly · Issue 159 — Article · Topics: Developer Tools · macOS & AppKit · Testing · Xcode
+  **Published:** `2026-10-26T12:04:07.007Z`
+  **NeKI brief:** Runs existing iOS Simulator builds in standalone Mac windows and exposes profiles, scripting, and inspection tools. The repository documents an experimental runtime requiring disabled SIP, with unsandboxed apps and behavior that differs from device testing.
+- [Apple Accessibility Skills](https://github.com/rgmez/apple-accessibility-skills) — Those Who Swift · Devs for Devs: The Tradeoffs Behind Modernizing an Existing iOS App — Source repository · Topics: Accessibility · Developer Tools · Swift
+  **Published:** `2026-10-25T21:02:33.678Z`
+  **NeKI brief:** Provides framework-specific accessibility audit skills for SwiftUI, UIKit, and AppKit. Defines severity-based findings and manual verification checklists across semantics, reading order, input methods, Dynamic Type, and visual accommodations, with localized fixes as the goal.
+- [custom rules configuration](https://github.com/realm/SwiftLint) — Those Who Swift · Devs for Devs: The Tradeoffs Behind Modernizing an Existing iOS App — Source repository · Topics: Developer Tools · Swift
+  **Published:** `2026-10-25T21:02:33.678Z`
+  **NeKI brief:** Documents SwiftLint integration, configurable rule sets, and regex custom rules for enforcing project conventions. Distinguishes syntax-filtered lint rules from slower compiler-log analysis, and explains nested configuration and toolchain selection.
+- [Explore SwiftUI Visually](https://exploreswiftui.com/) — iOS Dev Weekly · Issue 773 — Article · Topics: Developer Tools · SwiftUI
+  **Published:** `23rd October 2026`
+  **NeKI brief:** Indexes SwiftUI initializers, modifiers, environment values, and styles as visual examples with ready-to-use snippets. Its platform filters and dedicated Duo catalogue help compare controls and discover adaptive-layout APIs before opening individual examples.
+- [PaletteWright](https://palettewright.com/) — iOS Dev Tools · iOS Dev Tools: PaletteWright, Applore, Sukuji — Article · Topics: Accessibility · CI/CD & Automation · Developer Tools · Product Design
+  **Published:** `2026-10-22T16:30:46.744Z`
+  **NeKI brief:** Connects semantic color roles with declared contrast relationships, review states and versioned validation evidence. Describes handoff to Figma, SwiftUI and design tokens plus CLI/CI reports, useful for assessing a color-system workflow across design and code.
+- [Applore](https://applore.app/) — iOS Dev Tools · iOS Dev Tools: PaletteWright, Applore, Sukuji — Article · Topics: App Distribution & Store Operations · Developer Tools · Product Design
+  **Published:** `2026-10-22T16:30:46.744Z`
+  **NeKI brief:** Combines an app-icon reference library with redesign history, device previews and export tools. Explains how browsing differs from generated assets and paid AI credits, useful for researching visual direction before producing store-ready icon variants.
+- [Sukuji](https://sukuji.com/en) — iOS Dev Tools · iOS Dev Tools: PaletteWright, Applore, Sukuji — Article · Topics: AI Development · App Distribution & Store Operations · Developer Tools · Localization
+  **Published:** `2026-10-22T16:30:46.744Z`
+  **NeKI brief:** Turns uploaded app captures into framed store screenshots with generated headlines and downloadable size packs. Describes multilingual variants and separate iPhone, iPad and Duo outputs, useful for comparing listing-production workflows and their free-generation limits.
+- [Ampersand](https://apps.apple.com/us/app/ampersand-explore-typography/id6795253024) — iOS Dev Tools · iOS Dev Tools: PaletteWright, Applore, Sukuji — Article · Topics: Developer Tools · Localization · Product Design
+  **Published:** `2026-10-22T16:30:46.744Z`
+  **NeKI brief:** Provides a typography browser for comparing Google Fonts through variable axes, glyphs, language coverage and metrics. Collections and editable sample text make it a practical reference tool when choosing and sharing typefaces for interface design.
+- [Zeptap](https://zeptap.com/) — iOS Dev Tools · iOS Dev Tools: PaletteWright, Applore, Sukuji — Article · Topics: AI Development · Developer Tools · Testing
+  **Published:** `2026-10-22T16:30:46.744Z`
+  **NeKI brief:** Describes controlling a physical iPhone through USB screen capture and Bluetooth AssistiveTouch input exposed over local MCP. Explains setup and data flow, useful when comparing device automation that avoids installing a signed helper app on the phone.
+- [AgentAwake](https://syncedge.tech/en/agentawake) — iOS Dev Tools · iOS Dev Tools: PaletteWright, Applore, Sukuji — Article · Topics: AI Development · Developer Tools · macOS & AppKit
+  **Published:** `2026-10-22T16:30:46.744Z`
+  **NeKI brief:** Keeps MacBook agent tasks running with the lid closed by combining work-detection hooks, caffeinate signals and CPU activity. Documents battery floors, thermal guards and watchdog restoration, useful for assessing unattended local-agent workflows.
+- [Farol](https://farol.sh/) — iOS Dev Tools · iOS Dev Tools: PaletteWright, Applore, Sukuji — Article · Topics: AI Development · Developer Tools · macOS & AppKit
+  **Published:** `2026-10-22T16:30:46.744Z`
+  **NeKI brief:** Presents a native libghostty-based terminal for supervising parallel coding agents. Per-session status, task-specific Git worktrees and integrated diff review connect execution with human oversight, while menu bar and remote notifications expose sessions waiting for input.
+- [Just Copy](https://justcopy.app/) — iOS Dev Tools · iOS Dev Tools: PaletteWright, Applore, Sukuji — Article · Topics: AI Development · Developer Tools · macOS & AppKit
+  **Published:** `2026-10-22T16:30:46.744Z`
+  **NeKI brief:** Keeps clipboard items in a visual tray with OCR search, smart folders and sequential Paste Stack behavior. Describes optional MCP access, capture exclusions and iCloud sync, useful for comparing local clipboard workflows and how agents can access them.
+- [Point and Yap](https://pointandyap.com/) — iOS Dev Tools · iOS Dev Tools: PaletteWright, Applore, Sukuji — Article · Topics: AI Development · Developer Tools
+  **Published:** `2026-10-22T16:30:46.744Z`
+  **NeKI brief:** Captures spoken feedback together with the screen location a person points at, then exposes actionable items to coding agents through MCP. Describes an on-device speech workflow with explicit cancellation and completion tracking for visual interface fixes.
+- [I Know My Mac](https://iknowmymac.com/) — iOS Dev Tools · iOS Dev Tools: PaletteWright, Applore, Sukuji — Article · Topics: AI Development · Developer Tools · macOS & AppKit · Performance
+  **Published:** `2026-10-22T16:30:46.744Z`
+  **NeKI brief:** Groups Mac helper processes by app and retains history for diagnosing memory, storage and sleep problems. Developer-focused views connect agent sessions, leftover servers and project ports, while the page documents local diagnosis and optional network features.
+- [Swift Logging: Use OSLog Instead of print()](https://go.peterfriese.dev/swift-logging-use-oslog-instead-of-print?s=web&t=ext) — Not only Swift · Issue 107 — Article · Topics: Developer Tools · Performance · Security & Privacy · Swift
+  **Published:** `2026-10-22`
+  **NeKI brief:** Replaces print-based diagnostics with categorized Logger messages and deliberate severity levels. Shows privacy annotations, deferred formatting, Console filters, command-line streaming, and a staged migration that prioritizes error and lifecycle paths.
+- [agent skill](https://go.peterfriese.dev/agent-skill?s=web&t=ext) — Not only Swift · Issue 107 — Tutorial · Topics: AI Development · Developer Tools
+  **Published:** `2026-10-22`
+  **NeKI brief:** Documents a skill that deepens a task by asking for expert methods, raw evidence, specific tools, and an independent correctness check. It rewrites the request and stops for review before execution.
+- [shared a link that shows you how to create a blueprint icon for your app](https://go.peterfriese.dev/tools-blueprint-debug-icons?s=web&t=ext) — Not only Swift · Issue 107 — Article · Topics: Developer Tools · Graphics, Media & Games
+  **Published:** `2026-10-22`
+  **NeKI brief:** Documents a command-line tool that converts Icon Composer files or asset-catalog icons into blueprint-style debug variants. Covers environment badges, Xcode build-configuration selection, and Vision-based tracing for flat icons while preserving source assets.
 - [Swift 6.4 Support and the Move to Swift Build](https://swiftpackageindex.com/blog/swift-6-4-support-and-the-move-to-swift-build) — Those Who Swift · Issue 289 — Article · Topics: CI/CD & Automation · Developer Tools · Swift Package Manager
   **Published:** `2026-10-21T21:27:18.079Z`
   **NeKI brief:** Explains how SwiftPM’s switch to Swift Build affects Package Index compatibility checks. Shows how to isolate regressions with the native build system and obtain relocated artifacts through --show-bin-path.
@@ -138,9 +282,6 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 - [Claude Code for iOS development](https://roland.leth.ro/blog/tech/claude-code-for-ios-development) — Those Who Swift · Issue 289 — Article · Topics: AI Development · Developer Tools · Testing
   **Published:** `2026-10-21T21:27:18.079Z`
   **NeKI brief:** Introduces an iOS-specific Claude Code series covering simulator failures, tests with independent expectations, and generated App Store media. The author separates agent reports from observable results across three personal apps.
-- [Xcode Projects for the Command Line and Coding Agents](https://artemnovichkov.com/blog/xcode-projects-for-the-command-line-and-coding-agents) — SwiftLee Weekly · Issue 346 — Article · Topics: AI Development · Developer Tools · Xcode
-  **Published:** `2026-10-20T14:04:07.000Z`
-  **NeKI brief:** Demonstrates Apple's xcodeproj and xcprojformatter command-line tools for JSON-format projects, covering targets, synchronized groups, packages, build settings, and xcconfig files. Distinguishes raw project values from resolved settings and warns about the CocoaPods command-name collision.
 - [ImplementedSE-0545SwiftPM Build Performance Debugging Options](https://github.com/apple/swift-evolution/blob/main/proposals/0545-build-debugging-options.md) — SwiftLee Weekly · Issue 346 — Source repository · Topics: Developer Community & Business · Developer Tools · Swift
   **Published:** `2026-10-20T14:04:07.000Z`
   **NeKI brief:** Proposes SwiftPM flags for Trace Event output and task backtraces across build-running commands. The generated timing, dependency, and optional stack data is intended to diagnose parallelism, invalidation, and clean or incremental build bottlenecks.
@@ -339,9 +480,6 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 - [My terminal-native setup for parallel coding agents](https://blog.kulman.sk/terminal-native-setup-for-parallel-coding-agents) — Those Who Swift · Issue 285 — Article · Topics: Developer Tools · Personal Essays
   **Published:** `2026-09-23T21:06:47.068Z`
   **NeKI brief:** Describes a parallel-agent setup based on Ghostty, Git worktrees, a terminal multiplexer, and remote access. Useful for comparing concrete isolation and review mechanics when several agents share a repository.
-- [Active ReviewSE-0550@noSanitize attribute for functions](https://github.com/apple/swift-evolution/blob/main/proposals/0550-nosanitize-attribute.md) — SwiftLee Weekly · Issue 342 — Source repository · Topics: Developer Tools · Swift
-  **Published:** `2026-09-22T14:09:31.000Z`
-  **NeKI brief:** Proposes a function-level noSanitize attribute and a sanitized compilation condition so selected sanitizer instrumentation can be disabled deliberately. Useful for reviewing false-positive and performance cases alongside the inlining constraints.
 - [Hinge: Set the Duo Simulator’s Fold Angle from the Command Line](https://l.fatbobman.com/w0154-07) — Fatbobman’s Swift Weekly · Issue 154 — Article · Topics: Developer Tools · Xcode
   **Published:** `2026-09-21T12:01:38.360Z`
   **NeKI brief:** Hinge exposes an iPhone Duo simulator fold-angle control to scripts and coding agents where simctl and devicectl do not provide one. Its small compiled helper supports repeatable pose testing beyond manual Device Hub interaction.
@@ -1074,9 +1212,6 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 - [dadederk/iOS-Accessibility-Agent-Skill](https://github.com/dadederk/iOS-Accessibility-Agent-Skill) — SwiftLee Weekly · Issue 314 — Source repository · Topics: Accessibility · Developer Tools · Swift
   **Published:** `2026-03-10T15:03:18.000Z`
   **NeKI brief:** Provides the linked Swift or Apple-platform source repository for dadederk/iOS-Accessibility-Agent-Skill. Use it to inspect proposal details, implementation code, or release changes directly, while checking compatibility and maintenance status before adopting it.
-- [one from Roberto Gómez](https://github.com/rgmez/apple-accessibility-skills) — SwiftLee Weekly · Issue 314 — Source repository · Topics: Accessibility · Developer Tools · Swift
-  **Published:** `2026-03-10T15:03:18.000Z`
-  **NeKI brief:** Points to one from Roberto Gómez, an open-source implementation or issue with concrete code and discussion that can inform Apple-platform development decisions.
 - [Pasquale Vittoriosi](https://github.com/PasqualeVittoriosi/swift-accessibility-skill) — SwiftLee Weekly · Issue 314 — Source repository · Topics: Accessibility · Developer Tools · Swift
   **Published:** `2026-03-10T15:03:18.000Z`
   **NeKI brief:** Points to Pasquale Vittoriosi, an open-source implementation or issue with concrete code and discussion that can inform Apple-platform development decisions.
@@ -2928,9 +3063,6 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 - [one specific app](https://github.com/rileytestut/Delta) — iOS Dev Weekly · Issue 674 — Source repository · Topics: Developer Tools · Testing
   **Published:** `16th August 2024`
   **NeKI brief:** The GitHub repository contains Delta, an open-source iOS emulator project with publicly readable source and project documentation.
-- [Nuke](https://github.com/kean/Nuke) — iOS Dev Tools · iOS Dev Tools: Nuke, dataFude, XcodeGen — Source repository · Topics: Developer Career & Practice · Developer Tools
-  **Published:** `2024-08-15T18:31:01.455Z`
-  **NeKI brief:** Nuke provides image loading, caching, processing, and prefetching for Apple platforms, with UIKit and SwiftUI integrations. Use it when remote-image behavior needs explicit cache policy, progressive rendering, or processing pipelines beyond a minimal loader.
 - [https://gitbook.swiftgg.team/swift](https://gitbook.swiftgg.team/swift) — Fatbobman’s Swift Weekly · Issue 44 — Article · Topics: Developer Tools · Swift
   **Published:** `2024-08-12T12:00:20.465Z`
   **NeKI brief:** Uses https://gitbook.swiftgg.team/swift as a practical reference for Apple-platform development, surfacing implementation constraints and workflow trade-offs worth checking before applying the idea in production code.
@@ -3108,9 +3240,6 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 - [Kingfisher](https://github.com/onevcat/Kingfisher) — iOS Dev Tools · [May 2nd] iOS Dev Tools: ShipThatApp, Kingfisher, SwiftLint — Source repository · Topics: Developer Tools · Swift
   **Published:** `2024-05-02T15:20:25.175Z`
   **NeKI brief:** Kingfisher provides asynchronous image downloading, caching, and processing for Swift applications. Follow its source for concrete pipeline and cache behavior, while checking current concurrency, format, and performance support.
-- [SwiftLint](https://github.com/realm/SwiftLint) — iOS Dev Tools · [May 2nd] iOS Dev Tools: ShipThatApp, Kingfisher, SwiftLint — Source repository · Topics: Developer Tools · Swift
-  **Published:** `2024-05-02T15:20:25.175Z`
-  **NeKI brief:** Presents a concrete implementation of SwiftLint. Use it to compare API choices, state and layout trade-offs, and testing implications before adapting the pattern to a production Apple-platform codebase.
 - [MLX](https://github.com/ml-explore/mlx) — Fatbobman’s Swift Weekly · Issue 29 — Source repository · Topics: AI Development · Developer Tools · Swift
   **Published:** `2024-04-29T12:02:14.611Z`
   **NeKI brief:** MLX is Apple's research-oriented array and machine-learning framework for Apple Silicon, exposing unified CPU/GPU memory concepts. Useful for evaluating local model experiments outside a Python-only workflow.
@@ -7486,8 +7615,6 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
   **NeKI brief:** Explains how deleting a Firebase Analytics configuration flag triggered iOS crashes, why delayed uploads prolonged crash reporting, and what rollback achieved. Outlines planned payload validation, dependency checks, phased rollouts, and client-side incident visibility improvements.
 - [GitHub issue #16728](https://go.peterfriese.dev/firebase-ios-sdk-issue-16728?s=web&t=ext) — Not only Swift · Issue 106 — Article · Topics: Code Quality · Developer Tools · Networking
   **NeKI brief:** Tracks a production Firebase Analytics crash after an sdk-exp response, including timestamps, affected apps, and the resolution discussion. Useful as primary incident evidence when evaluating remote configuration and SDK dependency risk.
-- [Blueprint icons for your apps](https://go.peterfriese.dev/tools-blueprint-debug-icons?s=web&t=ext) — Not only Swift · Issue 106 — Article · Topics: Developer Tools · Graphics, Media & Games
-  **NeKI brief:** Documents a command-line tool that converts Icon Composer files or asset-catalog icons into blueprint-style debug variants. Covers environment badges, Xcode build-configuration selection, and Vision-based tracing for flat icons while preserving source assets.
 - [Corner Concentricity in SwiftUI on iOS 26](https://go.peterfriese.dev/swiftui-concentric-rectangle?s=web&t=ext) — Not only Swift · Issue 104 — Article · Topics: Developer Tools · Swift · SwiftUI
   **NeKI brief:** Demonstrates iOS 26 ConcentricRectangle and containerShape for aligning nested SwiftUI corners with their container. Check availability and visual results across sizes before replacing explicit radii.
 - [Paul Hudson’s Swift and SwiftUI skills](https://github.com/twostraws/swiftui-agent-skill) — Not only Swift · Issue 98 — Source repository · Topics: Developer Tools · Swift · SwiftUI

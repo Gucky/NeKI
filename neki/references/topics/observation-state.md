@@ -4,8 +4,8 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** Observation, bindings, view state, data flow, and state-management trade-offs.
 
-- Last collected: `2026-10-22T14:54:11Z`
-- Indexed links shown: **241**
+- Last collected: `2026-11-03T16:21:49Z`
+- Indexed links shown: **242**
 
 ## Direct-source reading
 
@@ -462,6 +462,9 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [A Dismantled NSHostingView Can Still Create Its View Again](https://l.fatbobman.com/w0159-05) — Fatbobman’s Swift Weekly · Issue 159 — Article · Topics: macOS & AppKit · Observation & State Management · SwiftUI
+  **Published:** `2026-10-26T12:04:07.007Z`
+  **NeKI brief:** Diagnoses nested NSHostingView content being recreated after its outer representable is dismantled, stealing a shared terminal view. Uses a minimal reproduction to justify explicit hosting-view teardown and recoverable ownership based on live windows.
 - [When to Use a View Model in SwiftUI (and When It's Overkill)](https://www.swiftyplace.com/blog/mvvm-view-model-use-case) — Those Who Swift · Issue 289 — Article · Topics: Architecture · Observation & State Management · SwiftUI
   **Published:** `2026-10-21T21:27:18.079Z`
   **NeKI brief:** Weighs SwiftUI view models against their maintenance cost using concrete screens. A theme editor earns a shared store through coordinated mutations, persistence, and lifetime, while static content does not justify another layer.

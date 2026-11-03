@@ -4,8 +4,8 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** System-integrated app capabilities including extensions, notifications, widgets, App Clips, background execution, and shared activities.
 
-- Last collected: `2026-10-22T14:54:11Z`
-- Indexed links shown: **80**
+- Last collected: `2026-11-03T16:26:50Z`
+- Indexed links shown: **84**
 
 ## Direct-source reading
 
@@ -56,6 +56,18 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [iOS 27: Now Playing Framework](https://l.fatbobman.com/w0160-3) — Fatbobman’s Swift Weekly · Issue 160 — Article · Topics: App Services & Extensions · Graphics, Media & Games
+  **Published:** `2026-11-02T12:03:05.007Z`
+  **NeKI brief:** Models Now Playing metadata, playback snapshots, and remote commands in the same observable player representation. Explains session activation and teardown, the boundary with legacy Media Player APIs, and separate extensions for playback on external devices.
+- [iOS 27 has some weird Dynamic Island behavior](https://christianselig.com/2026/10/ios-27-dynamic-island-bug) — Those Who Swift · Issue 290 — Article · Topics: App Services & Extensions · Apple Platform Ecosystem · SwiftUI
+  **Published:** `2026-10-28T21:31:01.553Z`
+  **NeKI brief:** Reproduces oversized Dynamic Island layouts when compactTrailing is EmptyView and isDynamicIslandLimitedInWidth is true. Compares SDK-dependent behavior and supplies minimal ActivityKit code, while identifying the reported iOS 27 regression and feedback reference.
+- [Apple App Attest in iOS Development](https://go.peterfriese.dev/code-apple-app-attest-in-ios-development?s=web&t=ext) — Not only Swift · Issue 107 — Article · Topics: App Services & Extensions · Networking · Security & Privacy
+  **Published:** `2026-10-22`
+  **NeKI brief:** Separates App Attest’s initial key attestation from later request assertions, with verification kept on the server. Covers one-time challenges, payload hashes, increasing counters, key reuse, unsupported environments, and the distinction from user authentication and TLS.
+- [iOS Action Extension Icon in Xcode](https://go.peterfriese.dev/tools-ios-action-extension-icon-in-xcode?s=web&t=ext) — Not only Swift · Issue 107 — Article · Topics: App Services & Extensions · Xcode
+  **Published:** `2026-10-22`
+  **NeKI brief:** Fixes missing Action Extension icons by connecting the extension asset catalog to ASSETCATALOG_COMPILER_APPICON_NAME in each build configuration. Explains target membership, exact asset names, an SF Symbol alternative, and why Share Extensions behave differently.
 - [HomeView: Your CarPlay Widgets Are Going to the Kitchen (iOS 27, HomeView on sale November 13)](https://blakecrosley.com/blog/apple-homeview-developers-day-one?ref=ioscodereview.com) — iOS Code Review · Issue 92 — Article · Topics: App Services & Extensions · Apple Platform Ecosystem
   **Published:** `2026-10-20T17:12:00.000Z`
   **NeKI brief:** Reconstructs HomeView's developer surfaces from timestamped Apple documents, separating confirmed CarPlay and small-widget support from App Intents and AirPlay inferences. Tracks later documentation updates and identifies gaps in simulator, entitlement, and widget-location guidance.

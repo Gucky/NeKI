@@ -4,11 +4,14 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** Navigation stacks, routing, deep links, destinations, and restoration.
 
-- Last collected: `2026-10-22T14:58:25Z`
-- Indexed links shown: **129**
+- Last collected: `2026-11-03T16:21:49Z`
+- Indexed links shown: **131**
 
 ## Direct-source reading
 
+- [Adapting SwiftUI layouts for iPhone Duo](https://tanaschita.com/iphone-duo-adaptive-swiftui-layouts) — Tanaschita · article catalogue
+  **Published:** `2026-11-02`
+  **NeKI brief:** Adapts list-detail navigation and table content to changing window space using NavigationSplitView and horizontalSizeClass. Keeps selection intact during presentation changes and distinguishes content-fitting decisions from device checks and decorative safe-area overrides.
 - [Adapting your app for iPhone Duo | Swift with Majid](https://swiftwithmajid.com/2026/10/14/adapting-your-app-for-iPhone-duo) — Swift with Majid · article catalogue
   **Published:** `2026-10-14T00:00:00+00:00`
   **NeKI brief:** Uses size classes, sidebar-adaptable tabs, NavigationSplitView, and AnyLayout to reuse an app across folded and unfolded displays. Offers an initial adaptation path centered on available space while preserving view identity during layout changes.
@@ -209,6 +212,9 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [closed-source version](https://github.com/kankoda/onboardingkit) — iOS Dev Weekly · Issue 774 — Source repository · Topics: Navigation & Deep Linking · Swift Package Manager · SwiftUI
+  **Published:** `30th October 2026`
+  **NeKI brief:** Documents a licensed onboarding SDK’s public integration surface, including license registration, conditional and delayed presentation, behavior correction, and what’s-new tracking. Its README separates presentation decisions from flow containers and screen templates.
 - [Xcode 27.1 Is Final, and the Duo Ships Friday (Xcode 27.1, stable)](https://swiftwithmajid.com/2026/10/14/adapting-your-app-for-iPhone-duo?ref=ioscodereview.com) — iOS Code Review · Issue 92 — Article · Topics: Hardware & Devices · Navigation & Deep Linking · SwiftUI
   **Published:** `2026-10-20T17:12:00.000Z`
   **NeKI brief:** Uses size classes, sidebar-adaptable tabs, NavigationSplitView, and AnyLayout to reuse an app across folded and unfolded displays. Offers an initial adaptation path centered on available space while preserving view identity during layout changes.

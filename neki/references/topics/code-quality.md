@@ -4,8 +4,8 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** Maintainability, API design, correctness, code review, and engineering quality.
 
-- Last collected: `2026-10-22T14:58:25Z`
-- Indexed links shown: **69**
+- Last collected: `2026-11-03T16:26:50Z`
+- Indexed links shown: **76**
 
 ## Direct-source reading
 
@@ -39,6 +39,27 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [Guidelines and Guardrails Belong in Git](https://allenpike.com/2026/in-repo-agent-instructions) — SwiftLee Weekly · Issue 348 — Article · Topics: AI Development · Code Quality · Developer Career & Practice
+  **Published:** `2026-11-03T15:05:23.000Z`
+  **NeKI brief:** Argues for versioning team agent guidance alongside deterministic checks, reproducible environments, and review ownership. Explains graduated lint feedback, ratchets, and session observability as ways to improve shared behavior without bloating global instructions.
+- [Bring Receipts](https://kean.blog/post/pr-reviews-are-for-humans) — SwiftLee Weekly · Issue 348 — Article · Topics: AI Development · Code Quality · Developer Career & Practice · Testing
+  **Published:** `2026-11-03T15:05:23.000Z`
+  **NeKI brief:** Moves agent code review and evidence gathering before opening a pull request. Describes reproduced failures, before-and-after artifacts, independent integration review, and risk tiers that increase human scrutiny for critical areas while preserving merge responsibility.
+- [Michael Tsai - Blog - Getting a File Path From a Swift URLGetting a File Path From a Swift URLMichael J. Tsai](https://mjtsai.com/blog/2026/10/20/getting-a-file-path-from-a-swift-url?ref=ioscodereview.com) — iOS Code Review · Issue 93 — Article · Topics: Code Quality · Foundation & Data Formats · Swift
+  **Published:** `2026-10-28T16:42:00.000Z`
+  **NeKI brief:** Examines why replacing URL.path with Xcode’s suggested API can change percent encoding or base-URL resolution. Compares absoluteURL and FilePath alternatives and highlights mixed-OS behavior, useful when reviewing file-path migrations rather than accepting a mechanical fix.
+- [How to write an AGENTS.md that coding agents actually follow](https://aifundamentals.dev/articles/how-to-write-agents-md) — SwiftLee Weekly · Issue 347 — Article · Topics: AI Development · Code Quality · Developer Tools
+  **Published:** `2026-10-27T15:03:04.000Z`
+  **NeKI brief:** Explains keeping AGENTS.md focused on commands, hidden project decisions, and verification criteria while moving occasional detail into references. Compares shared instruction files and Claude imports, and recommends deterministic hooks for rules that must hold.
+- [Swift Comments That Matter](https://github.com/rgmez/swift-comments-that-matter) — Those Who Swift · Devs for Devs: The Tradeoffs Behind Modernizing an Existing iOS App — Source repository · Topics: AI Development · Code Quality · Swift
+  **Published:** `2026-10-25T21:02:33.678Z`
+  **NeKI brief:** Offers a Swift comment-review standard that favors enforceable contracts and refactoring before explanatory prose. Uses stale-response and token-refresh examples to distinguish implementation repetition from invariants, concurrency risks, evidence, and useful public API documentation.
+- [Swift Forums discussion](https://forums.swift.org/t/dont-see-any-deprecation-warning-due-to-deprecated-100000-0-whats-the-rationale-for-marking-it-this-way/38404) — Those Who Swift · Devs for Devs: The Tradeoffs Behind Modernizing an Existing iOS App — Article · Topics: Code Quality · Swift · SwiftUI
+  **Published:** `2026-10-25T21:02:33.678Z`
+  **NeKI brief:** Explains historical SwiftUI soft-deprecation annotations whose distant version values suppress current compiler warnings. The discussion distinguishes discouraged APIs from diagnosed deprecations and records why raising deployment targets became an invalid workaround.
+- [Calming down Claude's code reviews](https://go.peterfriese.dev/ai-calming-down-claudes-code-reviews?s=web&t=ext) — Not only Swift · Issue 107 — Article · Topics: AI Development · Code Quality
+  **Published:** `2026-10-22`
+  **NeKI brief:** Uses a dedicated REVIEW.md to constrain automated Claude pull-request reviews to concrete, code-grounded findings. The example contract suppresses narration and speculative advice while preserving consequential bugs and explicit verification limits.
 - [enumerated() Gives You an Offset, Not an Index](https://nativefirstapp.com/blog/enumerated-offset-is-not-an-index-swift) — Those Who Swift · Issue 289 — Article · Topics: Code Quality · Foundation & Data Formats · Swift
   **Published:** `2026-10-21T21:27:18.079Z`
   **NeKI brief:** Demonstrates an ArraySlice crash caused by using enumerated offsets as collection indices. Replaces subscripting with collection.indices or zip(indices, collection), while retaining offsets for display numbering.

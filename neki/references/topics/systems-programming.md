@@ -4,8 +4,8 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** C/C++, assembly, linking, allocators, memory layout, and systems tooling relevant to Apple platforms.
 
-- Last collected: `2026-10-22T14:54:11Z`
-- Indexed links shown: **79**
+- Last collected: `2026-11-03T16:26:50Z`
+- Indexed links shown: **83**
 
 ## Direct-source reading
 
@@ -49,21 +49,33 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [AcceptedSE-0555`inout` overload of `BorrowingIteratorProtocol.skip(by:)`](https://github.com/apple/swift-evolution/blob/main/proposals/0555-iterable-inout-skip.md) — SwiftLee Weekly · Issue 348 — Source repository · Topics: Swift · Systems Programming
+  **Published:** `2026-11-03T15:05:23.000Z`
+  **NeKI brief:** Proposes an inout overload of BorrowingIteratorProtocol.skip(by:) that reports elements still to skip even after throwing. Explains default forwarding and continuation algorithms while warning that iterator resumability depends on each concrete type's post-error contract.
+- [szt: An Ultra-Fast Disk Usage Analyzer Written in Swift](https://l.fatbobman.com/w0160-11) — Fatbobman’s Swift Weekly · Issue 160 — Article · Topics: Developer Tools · Performance · Swift · Systems Programming
+  **Published:** `2026-11-02T12:03:05.007Z`
+  **NeKI brief:** Explains a Swift disk-usage scanner that batches filesystem metadata reads and distributes directory work across limited threads. Documents physical versus apparent size, hard-link and cloud-file handling, and a size-ranked tree constrained to the terminal.
+- [AcceptedSE-0550@instrumentation attribute for functions](https://github.com/apple/swift-evolution/blob/main/proposals/0550-nosanitize-attribute.md) — SwiftLee Weekly · Issue 347 — Source repository · Topics: Developer Tools · Performance · Swift · Systems Programming
+  **Published:** `2026-10-27T15:03:04.000Z`
+  **NeKI brief:** Defines @instrumentation(disable:) for selectively disabling sanitizer or coverage instrumentation, with reset behavior for nested closures. Introduces moduleInstrumentation checks and explains why forced inlining conflicts with preserving an uninstrumented callee.
+- [AcceptedSE-0557Add `RawSpan` primitive to `Hasher`](https://github.com/apple/swift-evolution/blob/main/proposals/0557-hasher-rawspan-primitive.md) — SwiftLee Weekly · Issue 347 — Source repository · Topics: Swift · Systems Programming
+  **Published:** `2026-10-27T15:03:04.000Z`
+  **NeKI brief:** Proposes Hasher.combine(bytes:) accepting RawSpan so contiguous bytes can be hashed without constructing an UnsafeRawBufferPointer. Explains source compatibility and why the primitive remains useful even if RawSpan later adopts Hashable.
+- [Running Mac apps on Cutefish](https://l.fatbobman.com/w0159-01) — Fatbobman’s Swift Weekly · Issue 159 — Article · Topics: Cross-Platform & Web · macOS & AppKit · Systems Programming
+  **Published:** `2026-10-26T12:04:07.007Z`
+  **NeKI brief:** Describes Cutefish’s reimplementation of macOS interfaces for running unchanged graphical Mac apps on Linux. Covers Mach-O loading, AppKit and SwiftUI compatibility experiments, measured rendering costs, and limitations around Apple services and App Store distribution.
+- [Mac Android Subsystem: Bringing Android Apps to the Mac Desktop](https://l.fatbobman.com/w0159-10) — Fatbobman’s Swift Weekly · Issue 159 — Article · Topics: Cross-Platform & Web · macOS & AppKit · Systems Programming
+  **Published:** `2026-10-26T12:04:07.007Z`
+  **NeKI brief:** Integrates Android apps into individual macOS windows by combining LineageOS, QEMU, and Apple’s Hypervisor framework. The repository explains app launchers, notification and clipboard bridges, virtual displays, build layout, and the absence of Google services.
 - [Why my Swift debouncer got 50× faster](https://ivanmagda.dev/posts/swift-debounce-runtime-investigation) — SwiftLee Weekly · Issue 346 — Article · Topics: Concurrency · Performance · Systems Programming
   **Published:** `2026-10-20T14:04:07.000Z`
   **NeKI brief:** Investigates debounce costs through task reuse, locks, clock representation, generic specialization, and inlinable helpers. Provides benchmark conditions and generated-code observations while separating aggregate implementation gains from experiments that cannot isolate individual causes.
 - [Active ReviewSE-0558Bulk update operations for `MutableSpan` and `MutableRawSpan`](https://github.com/apple/swift-evolution/blob/main/proposals/0558-mutablespan-bulk-updates.md) — SwiftLee Weekly · Issue 346 — Source repository · Topics: Swift · Systems Programming
   **Published:** `2026-10-20T14:04:07.000Z`
   **NeKI brief:** Proposes bulk overwrites for MutableSpan and MutableRawSpan using repeated values, span copies, iterable sources, or moved OutputSpan elements. Explains count-matching requirements and how an inout index preserves partial progress when iteration throws.
-- [Active ReviewSE-0555`inout` overload of `BorrowingIteratorProtocol.skip(by:)`](https://github.com/apple/swift-evolution/blob/main/proposals/0555-iterable-inout-skip.md) — SwiftLee Weekly · Issue 345 — Source repository · Topics: Swift · Systems Programming
-  **Published:** `2026-10-13T13:21:18.000Z`
-  **NeKI brief:** Proposes an inout overload of BorrowingIteratorProtocol.skip(by:) that reports elements still to skip even after throwing. Explains default forwarding and continuation algorithms while warning that iterator resumability depends on each concrete type's post-error contract.
 - [Active ReviewSE-0556Cell, ConstCell, and Volatile](https://github.com/apple/swift-evolution/blob/main/proposals/0556-cell.md) — SwiftLee Weekly · Issue 345 — Source repository · Topics: Concurrency · Swift · Systems Programming
   **Published:** `2026-10-13T13:21:18.000Z`
   **NeKI brief:** Proposes Cell and ConstCell wrappers for memory that cannot satisfy Swift's exclusivity guarantees, plus Volatile for explicit hardware-facing loads and stores. Explains composition with spans, lifetime preservation, and why synchronization remains a separate responsibility.
-- [Active ReviewSE-0557Add `RawSpan` primitive to `Hasher`](https://github.com/apple/swift-evolution/blob/main/proposals/0557-hasher-rawspan-primitive.md) — SwiftLee Weekly · Issue 345 — Source repository · Topics: Swift · Systems Programming
-  **Published:** `2026-10-13T13:21:18.000Z`
-  **NeKI brief:** Proposes Hasher.combine(bytes:) accepting RawSpan so contiguous bytes can be hashed without constructing an UnsafeRawBufferPointer. Explains source compatibility and why the primitive remains useful even if RawSpan later adopts Hashable.
 - [Blinker](https://apps.apple.com/in/app/blinker-focus-without-strain/id6753800447) — iOS Dev Tools · iOS Dev Tools: SwiftFairy, ItsPaint, PinkDown — Article · Topics: Systems Programming
   **Published:** `2026-09-24T16:20:24.417Z`
   **NeKI brief:** Blinker presents timed blink and break reminders with configurable animations based on the 20-20-20 routine. Useful as an example of a low-interruption screen-time aid rather than a developer API resource.

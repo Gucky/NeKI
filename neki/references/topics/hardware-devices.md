@@ -4,11 +4,20 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** Apple hardware, peripherals, device setup, and physical-computing context.
 
-- Last collected: `2026-10-22T14:58:25Z`
-- Indexed links shown: **136**
+- Last collected: `2026-11-03T16:26:50Z`
+- Indexed links shown: **148**
 
 ## Direct-source reading
 
+- [Adapting SwiftUI layouts for iPhone Duo](https://tanaschita.com/iphone-duo-adaptive-swiftui-layouts) — Tanaschita · article catalogue
+  **Published:** `2026-11-02`
+  **NeKI brief:** Adapts list-detail navigation and table content to changing window space using NavigationSplitView and horizontalSizeClass. Keeps selection intact during presentation changes and distinguishes content-fitting decisions from device checks and decorative safe-area overrides.
+- [Driving SwiftUI animations with the hinge angle on iPhone Duo](https://nilcoalescing.com/blog/DrivingSwiftUIAnimationsWithTheHingeAngleOnIPhoneDuo) — Nil Coalescing · article catalogue
+  **Published:** `2026-10-27`
+  **NeKI brief:** Maps continuous hinge-angle changes into a clamped animation progress value, with explicit closed, fully open, and non-hinge states. Explains why fold-aware layout should use reserved regions or ArrangementView instead of updating on every hinge movement.
+- [Size classes inside ArrangementView](https://sarunw.com/posts/arrangementview-inner-size-classes) — Sarunw · article catalogue
+  **Published:** `2026-10-26`
+  **NeKI brief:** Compares window and pane size classes inside ArrangementView across iOS 27.1 and 27.2. Documents a top-view inconsistency, a nested-container workaround, and matching SwiftUI/UIKit measurements across Duo poses and iPad orientations.
 - [How to use layoutMarginsGuide in SwiftUI | Sarunw](https://sarunw.com/posts/swiftui-content-margin-guide) — Sarunw · article catalogue
   **Published:** `2026-10-22`
   **NeKI brief:** Compares system-selected SwiftUI container margins with fixed padding and UIKit layoutMarginsGuide. Explains iOS 27.1 availability, asymmetric Duo margins, local GeometryProxy readings, and the distinction between content margins and safe-area insets.
@@ -133,6 +142,33 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [Positioning SwiftUI Views Around the Fold on iPhone Duo](https://l.fatbobman.com/w0160-4) — Fatbobman’s Swift Weekly · Issue 160 — Article · Topics: Hardware & Devices · SwiftUI
+  **Published:** `2026-11-02T12:03:05.007Z`
+  **NeKI brief:** Reworks an adaptive book grid around reserved division regions instead of letting columns cross the fold. Reading inactive regions keeps an even column count while flat, reducing item movement when fold avoidance becomes active.
+- [Driving SwiftUI animations with the hinge angle on iPhone Duo](https://nilcoalescing.com/blog/DrivingSwiftUIAnimationsWithTheHingeAngleOnIPhoneDuo?ref=createwithswift.com) — Create with Swift · Issue 125 — Article · Topics: Graphics, Media & Games · Hardware & Devices · SwiftUI
+  **Published:** `2026-10-31T17:00:00.000Z`
+  **NeKI brief:** Maps continuous hinge-angle changes into a clamped animation progress value, with explicit closed, fully open, and non-hinge states. Explains why fold-aware layout should use reserved regions or ArrangementView instead of updating on every hinge movement.
+- [Design the interface for functionality not familiarity](https://lapcatsoftware.com/articles/2026/10/10.html) — iOS Dev Weekly · Issue 774 — Article · Topics: Hardware & Devices · macOS & AppKit · Product Design
+  **Published:** `30th October 2026`
+  **NeKI brief:** Challenges touch-screen Mac design based primarily on users’ existing habits. Compares physical controls, indirect pointing, device constraints, and learned interface power, arguing that functional suitability should outweigh familiarity when choosing interaction methods.
+- [How to use layoutMarginsGuide in SwiftUI](https://sarunw.com/posts/swiftui-content-margin-guide?ref=ioscodereview.com) — iOS Code Review · Issue 93 — Article · Topics: Hardware & Devices · SwiftUI
+  **Published:** `2026-10-28T16:42:00.000Z`
+  **NeKI brief:** Compares system-selected SwiftUI container margins with fixed padding and UIKit layoutMarginsGuide. Explains iOS 27.1 availability, asymmetric Duo margins, local GeometryProxy readings, and the distinction between content margins and safe-area insets.
+- [Driving SwiftUI animations with the hinge angle on iPhone Duo](https://nilcoalescing.com/blog/DrivingSwiftUIAnimationsWithTheHingeAngleOnIPhoneDuo?ref=ioscodereview.com) — iOS Code Review · Issue 93 — Article · Topics: Graphics, Media & Games · Hardware & Devices · SwiftUI
+  **Published:** `2026-10-28T16:42:00.000Z`
+  **NeKI brief:** Maps continuous hinge-angle changes into a clamped animation progress value, with explicit closed, fully open, and non-hinge states. Explains why fold-aware layout should use reserved regions or ArrangementView instead of updating on every hinge movement.
+- [iPad mini](https://mjtsai.com/blog/2026/10/26/ipad-mini-8th-generation?ref=ioscodereview.com) — iOS Code Review · Issue 93 — Article · Topics: Apple Platform Ecosystem · Hardware & Devices
+  **Published:** `2026-10-28T16:42:00.000Z`
+  **NeKI brief:** Collects reactions to the updated iPad mini’s display, portability and pricing alongside absent premium features. Highlights storage-dependent chip configurations and external-display support, offering context for evaluating the small-tablet segment and its overlap with Duo hardware.
+- [Driving SwiftUI animations with the hinge angle on iPhone Duo](https://go.peterfriese.dev/swiftui-driving-swiftui-animations-with-the-hinge-angle-on-iphone-duo?s=web&t=ext) — Not only Swift · Issue 108 — Article · Topics: Graphics, Media & Games · Hardware & Devices · SwiftUI
+  **Published:** `2026-10-28`
+  **NeKI brief:** Maps continuous hinge-angle changes into a clamped animation progress value, with explicit closed, fully open, and non-hinge states. Explains why fold-aware layout should use reserved regions or ArrangementView instead of updating on every hinge movement.
+- [Happy 25th Anniversary, iPod](https://go.peterfriese.dev/history-happy-25th-anniversary-ipod?s=web&t=ext) — Not only Swift · Issue 108 — Article · Topics: Apple Platform Ecosystem · Hardware & Devices
+  **Published:** `2026-10-28`
+  **NeKI brief:** Traces the iPod’s design and product evolution from FireWire synchronization and the mechanical wheel to flash storage and iPod touch. Useful historical context for Apple’s hardware interfaces and the eventual absorption of dedicated-player functions into other devices.
+- [Positioning SwiftUI views around the fold on iPhone Duo](https://go.peterfriese.dev/swiftui-positioning-swiftui-views-around-the-fold-on-iphone-duo?s=web&t=ext) — Not only Swift · Issue 107 — Article · Topics: Hardware & Devices · SwiftUI
+  **Published:** `2026-10-22`
+  **NeKI brief:** Reworks an adaptive book grid around reserved division regions instead of letting columns cross the fold. Reading inactive regions keeps an even column count while flat, reducing item movement when fold avoidance becomes active.
 - [Xcode 27.1 Is Final, and the Duo Ships Friday (Xcode 27.1, stable)](https://swiftwithmajid.com/2026/10/14/adapting-your-app-for-iPhone-duo?ref=ioscodereview.com) — iOS Code Review · Issue 92 — Article · Topics: Hardware & Devices · Navigation & Deep Linking · SwiftUI
   **Published:** `2026-10-20T17:12:00.000Z`
   **NeKI brief:** Uses size classes, sidebar-adaptable tabs, NavigationSplitView, and AnyLayout to reuse an app across folded and unfolded displays. Offers an initial adaptation path centered on available space while preserving view identity during layout changes.

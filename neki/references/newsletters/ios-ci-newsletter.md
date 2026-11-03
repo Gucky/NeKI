@@ -3,8 +3,24 @@
 Third-party source index. It provides source attribution and routing metadata, not republished article content. Verify article conclusions independently before applying them.
 
 - Archive: [https://www.ioscinewsletter.com/](https://www.ioscinewsletter.com/)
-- Last collected: `2026-10-22T14:54:11Z`
-- Indexed entries: **92**
+- Last collected: `2026-11-03T16:21:49Z`
+- Indexed entries: **93**
+
+## [Issue 96](https://ioscinewsletter.com/issues/96)
+
+- Published: `2026-10-24T00:00:00.000Z`
+
+**Topics:** App Distribution & Store Operations · CI/CD & Automation · Developer Community & Business · Swift · SwiftUI · Testing
+
+**Sections:** Stay up to date with the latest iOS CI/CD news
+
+**NeKI brief:** Shows how a solo developer coordinates content releases, accessibility checks, localization reviews, and App Store nominations. Adds review-policy and subscription updates alongside a repeatable workflow for exporting screenshots from real SwiftUI components.
+
+**Selected links:**
+- [🤖 Automate App Store screenshots with Claude Code](https://roland.leth.ro/blog/tech/automating-app-store-screenshots-with-claude-code) — Article · Topics: AI Development · App Distribution & Store Operations · CI/CD & Automation · SwiftUI
+  **NeKI brief:** Builds marketing screenshots from real SwiftUI components and isolated in-memory fixtures inside a debug-only exporter. Explains window-based rendering for UIKit-backed controls, fixed device canvases, launch-argument automation, and the maintenance cost of custom screen compositions.
+- [🧩 Shipped with Helm: Art of Fauna](https://helm-app.com/changelog/shipped-with-helm-art-of-fauna) — Article · Topics: Accessibility · App Distribution & Store Operations · Developer Career & Practice
+  **NeKI brief:** Describes an indie release process built around calendar-led content updates and early App Store feature nominations. Combines accessibility audits, incremental TestFlight releases, native-speaker localization checks, and a deliberately small release toolset.
 
 ## [Issue 95](https://ioscinewsletter.com/issues/95)
 

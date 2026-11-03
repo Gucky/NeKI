@@ -4,11 +4,17 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** Xcode, builds, signing, debugging, tooling, CI, and developer workflows.
 
-- Last collected: `2026-10-22T14:58:25Z`
-- Indexed links shown: **1479**
+- Last collected: `2026-11-03T16:26:50Z`
+- Indexed links shown: **1489**
 
 ## Direct-source reading
 
+- [Agent hooks in Claude Code, Cursor, and Codex explained](https://www.avanderlee.com/ai-development/agent-hooks-claude-code-cursor-codex) — Antoine van der Lee articles · article catalogue
+  **Published:** `2026-11-02`
+  **NeKI brief:** Explains event-driven agent hooks through a build-output filtering example and compares configuration across three coding tools. Discusses when scripts can block actions, how failure behavior and timeouts matter, and why recurring stop hooks need limits.
+- [How the Xcode 27 MCP can lead to higher token costs when navigating the Simulator](https://www.avanderlee.com/ai-development/xcode-mcp-simulator-token-costs) — Antoine van der Lee articles · article catalogue
+  **Published:** `2026-10-26`
+  **NeKI brief:** Compares Simulator accessibility output from Xcode’s MCP and RocketSim’s CLI, separating payload size from tool-call count and execution time. Explains the scripted benchmark’s limits and how compact hierarchies can reduce agent context consumption during navigation.
 - [SwiftUI Performance: Find Redraws in Xcode Instruments - SwiftLee](https://www.avanderlee.com/swiftui/swiftui-performance-xcode-instruments) — Antoine van der Lee articles · article catalogue
   **Published:** `2026-10-19T11:27:45+00:00`
   **NeKI brief:** Profiles a focused interaction with Instruments' SwiftUI template, then follows View Body Updates from hierarchy totals to individual durations and root causes. Distinguishes expensive updates from frequent cheap redraws and calls for repeat measurements after changes.
@@ -2007,12 +2013,36 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [SwiftUI Performance: Find Redraws in Xcode Instruments](https://l.fatbobman.com/w0160-2) — Fatbobman’s Swift Weekly · Issue 160 — Article · Topics: Performance · SwiftUI · Xcode
+  **Published:** `2026-11-02T12:03:05.007Z`
+  **NeKI brief:** Profiles a focused interaction with Instruments' SwiftUI template, then follows View Body Updates from hierarchy totals to individual durations and root causes. Distinguishes expensive updates from frequent cheap redraws and calls for repeat measurements after changes.
+- [Run Multiple Claude Code Agents on the Same Xcode Project](https://l.fatbobman.com/w0160-7) — Fatbobman’s Swift Weekly · Issue 160 — Article · Topics: AI Development · Developer Tools · Testing · Xcode
+  **Published:** `2026-11-02T12:03:05.007Z`
+  **NeKI brief:** Demonstrates parallel coding agents silently overwriting each other’s app on a shared simulator despite separate worktrees. Uses stamped build numbers to expose the collision, then isolates simulator UDIDs and DerivedData per session.
+- [Simulator Broker](https://github.com/fiveonecode/simulator-broker) — iOS Dev Tools · iOS Dev Tools: Simulator Broker, SwiftPieces, Appstead — Source repository · Topics: AI Development · CI/CD & Automation · Developer Tools · Xcode
+  **Published:** `2026-10-29T17:30:48.266Z`
+  **NeKI brief:** Coordinates shared iOS Simulators through purpose-based aliases and leases managed by one local broker. Documents readiness checks, device reset policies and CLI workflows, useful when parallel human, agent and CI sessions otherwise compete for simulator state.
+- [NoMac](https://nomac.app/) — iOS Dev Tools · iOS Dev Tools: Simulator Broker, SwiftPieces, Appstead — Article · Topics: App Distribution & Store Operations · Security & Privacy · Testing
+  **Published:** `2026-10-29T17:30:48.266Z`
+  **NeKI brief:** Offers an agent-oriented cloud pipeline that creates signed iOS builds, installs them on a phone, sends them to TestFlight, and submits to the App Store. Its model avoids local Xcode and certificate handling.
+- [Xcode Projects for the Command Line and Coding Agents](https://artemnovichkov.com/blog/xcode-projects-for-the-command-line-and-coding-agents) — Those Who Swift · Issue 290 — Article · Topics: AI Development · Developer Tools · Xcode
+  **Published:** `2026-10-28T21:31:01.553Z`
+  **NeKI brief:** Demonstrates Apple's xcodeproj and xcprojformatter command-line tools for JSON-format projects, covering targets, synchronized groups, packages, build settings, and xcconfig files. Distinguishes raw project values from resolved settings and warns about the CocoaPods command-name collision.
+- [Xcode Projects for the Command Line and Coding Agents](https://artemnovichkov.com/blog/xcode-projects-for-the-command-line-and-coding-agents?ref=ioscodereview.com) — iOS Code Review · Issue 93 — Article · Topics: AI Development · Developer Tools · Xcode
+  **Published:** `2026-10-28T16:42:00.000Z`
+  **NeKI brief:** Demonstrates Apple's xcodeproj and xcprojformatter command-line tools for JSON-format projects, covering targets, synchronized groups, packages, build settings, and xcconfig files. Distinguishes raw project values from resolved settings and warns about the CocoaPods command-name collision.
+- [Xcode 27 MCP: higher token costs when navigating the Simulator](https://go.peterfriese.dev/ai-xcode-27-mcp-simulator-token-costs?s=web&t=ext) — Not only Swift · Issue 108 — Article · Topics: AI Development · Developer Tools · Xcode
+  **Published:** `2026-10-28`
+  **NeKI brief:** Compares Simulator accessibility output from Xcode’s MCP and RocketSim’s CLI, separating payload size from tool-call count and execution time. Explains the scripted benchmark’s limits and how compact hierarchies can reduce agent context consumption during navigation.
+- [SimRun: Run iOS Apps in Independent Mac Windows](https://l.fatbobman.com/w0159-09) — Fatbobman’s Swift Weekly · Issue 159 — Article · Topics: Developer Tools · macOS & AppKit · Testing · Xcode
+  **Published:** `2026-10-26T12:04:07.007Z`
+  **NeKI brief:** Runs existing iOS Simulator builds in standalone Mac windows and exposes profiles, scripting, and inspection tools. The repository documents an experimental runtime requiring disabled SIP, with unsandboxed apps and behavior that differs from device testing.
+- [iOS Action Extension Icon in Xcode](https://go.peterfriese.dev/tools-ios-action-extension-icon-in-xcode?s=web&t=ext) — Not only Swift · Issue 107 — Article · Topics: App Services & Extensions · Xcode
+  **Published:** `2026-10-22`
+  **NeKI brief:** Fixes missing Action Extension icons by connecting the extension asset catalog to ASSETCATALOG_COMPILER_APPICON_NAME in each build configuration. Explains target membership, exact asset names, an SF Symbol alternative, and why Share Extensions behave differently.
 - [How to stream iOS simulator logs to your AI coding agent](https://flowdeck.studio/blog/log-streaming) — Those Who Swift · Issue 289 — Article · Topics: AI Development · Developer Tools · Xcode
   **Published:** `2026-10-21T21:27:18.079Z`
   **NeKI brief:** Compares ways to expose simulator logs to coding agents, focusing on process scoping, startup timing, and structured output. The FlowDeck author demonstrates his CLI workflow, so assess the tool comparison with that vendor context.
-- [Xcode Projects for the Command Line and Coding Agents](https://artemnovichkov.com/blog/xcode-projects-for-the-command-line-and-coding-agents) — SwiftLee Weekly · Issue 346 — Article · Topics: AI Development · Developer Tools · Xcode
-  **Published:** `2026-10-20T14:04:07.000Z`
-  **NeKI brief:** Demonstrates Apple's xcodeproj and xcprojformatter command-line tools for JSON-format projects, covering targets, synchronized groups, packages, build settings, and xcconfig files. Distinguishes raw project values from resolved settings and warns about the CocoaPods command-name collision.
 - [Xcode Projects for the Command Line and Coding Agents](https://l.fatbobman.com/w0159-02) — Fatbobman’s Swift Weekly · Issue 158 — Article · Topics: AI Development · Xcode
   **Published:** `2026-10-19T12:04:49.151Z`
   **NeKI brief:** Demonstrates Apple's xcodeproj and xcprojformatter command-line tools for JSON-format projects, covering targets, synchronized groups, packages, build settings, and xcconfig files. Distinguishes raw project values from resolved settings and warns about the CocoaPods command-name collision.

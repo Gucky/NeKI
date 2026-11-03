@@ -4,11 +4,14 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** Functional abstractions, compositional design, algebraic data types, and function-oriented Swift techniques.
 
-- Last collected: `2026-08-27T19:22:09Z`
-- Indexed links shown: **23**
+- Last collected: `2026-11-03T16:21:49Z`
+- Indexed links shown: **26**
 
 ## Direct-source reading
 
+- [Interesting ways of using Swift optionals](https://www.swiftbysundell.com/articles/interesting-ways-of-using-swift-optionals) — Swift by Sundell · article catalogue
+  **Published:** `2026-10-30`
+  **NeKI brief:** Explores Optional.take(), direct enum switching with a nil case, and map/flatMap chains that avoid nested unwrapping. Builds a reusable isNil(or:) predicate to express state checks while keeping optional-handling code concise.
 - [Tour of Sharing: Free for all to watch!](https://www.pointfree.co/blog/posts/163-tour-of-sharing-free-for-all-to-watch) — Point-Free · article catalogue
   **Published:** `2025-01-06T00:00:00Z`
   **NeKI brief:** The Sharing tour demonstrates state propagation and persistence as composable operations instead of view-specific plumbing. It is a useful workflow reference for tracing ownership and testing boundaries in a SwiftUI feature.
@@ -48,6 +51,12 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [Interesting Ways of Using Swift Optionals](https://l.fatbobman.com/w0160-1) — Fatbobman’s Swift Weekly · Issue 160 — Article · Topics: Functional Programming · Swift
+  **Published:** `2026-11-02T12:03:05.007Z`
+  **NeKI brief:** Explores Optional.take(), direct enum switching with a nil case, and map/flatMap chains that avoid nested unwrapping. Builds a reusable isNil(or:) predicate to express state checks while keeping optional-handling code concise.
+- [Interesting ways of using Swift optionals](https://www.swiftbysundell.com/articles/interesting-ways-of-using-swift-optionals?ref=createwithswift.com) — Create with Swift · Issue 125 — Article · Topics: Functional Programming · Swift
+  **Published:** `2026-10-31T17:00:00.000Z`
+  **NeKI brief:** Explores Optional.take(), direct enum switching with a nil case, and map/flatMap chains that avoid nested unwrapping. Builds a reusable isNil(or:) predicate to express state checks while keeping optional-handling code concise.
 - [type-driven design](https://swiftology.io/collections/type-driven-design) — Fatbobman’s Swift Weekly · Issue 118 — Article · Topics: Functional Programming · Swift
   **Published:** `2026-01-12T12:03:07.042Z`
   **NeKI brief:** Uses type-driven design to encode domain invariants in Swift, offering patterns for making invalid states harder to represent while weighing stronger modeling against API complexity and migration cost.

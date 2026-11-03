@@ -3,9 +3,17 @@
 Third-party source index. It provides source attribution and routing metadata, not republished article content. Verify article conclusions independently before applying them.
 
 - Archive: [https://www.avanderlee.com/](https://www.avanderlee.com/)
-- Last collected: `2026-10-22T14:54:11Z`
-- Indexed entries: **372**
+- Last collected: `2026-11-03T16:21:49Z`
+- Indexed entries: **374**
 
+- [Agent hooks in Claude Code, Cursor, and Codex explained](https://www.avanderlee.com/ai-development/agent-hooks-claude-code-cursor-codex)
+  **Published:** `2026-11-02`
+  **Topics:** AI Development · Developer Tools · Xcode
+  **NeKI brief:** Explains event-driven agent hooks through a build-output filtering example and compares configuration across three coding tools. Discusses when scripts can block actions, how failure behavior and timeouts matter, and why recurring stop hooks need limits.
+- [How the Xcode 27 MCP can lead to higher token costs when navigating the Simulator](https://www.avanderlee.com/ai-development/xcode-mcp-simulator-token-costs)
+  **Published:** `2026-10-26`
+  **Topics:** AI Development · Developer Tools · Xcode
+  **NeKI brief:** Compares Simulator accessibility output from Xcode’s MCP and RocketSim’s CLI, separating payload size from tool-call count and execution time. Explains the scripted benchmark’s limits and how compact hierarchies can reduce agent context consumption during navigation.
 - [SwiftUI Performance: Find Redraws in Xcode Instruments - SwiftLee](https://www.avanderlee.com/swiftui/swiftui-performance-xcode-instruments)
   **Published:** `2026-10-19T11:27:45+00:00`
   **Topics:** Performance · SwiftUI · Xcode

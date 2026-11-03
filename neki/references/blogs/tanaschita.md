@@ -3,9 +3,17 @@
 Third-party source index. It provides source attribution and routing metadata, not republished article content. Verify article conclusions independently before applying them.
 
 - Archive: [https://tanaschita.com/](https://tanaschita.com/)
-- Last collected: `2026-10-22T14:54:11Z`
-- Indexed entries: **198**
+- Last collected: `2026-11-03T16:21:49Z`
+- Indexed entries: **200**
 
+- [Adapting SwiftUI layouts for iPhone Duo](https://tanaschita.com/iphone-duo-adaptive-swiftui-layouts)
+  **Published:** `2026-11-02`
+  **Topics:** Hardware & Devices · Navigation & Deep Linking · SwiftUI
+  **NeKI brief:** Adapts list-detail navigation and table content to changing window space using NavigationSplitView and horizontalSizeClass. Keeps selection intact during presentation changes and distinguishes content-fitting decisions from device checks and decorative safe-area overrides.
+- [Testing callbacks with confirmations in Swift Testing](https://tanaschita.com/testing-swift-testing-confirmations)
+  **Published:** `2026-10-26`
+  **Topics:** Concurrency · Swift · Testing
+  **NeKI brief:** Verifies progress callbacks with Swift Testing confirmations and explicit event counts, including zero occurrences. Explains that confirmations stop observing when their closure returns, and why a continuation is preferable for a single callback result that arrives later.
 - [Understanding Xcode targets, schemes and build configurations](https://tanaschita.com/xcode-targets-schemes)
   **Topics:** Xcode
   **NeKI brief:** Explains how Xcode targets, schemes, and build configurations divide products and runtime settings. Useful for designing multi-app or multi-environment projects without hiding configuration in ad-hoc scripts.

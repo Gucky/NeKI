@@ -3,8 +3,70 @@
 Third-party source index. It provides source attribution and routing metadata, not republished article content. Verify article conclusions independently before applying them.
 
 - Archive: [https://iosdevtools.substack.com/archive](https://iosdevtools.substack.com/archive)
-- Last collected: `2026-10-22T15:00:02Z`
-- Indexed entries: **173**
+- Last collected: `2026-11-03T16:21:49Z`
+- Indexed entries: **175**
+
+## [iOS Dev Tools: Simulator Broker, SwiftPieces, Appstead](https://iosdevtools.substack.com/p/ios-dev-tools-simulator-broker-swiftpieces)
+
+- Published: `2026-10-29T17:30:48.266Z`
+
+**Topics:** AI Development · App Distribution & Store Operations · Combine & Reactive Programming · Objective-C & Cocoa · Swift · Xcode
+
+**Sections:** Simulator Broker · SwiftPieces · Appstead
+
+**NeKI brief:** Surveys tools for leasing shared simulators, installing self-contained SwiftUI components, and tracking App Store sales. Additional leads address agent memory, simulator RAM, disk growth, cloud Macs, and developer-cache cleanup.
+
+**Selected links:**
+- [Ramback](https://ramback.app/) — Article · Topics: AI Development · Developer Tools · macOS & AppKit · Performance
+  **NeKI brief:** Groups simulators, containers, daemons and dev servers by their originating tool or agent, then stops them through native commands. Documents protected databases, builds and pins plus CLI/MCP access, useful for assessing cleanup of abandoned development processes.
+- [Appstead](https://apps.apple.com/us/app/appstead-app-sales-dashboard/id6781631782) — Article · Topics: App Distribution & Store Operations · Developer Community & Business · Developer Tools
+  **NeKI brief:** Describes an App Store business dashboard that connects directly with App Store Connect API credentials. Isolated workspaces, review translation, exports and proceeds trends make it a lead for monitoring independent apps or keeping client portfolios separate.
+- [DiskFox](https://diskfox.app/) — Article · Topics: Developer Tools · macOS & AppKit · Performance
+  **NeKI brief:** Investigates disk growth by comparing storage scans, separating measured changes from inferred causes and recording reviewed cleanup actions. Explains local processing and regrowth monitoring, useful when large Xcode or simulator data needs evidence before removal.
+- [NoMac](https://nomac.app/) — Article · Topics: App Distribution & Store Operations · Security & Privacy · Testing
+  **NeKI brief:** Offers an agent-oriented cloud pipeline that creates signed iOS builds, installs them on a phone, sends them to TestFlight, and submits to the App Store. Its model avoids local Xcode and certificate handling.
+- [TrimyMac](https://trimymac.com/) — Article · Topics: Developer Tools · macOS & AppKit · Performance
+  **NeKI brief:** Describes a Mac cleanup workflow covering Xcode artifacts, package caches and duplicate files. Groups candidates for review and uses a recoverable holding area; its documented scan categories and free cleanup cap help assess fit before installing.
+- [Simulator Broker](https://github.com/fiveonecode/simulator-broker) — Source repository · Topics: AI Development · CI/CD & Automation · Developer Tools · Xcode
+  **NeKI brief:** Coordinates shared iOS Simulators through purpose-based aliases and leases managed by one local broker. Documents readiness checks, device reset policies and CLI workflows, useful when parallel human, agent and CI sessions otherwise compete for simulator state.
+- [OpenHistory](https://openhistory.sh/) — Article · Topics: AI Development · Developer Tools · macOS & AppKit · Security & Privacy
+  **NeKI brief:** Turns permitted macOS activity context into a local work timeline that agents can query through an authenticated MCP server. Explains capture exclusions, optional model providers and a redacted read-only agent view, useful for evaluating personal work-history tooling.
+- [NextReset](https://nextreset.ai/) — Article · Topics: AI Development · Developer Tools
+  **NeKI brief:** Combines a source-linked Codex reset history with an allowance countdown and an explicitly experimental forecast. Distinguishes automatic resets from credits that require redemption, making the tool’s evidence and coverage limits visible alongside its timing utilities.
+- [SwiftPieces](https://swiftpieces.com/) — Article · Topics: AI Development · Developer Tools · SwiftUI
+  **NeKI brief:** Catalogues self-contained SwiftUI components that can be copied or installed through a CLI or MCP registry. Explains platform baselines and Liquid Glass fallbacks while separating the free component collection from paid screens, flows and app templates.
+
+## [iOS Dev Tools: PaletteWright, Applore, Sukuji](https://iosdevtools.substack.com/p/ios-dev-tools-palettewright-applore)
+
+- Published: `2026-10-22T16:30:46.744Z`
+
+**Topics:** AI Development · App Distribution & Store Operations · Combine & Reactive Programming · Developer Tools · Objective-C & Cocoa · Swift
+
+**Sections:** PaletteWright · Applore · Sukuji
+
+**NeKI brief:** Collects developer tools for accessible semantic color systems, icon exploration, screenshot production, and typography. Further leads support physical-device agent interaction, parallel coding sessions, clipboard integration, and diagnosing Mac resource use.
+
+**Selected links:**
+- [PaletteWright](https://palettewright.com/) — Article · Topics: Accessibility · CI/CD & Automation · Developer Tools · Product Design
+  **NeKI brief:** Connects semantic color roles with declared contrast relationships, review states and versioned validation evidence. Describes handoff to Figma, SwiftUI and design tokens plus CLI/CI reports, useful for assessing a color-system workflow across design and code.
+- [Sukuji](https://sukuji.com/en) — Article · Topics: AI Development · App Distribution & Store Operations · Developer Tools · Localization
+  **NeKI brief:** Turns uploaded app captures into framed store screenshots with generated headlines and downloadable size packs. Describes multilingual variants and separate iPhone, iPad and Duo outputs, useful for comparing listing-production workflows and their free-generation limits.
+- [I Know My Mac](https://iknowmymac.com/) — Article · Topics: AI Development · Developer Tools · macOS & AppKit · Performance
+  **NeKI brief:** Groups Mac helper processes by app and retains history for diagnosing memory, storage and sleep problems. Developer-focused views connect agent sessions, leftover servers and project ports, while the page documents local diagnosis and optional network features.
+- [Applore](https://applore.app/) — Article · Topics: App Distribution & Store Operations · Developer Tools · Product Design
+  **NeKI brief:** Combines an app-icon reference library with redesign history, device previews and export tools. Explains how browsing differs from generated assets and paid AI credits, useful for researching visual direction before producing store-ready icon variants.
+- [Ampersand](https://apps.apple.com/us/app/ampersand-explore-typography/id6795253024) — Article · Topics: Developer Tools · Localization · Product Design
+  **NeKI brief:** Provides a typography browser for comparing Google Fonts through variable axes, glyphs, language coverage and metrics. Collections and editable sample text make it a practical reference tool when choosing and sharing typefaces for interface design.
+- [Zeptap](https://zeptap.com/) — Article · Topics: AI Development · Developer Tools · Testing
+  **NeKI brief:** Describes controlling a physical iPhone through USB screen capture and Bluetooth AssistiveTouch input exposed over local MCP. Explains setup and data flow, useful when comparing device automation that avoids installing a signed helper app on the phone.
+- [AgentAwake](https://syncedge.tech/en/agentawake) — Article · Topics: AI Development · Developer Tools · macOS & AppKit
+  **NeKI brief:** Keeps MacBook agent tasks running with the lid closed by combining work-detection hooks, caffeinate signals and CPU activity. Documents battery floors, thermal guards and watchdog restoration, useful for assessing unattended local-agent workflows.
+- [Farol](https://farol.sh/) — Article · Topics: AI Development · Developer Tools · macOS & AppKit
+  **NeKI brief:** Presents a native libghostty-based terminal for supervising parallel coding agents. Per-session status, task-specific Git worktrees and integrated diff review connect execution with human oversight, while menu bar and remote notifications expose sessions waiting for input.
+- [Just Copy](https://justcopy.app/) — Article · Topics: AI Development · Developer Tools · macOS & AppKit
+  **NeKI brief:** Keeps clipboard items in a visual tray with OCR search, smart folders and sequential Paste Stack behavior. Describes optional MCP access, capture exclusions and iCloud sync, useful for comparing local clipboard workflows and how agents can access them.
+- [Point and Yap](https://pointandyap.com/) — Article · Topics: AI Development · Developer Tools
+  **NeKI brief:** Captures spoken feedback together with the screen location a person points at, then exposes actionable items to coding agents through MCP. Describes an on-device speech workflow with explicit cancellation and completion tracking for visual interface fixes.
 
 ## [iOS Dev Tools: App Store Review Exporter, Shotnix, KelvinColor](https://iosdevtools.substack.com/p/ios-dev-tools-app-store-review-exporter)
 
@@ -3038,7 +3100,7 @@ Third-party source index. It provides source attribution and routing metadata, n
 
 **Selected links:**
 - [SwiftLint](https://github.com/realm/SwiftLint) — Source repository · Topics: Developer Tools · Swift
-  **NeKI brief:** Presents a concrete implementation of SwiftLint. Use it to compare API choices, state and layout trade-offs, and testing implications before adapting the pattern to a production Apple-platform codebase.
+  **NeKI brief:** Documents SwiftLint integration, configurable rule sets, and regex custom rules for enforcing project conventions. Distinguishes syntax-filtered lint rules from slower compiler-log analysis, and explains nested configuration and toolchain selection.
 - [Kingfisher](https://github.com/onevcat/Kingfisher) — Source repository · Topics: Developer Tools · Swift
   **NeKI brief:** Kingfisher provides asynchronous image downloading, caching, and processing for Swift applications. Follow its source for concrete pipeline and cache behavior, while checking current concurrency, format, and performance support.
 
@@ -3712,7 +3774,7 @@ Third-party source index. It provides source attribution and routing metadata, n
 
 **Selected links:**
 - [SwiftLint](https://github.com/realm/SwiftLint) — Source repository · Topics: Developer Tools · Swift
-  **NeKI brief:** Presents a concrete implementation of SwiftLint. Use it to compare API choices, state and layout trade-offs, and testing implications before adapting the pattern to a production Apple-platform codebase.
+  **NeKI brief:** Documents SwiftLint integration, configurable rule sets, and regex custom rules for enforcing project conventions. Distinguishes syntax-filtered lint rules from slower compiler-log analysis, and explains nested configuration and toolchain selection.
 - [Eureka](https://github.com/xmartlabs/Eureka) — Source repository · Topics: Developer Tools
   **NeKI brief:** Eureka provides a declarative form-building framework for iOS. Follow its source for concrete row, section, validation, and layout abstractions, then assess UIKit compatibility and maintenance for production use.
 - [SVProgressHUD](https://github.com/SVProgressHUD/SVProgressHUD) — Source repository · Topics: Developer Tools

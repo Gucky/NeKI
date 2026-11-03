@@ -3,9 +3,13 @@
 Third-party source index. It provides source attribution and routing metadata, not republished article content. Verify article conclusions independently before applying them.
 
 - Archive: [https://www.kodeco.com/archive](https://www.kodeco.com/archive)
-- Last collected: `2026-09-20T08:45:09Z`
-- Indexed entries: **1053**
+- Last collected: `2026-11-03T16:21:49Z`
+- Indexed entries: **1054**
 
+- [What’s New in Swift 6.4?](https://www.kodeco.com/53754585-what-s-new-in-swift-6-4)
+  **Published:** `2026-10-30T18:00:16Z`
+  **Topics:** Concurrency · Swift · Swift Package Manager · Testing
+  **NeKI brief:** Tours Swift 6.4 changes with migration examples for availability checks, memberwise initializers, diagnostics, asynchronous cleanup, and cancellation shielding. Later pages cover XCTest interoperability, weighted progress reporting, and the unified Swift Build toolchain.
 - [Moving from XCTest to Swift Testing | Kodeco](https://www.kodeco.com/53560697-moving-from-xctest-to-swift-testing)
   **Published:** `2026-09-20`
   **Topics:** Testing · Xcode

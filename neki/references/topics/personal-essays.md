@@ -4,8 +4,8 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** Personal and reflective writing from developer authors that does not make a technical claim.
 
-- Last collected: `2026-10-22T14:58:25Z`
-- Indexed links shown: **238**
+- Last collected: `2026-11-03T16:26:50Z`
+- Indexed links shown: **239**
 
 ## Direct-source reading
 
@@ -89,6 +89,9 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [Rosettes and Other Hidden Traces of Hamburg's Tram](https://go.peterfriese.dev/fun-rosettes-and-hidden-traces-of-hamburgs-tram?s=web&t=ext) — Not only Swift · Issue 108 — Article · Topics: Personal Essays
+  **Published:** `2026-10-28`
+  **NeKI brief:** Reconstructs Hamburg’s former tram network from historical maps and surviving street details. Connects rosettes, reused masts, buried rails, bus lanes, and depots to walking observations; broader personal and local-history reading rather than implementation guidance.
 - [ImplementedSE-0545SwiftPM Build Performance Debugging Options](https://github.com/apple/swift-evolution/blob/main/proposals/0545-build-debugging-options.md) — SwiftLee Weekly · Issue 346 — Source repository · Topics: Developer Community & Business · Developer Tools · Swift
   **Published:** `2026-10-20T14:04:07.000Z`
   **NeKI brief:** Proposes SwiftPM flags for Trace Event output and task backtraces across build-running commands. The generated timing, dependency, and optional stack data is intended to diagnose parallelism, invalidation, and clean or incremental build bottlenecks.
@@ -439,7 +442,7 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
   **NeKI brief:** Examines Exploring SwiftUI Apple Watch Performance, offering practical guidance on SwiftUI composition and layout behavior. Apply its examples to compare choices and spot edge cases, then verify historical SDK assumptions before production use.
 - [SwiftLint](https://github.com/realm/SwiftLint) — iOS Dev Weekly · Issue 431 — Source repository · Topics: Developer Tools · Personal Essays · Swift
   **Published:** `22nd November 2019`
-  **NeKI brief:** Presents a concrete implementation of SwiftLint. Use it to compare API choices, state and layout trade-offs, and testing implications before adapting the pattern to a production Apple-platform codebase.
+  **NeKI brief:** Documents SwiftLint integration, configurable rule sets, and regex custom rules for enforcing project conventions. Distinguishes syntax-filtered lint rules from slower compiler-log analysis, and explains nested configuration and toolchain selection.
 - [Getting Started With NSPersistentCloudKitContainer](https://www.andrewcbancroft.com/blog/ios-development/data-persistence/getting-started-with-nspersistentcloudkitcontainer) — iOS Dev Weekly · Issue 416 — Article · Topics: Core Data · Persistence & Synchronisation · Personal Essays
   **Published:** `9th August 2019`
   **NeKI brief:** Examines Getting Started With NSPersistentCloudKitContainer, offering practical guidance on data modeling and persistence trade-offs. Apply its examples to compare choices and spot edge cases, then verify historical SDK assumptions before production use.

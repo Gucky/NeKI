@@ -4,11 +4,14 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** Rendering, GPU work, image/audio/video processing, computer vision, and game-development techniques.
 
-- Last collected: `2026-10-22T15:00:02Z`
-- Indexed links shown: **910**
+- Last collected: `2026-11-03T16:26:50Z`
+- Indexed links shown: **924**
 
 ## Direct-source reading
 
+- [Driving SwiftUI animations with the hinge angle on iPhone Duo](https://nilcoalescing.com/blog/DrivingSwiftUIAnimationsWithTheHingeAngleOnIPhoneDuo) — Nil Coalescing · article catalogue
+  **Published:** `2026-10-27`
+  **NeKI brief:** Maps continuous hinge-angle changes into a clamped animation progress value, with explicit closed, fully open, and non-hinge states. Explains why fold-aware layout should use reserved regions or ArrangementView instead of updating on every hinge movement.
 - [Maths, Metal, Mandelbrot, and SwiftUI](https://blog.jacobstechtavern.com/p/maths-metal-mandelbrot) — Jacob’s Tech Tavern · newsletter edition
   **Published:** `2026-10-07T15:00:28.880Z`
   **NeKI brief:** Builds a Mandelbrot explorer with stitchable Metal shaders, escape-time coloring, and SwiftUI pan and zoom gestures. Explains the float32 precision ceiling and later refinements involving perturbation, gesture separation, caching, and smoother iteration coloring.
@@ -446,6 +449,48 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [iOS 27: Now Playing Framework](https://l.fatbobman.com/w0160-3) — Fatbobman’s Swift Weekly · Issue 160 — Article · Topics: App Services & Extensions · Graphics, Media & Games
+  **Published:** `2026-11-02T12:03:05.007Z`
+  **NeKI brief:** Models Now Playing metadata, playback snapshots, and remote commands in the same observable player representation. Explains session activation and teardown, the boundary with legacy Media Player APIs, and separate extensions for playback on external devices.
+- [Driving SwiftUI animations with the hinge angle on iPhone Duo](https://nilcoalescing.com/blog/DrivingSwiftUIAnimationsWithTheHingeAngleOnIPhoneDuo?ref=createwithswift.com) — Create with Swift · Issue 125 — Article · Topics: Graphics, Media & Games · Hardware & Devices · SwiftUI
+  **Published:** `2026-10-31T17:00:00.000Z`
+  **NeKI brief:** Maps continuous hinge-angle changes into a clamped animation progress value, with explicit closed, fully open, and non-hinge states. Explains why fold-aware layout should use reserved regions or ArrangementView instead of updating on every hinge movement.
+- [Nuke](https://github.com/kean/Nuke) — iOS Dev Weekly · Issue 774 — Source repository · Topics: Apple Platform Ecosystem · Developer Tools · Graphics, Media & Games
+  **Published:** `30th October 2026`
+  **NeKI brief:** Nuke provides image loading, caching, processing, and prefetching for Apple platforms, with UIKit and SwiftUI integrations. Use it when remote-image behavior needs explicit cache policy, progressive rendering, or processing pipelines beyond a minimal loader.
+- [Hit targets you can't see aren't affordances](https://en.kou-works.jp/blog/invisible-hit-targets) — Those Who Swift · Issue 290 — Article · Topics: Accessibility · Graphics, Media & Games · Product Design
+  **Published:** `2026-10-28T21:31:01.553Z`
+  **NeKI brief:** Uses a video editor to diagnose mismatched drawing and hit-testing coordinate spaces. Shows why shared position mappings, snapping, step controls, and visible draggable markers solve different parts of touch-target usability.
+- [Designing for iPhone Duo](https://pockity.app/blog/2026-10-23/duo-release) — Those Who Swift · Issue 290 — Article · Topics: Graphics, Media & Games · Product Design · SwiftUI
+  **Published:** `2026-10-28T21:31:01.553Z`
+  **NeKI brief:** Details Pockity’s fold-aware visual system using perceptual color mixing, eased gradient stops, and MeshGradient. Explains a custom list-detail wrapper that chooses sheet or split presentation while preserving pane identity across poses.
+- [iPhone Duo, Week One: What Developers Ran Into (iOS 27.1)](https://crunchybagel.com/updating-our-apps-for-iphone-duo?ref=ioscodereview.com) — iOS Code Review · Issue 93 — Article · Topics: Apple Platform Ecosystem · Graphics, Media & Games · Product Design · SwiftUI
+  **Published:** `2026-10-28T16:42:00.000Z`
+  **NeKI brief:** Compares Duo adaptations across habit, workout and word-game apps. Shows why one app adopts vertical controls while another disables them, and how seated layouts split interaction from glanceable exercise or game feedback across the two halves.
+- [Driving SwiftUI animations with the hinge angle on iPhone Duo](https://nilcoalescing.com/blog/DrivingSwiftUIAnimationsWithTheHingeAngleOnIPhoneDuo?ref=ioscodereview.com) — iOS Code Review · Issue 93 — Article · Topics: Graphics, Media & Games · Hardware & Devices · SwiftUI
+  **Published:** `2026-10-28T16:42:00.000Z`
+  **NeKI brief:** Maps continuous hinge-angle changes into a clamped animation progress value, with explicit closed, fully open, and non-hinge states. Explains why fold-aware layout should use reserved regions or ArrangementView instead of updating on every hinge movement.
+- [Driving SwiftUI animations with the hinge angle on iPhone Duo](https://go.peterfriese.dev/swiftui-driving-swiftui-animations-with-the-hinge-angle-on-iphone-duo?s=web&t=ext) — Not only Swift · Issue 108 — Article · Topics: Graphics, Media & Games · Hardware & Devices · SwiftUI
+  **Published:** `2026-10-28`
+  **NeKI brief:** Maps continuous hinge-angle changes into a clamped animation progress value, with explicit closed, fully open, and non-hinge states. Explains why fold-aware layout should use reserved regions or ArrangementView instead of updating on every hinge movement.
+- [App Store preview videos with Claude Code | Roland Leth](https://roland.leth.ro/blog/tech/app-store-preview-videos-with-claude-code) — SwiftLee Weekly · Issue 347 — Article · Topics: AI Development · App Distribution & Store Operations · Graphics, Media & Games
+  **Published:** `2026-10-27T15:03:04.000Z`
+  **NeKI brief:** Describes generating App Store previews as deterministic canvas frames piped to ffmpeg, sharing sample data with screenshots. Explains pixel checks, soundtrack fingerprints, and the maintenance risk of manually redrawing app views, with final playback reviewed by a person.
+- [Every iOS Haptic Pattern, With Code](https://l.fatbobman.com/w0159-03) — Fatbobman’s Swift Weekly · Issue 159 — Article · Topics: Graphics, Media & Games · SwiftUI · UIKit
+  **Published:** `2026-10-26T12:04:07.007Z`
+  **NeKI brief:** Compares UIKit generators, SwiftUI sensory feedback, and custom Core Haptics timelines with runnable examples. Covers engine lifecycle, parameter curves, AHAP files, device-specific silence, and testing feedback on hardware rather than relying on the Simulator.
+- [macOS/iOS Audio Ducking and Smooth Mixing: AVFoundation Pipelines and Concurrency Pitfalls](https://l.fatbobman.com/w0159-04) — Fatbobman’s Swift Weekly · Issue 159 — Article · Topics: Concurrency · Graphics, Media & Games · Swift
+  **Published:** `2026-10-26T12:04:07.007Z`
+  **NeKI brief:** Builds speech-aware audio ducking with fast attenuation, slower recovery, and generation-token debounce across utterance gaps. Connects that mixer to iOS audio-session competition and main-actor state handling, with separate macOS lifecycle considerations.
+- [open source](https://github.com/dmbfm/imageflow) — iOS Dev Weekly · Issue 773 — Source repository · Topics: Graphics, Media & Games · macOS & AppKit · Swift
+  **Published:** `23rd October 2026`
+  **NeKI brief:** Introduces a native macOS node-based image editor with non-destructive processing and GPU previews. The repository documents local builds and its Swift project structure, offering a concrete codebase for studying a document-based graphics workflow.
+- [cold season](https://github.com/saragordic/window-sweaters) — iOS Dev Weekly · Issue 773 — Source repository · Topics: Graphics, Media & Games · macOS & AppKit · Objective-C & Cocoa
+  **Published:** `23rd October 2026`
+  **NeKI brief:** Documents a macOS menu bar utility that draws patterned borders around focused windows. Source builds, per-app color rules and a private window API dependency make it a concrete desktop customization example with an explicit compatibility limitation.
+- [shared a link that shows you how to create a blueprint icon for your app](https://go.peterfriese.dev/tools-blueprint-debug-icons?s=web&t=ext) — Not only Swift · Issue 107 — Article · Topics: Developer Tools · Graphics, Media & Games
+  **Published:** `2026-10-22`
+  **NeKI brief:** Documents a command-line tool that converts Icon Composer files or asset-catalog icons into blueprint-style debug variants. Covers environment badges, Xcode build-configuration selection, and Vision-based tracing for flat icons while preserving source assets.
 - [Apple-style](https://github.com/npwitk/Macintosh-Skeletal-Filled) — iOS Dev Weekly · Issue 772 — Source repository · Topics: Graphics, Media & Games · Product Design
   **Published:** `16th October 2026`
   **NeKI brief:** Reconstructs Apple’s skeletal handwriting as static and variable OpenType fonts using recorded letter joins. Explains contextual alternates, modeled limitations, and installation; the derivative fonts are limited to personal, noncommercial use.
@@ -2678,8 +2723,6 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 - [Where to begin](http://mur.mu.rs/page6) — iOS Dev Weekly · Issue 3 — Article · Topics: Graphics, Media & Games
   **Published:** `19th August 2011`
   **NeKI brief:** The page is a publicly readable archive page containing the author's earlier posts and provides navigation into the site's technical writing.
-- [Blueprint icons for your apps](https://go.peterfriese.dev/tools-blueprint-debug-icons?s=web&t=ext) — Not only Swift · Issue 106 — Article · Topics: Developer Tools · Graphics, Media & Games
-  **NeKI brief:** Documents a command-line tool that converts Icon Composer files or asset-catalog icons into blueprint-style debug variants. Covers environment badges, Xcode build-configuration selection, and Vision-based tracing for flat icons while preserving source assets.
 - [Play](https://youtube.com/watch?v=qx5QWrKhxM8) — Not only Swift · Issue 98 — Video · Topics: AI Development · Apple Platform Ecosystem · Foundation & Data Formats
   **NeKI brief:** Demonstrates a Firebase bridge that makes Gemini models available through Apple’s Foundation Models-style API. Use it to compare a cloud-model fallback with on-device sessions while keeping authentication, privacy, latency, and API compatibility explicit.
 - [Play](https://youtube.com/watch?v=Y_Ov-ddMb24) — Not only Swift · Issue 97 — Video · Topics: Graphics, Media & Games · Swift · SwiftUI

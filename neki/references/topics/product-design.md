@@ -4,8 +4,8 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** App product, visual design, UX, branding, and design-to-code process.
 
-- Last collected: `2026-10-22T14:54:11Z`
-- Indexed links shown: **296**
+- Last collected: `2026-11-03T16:26:50Z`
+- Indexed links shown: **313**
 
 ## Direct-source reading
 
@@ -205,6 +205,57 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [Dynamic Type for Custom Fonts in SwiftUI - A 4-Line Fix](https://www.sagarunagar.com/blog/swiftui-custom-fonts-dynamic-type?ref=createwithswift.com) — Create with Swift · Issue 125 — Article · Topics: Accessibility · Product Design · SwiftUI
+  **Published:** `2026-10-31T17:00:00.000Z`
+  **NeKI brief:** Builds a custom-font modifier that combines ScaledMetric with fixedSize to avoid double scaling. Compares the built-in relativeTo alternative, named typography styles, accessibility-size layout changes, font registration, and manual verification.
+- [Design the interface for functionality not familiarity](https://lapcatsoftware.com/articles/2026/10/10.html) — iOS Dev Weekly · Issue 774 — Article · Topics: Hardware & Devices · macOS & AppKit · Product Design
+  **Published:** `30th October 2026`
+  **NeKI brief:** Challenges touch-screen Mac design based primarily on users’ existing habits. Compares physical controls, indirect pointing, device constraints, and learned interface power, arguing that functional suitability should outweigh familiarity when choosing interaction methods.
+- [Pocket Casts on iPhone Duo](https://kean.blog/post/pocket-casts-iphone-duo) — iOS Dev Weekly · Issue 774 — Article · Topics: AI Development · Product Design · SwiftUI · Testing · UIKit
+  **Published:** `30th October 2026`
+  **NeKI brief:** Explains Pocket Casts’ adaptation to horizontal safe areas and wider player layouts. Describes agent-driven screenshot sweeps, independent finding review, and acceptance-scenario regression runs, including simulator coverage gaps and nondeterministic testing costs.
+- [Hit targets you can't see aren't affordances](https://en.kou-works.jp/blog/invisible-hit-targets) — Those Who Swift · Issue 290 — Article · Topics: Accessibility · Graphics, Media & Games · Product Design
+  **Published:** `2026-10-28T21:31:01.553Z`
+  **NeKI brief:** Uses a video editor to diagnose mismatched drawing and hit-testing coordinate spaces. Shows why shared position mappings, snapping, step controls, and visible draggable markers solve different parts of touch-target usability.
+- [Designing Apps for iPhone Duo: Lessons From Adapting Three Apps](https://dxn.studio/blog/designing-apps-for-iphone-duo-lessons-from-adapting-three-apps) — Those Who Swift · Issue 290 — Article · Topics: Apple Platform Ecosystem · Product Design · SwiftUI
+  **Published:** `2026-10-28T21:31:01.553Z`
+  **NeKI brief:** Compares three app adaptations that use book, browsing, and tabletop layouts differently. Explains equal-page splits, displaced camera controls, persistent player sides, and restrained use of fold-aware features, with simulator-only camera verification explicitly limited.
+- [Designing for iPhone Duo](https://pockity.app/blog/2026-10-23/duo-release) — Those Who Swift · Issue 290 — Article · Topics: Graphics, Media & Games · Product Design · SwiftUI
+  **Published:** `2026-10-28T21:31:01.553Z`
+  **NeKI brief:** Details Pockity’s fold-aware visual system using perceptual color mixing, eased gradient stops, and MeshGradient. Explains a custom list-detail wrapper that chooses sheet or split presentation while preserving pane identity across poses.
+- [Dynamic Type for Custom Fonts in SwiftUI - A 4-Line Fix](https://www.sagarunagar.com/blog/swiftui-custom-fonts-dynamic-type) — Those Who Swift · Issue 290 — Article · Topics: Accessibility · Product Design · SwiftUI
+  **Published:** `2026-10-28T21:31:01.553Z`
+  **NeKI brief:** Builds a custom-font modifier that combines ScaledMetric with fixedSize to avoid double scaling. Compares the built-in relativeTo alternative, named typography styles, accessibility-size layout changes, font registration, and manual verification.
+- [A/B testing App Store screenshots on a small app](https://roland.leth.ro/blog/tech/ab-testing-app-store-screenshots-on-a-small-app) — Those Who Swift · Issue 290 — Article · Topics: AI Development · App Distribution & Store Operations · Product Design
+  **Published:** `2026-10-28T21:31:01.553Z`
+  **NeKI brief:** Plans Product Page Optimization rounds around distinct promises before refining visuals. Explains why sparse traffic cannot establish small lifts, and describes resumable screenshot uploads with ordered assets while leaving test submission for human review.
+- [iPhone Duo, Week One: What Developers Ran Into (iOS 27.1)](https://crunchybagel.com/updating-our-apps-for-iphone-duo?ref=ioscodereview.com) — iOS Code Review · Issue 93 — Article · Topics: Apple Platform Ecosystem · Graphics, Media & Games · Product Design · SwiftUI
+  **Published:** `2026-10-28T16:42:00.000Z`
+  **NeKI brief:** Compares Duo adaptations across habit, workout and word-game apps. Shows why one app adopts vertical controls while another disables them, and how seated layouts split interaction from glanceable exercise or game feedback across the two halves.
+- [Pocket Casts on iPhone Duo](https://go.peterfriese.dev/swiftui-pocket-casts-on-iphone-duo?s=web&t=ext) — Not only Swift · Issue 108 — Article · Topics: AI Development · Product Design · SwiftUI · Testing · UIKit
+  **Published:** `2026-10-28`
+  **NeKI brief:** Explains Pocket Casts’ adaptation to horizontal safe areas and wider player layouts. Describes agent-driven screenshot sweeps, independent finding review, and acceptance-scenario regression runs, including simulator coverage gaps and nondeterministic testing costs.
+- [Get your app working on iPhone Duo](https://appforce1.net/blog/get-your-app-working-on-iphone-duo) — SwiftUI Weekly · SwiftUI Weekly - Issue #243 — Article · Topics: Apple Platform Ecosystem · Product Design · SwiftUI · UIKit
+  **Published:** `2026-10-27T20:11:14.716Z`
+  **NeKI brief:** Proposes a bounded first Duo release: test device poses, remove screen-size assumptions, and validate vertical bars before inventing hinge features. Maps existing product needs to split layouts, arrangements, reserved regions, scene accessories, and camera APIs.
+- [iPhone Duo Changes SwiftUI Layouts: Here’s How to Adapt Your App](https://www.youtube.com/watch?v=bH5JdHgGW3o) — SwiftUI Weekly · SwiftUI Weekly - Issue #243 — Video · Topics: Apple Platform Ecosystem · Product Design · SwiftUI
+  **Published:** `2026-10-27T20:11:14.716Z`
+  **NeKI brief:** Demonstrates adapting a SwiftUI planner through toolbar priorities, sheet behavior, fold visualization, and primary-secondary arrangement panes. The detailed chapter guide includes compatibility helpers for older systems and reserved-region spacing around the hinge.
+- [The Problem With Waterfall](https://build.ms/2026/10/22/the-problem-with-waterfall) — SwiftLee Weekly · Issue 347 — Article · Topics: AI Development · Developer Career & Practice · Product Design
+  **Published:** `2026-10-27T15:03:04.000Z`
+  **NeKI brief:** Distinguishes intensive up-front agent planning from waterfall’s expensive feedback delays. Argues that short build-and-validation cycles make wrong ideas cheaper to reverse, while retaining user feedback and repeated experimentation as essential inputs.
+- [iPhone Duo](https://exploreswiftui.com/duo) — iOS Dev Weekly · Issue 773 — Article · Topics: Apple Platform Ecosystem · Product Design · SwiftUI
+  **Published:** `23rd October 2026`
+  **NeKI brief:** Collects SwiftUI examples across Duo postures and orientations with matching code and compatibility metadata. The visible toolbar example demonstrates prioritizing toolbar items during vertical compression, making the gallery useful for comparing adaptive control placement.
+- [PaletteWright](https://palettewright.com/) — iOS Dev Tools · iOS Dev Tools: PaletteWright, Applore, Sukuji — Article · Topics: Accessibility · CI/CD & Automation · Developer Tools · Product Design
+  **Published:** `2026-10-22T16:30:46.744Z`
+  **NeKI brief:** Connects semantic color roles with declared contrast relationships, review states and versioned validation evidence. Describes handoff to Figma, SwiftUI and design tokens plus CLI/CI reports, useful for assessing a color-system workflow across design and code.
+- [Applore](https://applore.app/) — iOS Dev Tools · iOS Dev Tools: PaletteWright, Applore, Sukuji — Article · Topics: App Distribution & Store Operations · Developer Tools · Product Design
+  **Published:** `2026-10-22T16:30:46.744Z`
+  **NeKI brief:** Combines an app-icon reference library with redesign history, device previews and export tools. Explains how browsing differs from generated assets and paid AI credits, useful for researching visual direction before producing store-ready icon variants.
+- [Ampersand](https://apps.apple.com/us/app/ampersand-explore-typography/id6795253024) — iOS Dev Tools · iOS Dev Tools: PaletteWright, Applore, Sukuji — Article · Topics: Developer Tools · Localization · Product Design
+  **Published:** `2026-10-22T16:30:46.744Z`
+  **NeKI brief:** Provides a typography browser for comparing Google Fonts through variable axes, glyphs, language coverage and metrics. Collections and editable sample text make it a practical reference tool when choosing and sharing typefaces for interface design.
 - [Apple-style](https://github.com/npwitk/Macintosh-Skeletal-Filled) — iOS Dev Weekly · Issue 772 — Source repository · Topics: Graphics, Media & Games · Product Design
   **Published:** `16th October 2026`
   **NeKI brief:** Reconstructs Apple’s skeletal handwriting as static and variable OpenType fonts using recorded letter joins. Explains contextual alternates, modeled limitations, and installation; the derivative fonts are limited to personal, noncommercial use.

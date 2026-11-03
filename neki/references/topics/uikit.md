@@ -4,11 +4,14 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** UIKit view controllers, controls, lifecycle, and interoperability with SwiftUI.
 
-- Last collected: `2026-10-22T14:58:25Z`
-- Indexed links shown: **749**
+- Last collected: `2026-11-03T16:26:50Z`
+- Indexed links shown: **757**
 
 ## Direct-source reading
 
+- [Size classes inside ArrangementView](https://sarunw.com/posts/arrangementview-inner-size-classes) — Sarunw · article catalogue
+  **Published:** `2026-10-26`
+  **NeKI brief:** Compares window and pane size classes inside ArrangementView across iOS 27.1 and 27.2. Documents a top-view inconsistency, a nested-container workaround, and matching SwiftUI/UIKit measurements across Duo poses and iPad orientations.
 - [How to use layoutMarginsGuide in UIKit | Sarunw](https://sarunw.com/posts/uikit-layoutmarginsguide) — Sarunw · article catalogue
   **Published:** `2026-10-16`
   **NeKI brief:** Pins UIKit content to layoutMarginsGuide to follow device-dependent system spacing. Separates safe-area contributions from margins, explains minimum-margin overrides, and shows how preservesSuperviewLayoutMargins aligns nested views with a controller's navigation content.
@@ -1684,6 +1687,27 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [Pocket Casts on iPhone Duo](https://kean.blog/post/pocket-casts-iphone-duo) — iOS Dev Weekly · Issue 774 — Article · Topics: AI Development · Product Design · SwiftUI · Testing · UIKit
+  **Published:** `30th October 2026`
+  **NeKI brief:** Explains Pocket Casts’ adaptation to horizontal safe areas and wider player layouts. Describes agent-driven screenshot sweeps, independent finding review, and acceptance-scenario regression runs, including simulator coverage gaps and nondeterministic testing costs.
+- [Nuke](https://github.com/kean/Nuke) — iOS Dev Weekly · Issue 774 — Source repository · Topics: Apple Platform Ecosystem · Developer Tools · Graphics, Media & Games
+  **Published:** `30th October 2026`
+  **NeKI brief:** Nuke provides image loading, caching, processing, and prefetching for Apple platforms, with UIKit and SwiftUI integrations. Use it when remote-image behavior needs explicit cache policy, progressive rendering, or processing pipelines beyond a minimal loader.
+- [Pocket Casts on iPhone Duo](https://go.peterfriese.dev/swiftui-pocket-casts-on-iphone-duo?s=web&t=ext) — Not only Swift · Issue 108 — Article · Topics: AI Development · Product Design · SwiftUI · Testing · UIKit
+  **Published:** `2026-10-28`
+  **NeKI brief:** Explains Pocket Casts’ adaptation to horizontal safe areas and wider player layouts. Describes agent-driven screenshot sweeps, independent finding review, and acceptance-scenario regression runs, including simulator coverage gaps and nondeterministic testing costs.
+- [Get your app working on iPhone Duo](https://appforce1.net/blog/get-your-app-working-on-iphone-duo) — SwiftUI Weekly · SwiftUI Weekly - Issue #243 — Article · Topics: Apple Platform Ecosystem · Product Design · SwiftUI · UIKit
+  **Published:** `2026-10-27T20:11:14.716Z`
+  **NeKI brief:** Proposes a bounded first Duo release: test device poses, remove screen-size assumptions, and validate vertical bars before inventing hinge features. Maps existing product needs to split layouts, arrangements, reserved regions, scene accessories, and camera APIs.
+- [Every iOS Haptic Pattern, With Code](https://l.fatbobman.com/w0159-03) — Fatbobman’s Swift Weekly · Issue 159 — Article · Topics: Graphics, Media & Games · SwiftUI · UIKit
+  **Published:** `2026-10-26T12:04:07.007Z`
+  **NeKI brief:** Compares UIKit generators, SwiftUI sensory feedback, and custom Core Haptics timelines with runnable examples. Covers engine lifecycle, parameter curves, AHAP files, device-specific silence, and testing feedback on hardware rather than relying on the Simulator.
+- [Apple Accessibility Skills](https://github.com/rgmez/apple-accessibility-skills) — Those Who Swift · Devs for Devs: The Tradeoffs Behind Modernizing an Existing iOS App — Source repository · Topics: Accessibility · Developer Tools · Swift
+  **Published:** `2026-10-25T21:02:33.678Z`
+  **NeKI brief:** Provides framework-specific accessibility audit skills for SwiftUI, UIKit, and AppKit. Defines severity-based findings and manual verification checklists across semantics, reading order, input methods, Dynamic Type, and visual accommodations, with localized fixes as the goal.
+- [Getting your app ready for iPhone Duo: what actually broke](https://skarol.dev/posts/getting-your-app-ready-for-iphone-duo) — iOS Dev Weekly · Issue 773 — Article · Topics: Apple Platform Ecosystem · SwiftUI · UIKit
+  **Published:** `23rd October 2026`
+  **NeKI brief:** Uses Lake’s UIKit and SwiftUI migration to expose fixed-phone assumptions: side safe areas, vertical controls, idiom checks and stale geometry. Supplies a three-pose audit and explains what simulator and XCUITest workflows can actually exercise.
 - [How We Got Duo Support in NetNewsWire](https://netnewswire.blog/2026/10/16/how-we-got-duo-support.html?ref=ioscodereview.com) — iOS Code Review · Issue 92 — Article · Topics: Hardware & Devices · UIKit
   **Published:** `2026-10-20T17:12:00.000Z`
   **NeKI brief:** Attributes NetNewsWire's iPhone Duo support to rebuilding with Xcode 27.1 while already using standard UIKit containers and size classes. Useful evidence for the maintenance benefits of native adaptive controls, with untested edge cases acknowledged.

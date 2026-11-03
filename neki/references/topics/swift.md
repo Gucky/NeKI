@@ -4,14 +4,26 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** Language features, standard-library use, compiler behaviour, and Swift evolution.
 
-- Last collected: `2026-10-22T14:58:25Z`
-- Indexed links shown: **8144**
+- Last collected: `2026-11-03T16:26:50Z`
+- Indexed links shown: **8163**
 
 ## Direct-source reading
 
 - [The End of Swift Talk · objc.io](https://www.objc.io/blog/2026/09/04/the-end-of-swift-talk) — objc.io · article catalogue
   **Published:** `2026-9-4`
   **NeKI brief:** Marks the conclusion of Swift Talk after 500 episodes and explains how existing videos remain available. It is community-history and catalogue context rather than a new implementation tutorial.
+- [What’s New in Swift 6.4?](https://www.kodeco.com/53754585-what-s-new-in-swift-6-4) — Kodeco / Ray Wenderlich archive · article catalogue
+  **Published:** `2026-10-30T18:00:16Z`
+  **NeKI brief:** Tours Swift 6.4 changes with migration examples for availability checks, memberwise initializers, diagnostics, asynchronous cleanup, and cancellation shielding. Later pages cover XCTest interoperability, weighted progress reporting, and the unified Swift Build toolchain.
+- [Interesting ways of using Swift optionals](https://www.swiftbysundell.com/articles/interesting-ways-of-using-swift-optionals) — Swift by Sundell · article catalogue
+  **Published:** `2026-10-30`
+  **NeKI brief:** Explores Optional.take(), direct enum switching with a nil case, and map/flatMap chains that avoid nested unwrapping. Builds a reusable isNil(or:) predicate to express state checks while keeping optional-handling code concise.
+- [Beta preview: CompilationTesting](https://www.pointfree.co/blog/posts/234-beta-preview-compilationtesting) — Point-Free · article catalogue
+  **Published:** `2026-10-26`
+  **NeKI brief:** Introduces compiler-diagnostic snapshots for Swift snippets, including code that must fail compilation. Demonstrates dependency and macro-plugin discovery plus language-mode configuration; the explanatory article is public, while the library beta requires Point-Free Max membership.
+- [Testing callbacks with confirmations in Swift Testing](https://tanaschita.com/testing-swift-testing-confirmations) — Tanaschita · article catalogue
+  **Published:** `2026-10-26`
+  **NeKI brief:** Verifies progress callbacks with Swift Testing confirmations and explicit event counts, including zero occurrences. Explains that confirmations stop observing when their closure returns, and why a continuation is preferable for a single callback result that arrives later.
 - [some View? without parentheses in Swift 6.4 | Sarunw](https://sarunw.com/posts/optional-opaque-and-existential-types) — Sarunw · article catalogue
   **Published:** `2026-10-16`
   **NeKI brief:** Explains Swift 6.4's parsing change for optional opaque and existential types, including some P? and any P?. Covers the remaining parentheses requirement for protocol compositions and compatibility with existing type spellings.
@@ -12739,6 +12751,66 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [AcceptedSE-0555`inout` overload of `BorrowingIteratorProtocol.skip(by:)`](https://github.com/apple/swift-evolution/blob/main/proposals/0555-iterable-inout-skip.md) — SwiftLee Weekly · Issue 348 — Source repository · Topics: Swift · Systems Programming
+  **Published:** `2026-11-03T15:05:23.000Z`
+  **NeKI brief:** Proposes an inout overload of BorrowingIteratorProtocol.skip(by:) that reports elements still to skip even after throwing. Explains default forwarding and continuation algorithms while warning that iterator resumability depends on each concrete type's post-error contract.
+- [Active ReviewSE-0560Build configuration conditionals for target dependencies](https://github.com/apple/swift-evolution/blob/main/proposals/0560-swiftpm-build-configuration-conditional-target-dependencies.md) — SwiftLee Weekly · Issue 348 — Source repository · Topics: Swift · Swift Package Manager
+  **Published:** `2026-11-03T15:05:23.000Z`
+  **NeKI brief:** Proposes conditional SwiftPM target dependencies for debug and release configurations. Explains combining configuration, platform, and trait conditions while keeping dependency resolution unchanged and guarding source references separately when a target is omitted.
+- [Interesting Ways of Using Swift Optionals](https://l.fatbobman.com/w0160-1) — Fatbobman’s Swift Weekly · Issue 160 — Article · Topics: Functional Programming · Swift
+  **Published:** `2026-11-02T12:03:05.007Z`
+  **NeKI brief:** Explores Optional.take(), direct enum switching with a nil case, and map/flatMap chains that avoid nested unwrapping. Builds a reusable isNil(or:) predicate to express state checks while keeping optional-handling code concise.
+- [szt: An Ultra-Fast Disk Usage Analyzer Written in Swift](https://l.fatbobman.com/w0160-11) — Fatbobman’s Swift Weekly · Issue 160 — Article · Topics: Developer Tools · Performance · Swift · Systems Programming
+  **Published:** `2026-11-02T12:03:05.007Z`
+  **NeKI brief:** Explains a Swift disk-usage scanner that batches filesystem metadata reads and distributes directory work across limited threads. Documents physical versus apparent size, hard-link and cloud-file handling, and a size-ranked tree constrained to the terminal.
+- [Interesting ways of using Swift optionals](https://www.swiftbysundell.com/articles/interesting-ways-of-using-swift-optionals?ref=createwithswift.com) — Create with Swift · Issue 125 — Article · Topics: Functional Programming · Swift
+  **Published:** `2026-10-31T17:00:00.000Z`
+  **NeKI brief:** Explores Optional.take(), direct enum switching with a nil case, and map/flatMap chains that avoid nested unwrapping. Builds a reusable isNil(or:) predicate to express state checks while keeping optional-handling code concise.
+- [Nuke](https://github.com/kean/Nuke) — iOS Dev Weekly · Issue 774 — Source repository · Topics: Apple Platform Ecosystem · Developer Tools · Graphics, Media & Games
+  **Published:** `30th October 2026`
+  **NeKI brief:** Nuke provides image loading, caching, processing, and prefetching for Apple platforms, with UIKit and SwiftUI integrations. Use it when remote-image behavior needs explicit cache policy, progressive rendering, or processing pipelines beyond a minimal loader.
+- [Michael Tsai - Blog - Getting a File Path From a Swift URLGetting a File Path From a Swift URLMichael J. Tsai](https://mjtsai.com/blog/2026/10/20/getting-a-file-path-from-a-swift-url?ref=ioscodereview.com) — iOS Code Review · Issue 93 — Article · Topics: Code Quality · Foundation & Data Formats · Swift
+  **Published:** `2026-10-28T16:42:00.000Z`
+  **NeKI brief:** Examines why replacing URL.path with Xcode’s suggested API can change percent encoding or base-URL resolution. Compares absoluteURL and FilePath alternatives and highlights mixed-OS behavior, useful when reviewing file-path migrations rather than accepting a mechanical fix.
+- [AcceptedSE-0550@instrumentation attribute for functions](https://github.com/apple/swift-evolution/blob/main/proposals/0550-nosanitize-attribute.md) — SwiftLee Weekly · Issue 347 — Source repository · Topics: Developer Tools · Performance · Swift · Systems Programming
+  **Published:** `2026-10-27T15:03:04.000Z`
+  **NeKI brief:** Defines @instrumentation(disable:) for selectively disabling sanitizer or coverage instrumentation, with reset behavior for nested closures. Introduces moduleInstrumentation checks and explains why forced inlining conflicts with preserving an uninstrumented callee.
+- [AcceptedSE-0557Add `RawSpan` primitive to `Hasher`](https://github.com/apple/swift-evolution/blob/main/proposals/0557-hasher-rawspan-primitive.md) — SwiftLee Weekly · Issue 347 — Source repository · Topics: Swift · Systems Programming
+  **Published:** `2026-10-27T15:03:04.000Z`
+  **NeKI brief:** Proposes Hasher.combine(bytes:) accepting RawSpan so contiguous bytes can be hashed without constructing an UnsafeRawBufferPointer. Explains source compatibility and why the primitive remains useful even if RawSpan later adopts Hashable.
+- [Active ReviewSE-0559Add `bidiClass` to `Unicode.Scalar.Properties`](https://github.com/apple/swift-evolution/blob/main/proposals/0559-unicode-bidi-class.md) — SwiftLee Weekly · Issue 347 — Source repository · Topics: Foundation & Data Formats · Localization · Swift
+  **Published:** `2026-10-27T15:03:04.000Z`
+  **NeKI brief:** Proposes Unicode scalar bidiClass access for bidirectional text handling, including isolate-wrapping decisions. Explains a compact raw-value representation that accommodates future classes, its required default switch case, and why runtime Unicode data prevents back-deployment.
+- [macOS/iOS Audio Ducking and Smooth Mixing: AVFoundation Pipelines and Concurrency Pitfalls](https://l.fatbobman.com/w0159-04) — Fatbobman’s Swift Weekly · Issue 159 — Article · Topics: Concurrency · Graphics, Media & Games · Swift
+  **Published:** `2026-10-26T12:04:07.007Z`
+  **NeKI brief:** Builds speech-aware audio ducking with fast attenuation, slower recovery, and generation-token debounce across utterance gaps. Connects that mixer to iOS audio-session competition and main-actor state handling, with separate macOS lifecycle considerations.
+- [Apple Accessibility Skills](https://github.com/rgmez/apple-accessibility-skills) — Those Who Swift · Devs for Devs: The Tradeoffs Behind Modernizing an Existing iOS App — Source repository · Topics: Accessibility · Developer Tools · Swift
+  **Published:** `2026-10-25T21:02:33.678Z`
+  **NeKI brief:** Provides framework-specific accessibility audit skills for SwiftUI, UIKit, and AppKit. Defines severity-based findings and manual verification checklists across semantics, reading order, input methods, Dynamic Type, and visual accommodations, with localized fixes as the goal.
+- [Swift Comments That Matter](https://github.com/rgmez/swift-comments-that-matter) — Those Who Swift · Devs for Devs: The Tradeoffs Behind Modernizing an Existing iOS App — Source repository · Topics: AI Development · Code Quality · Swift
+  **Published:** `2026-10-25T21:02:33.678Z`
+  **NeKI brief:** Offers a Swift comment-review standard that favors enforceable contracts and refactoring before explanatory prose. Uses stale-response and token-refresh examples to distinguish implementation repetition from invariants, concurrency risks, evidence, and useful public API documentation.
+- [Swift Forums discussion](https://forums.swift.org/t/dont-see-any-deprecation-warning-due-to-deprecated-100000-0-whats-the-rationale-for-marking-it-this-way/38404) — Those Who Swift · Devs for Devs: The Tradeoffs Behind Modernizing an Existing iOS App — Article · Topics: Code Quality · Swift · SwiftUI
+  **Published:** `2026-10-25T21:02:33.678Z`
+  **NeKI brief:** Explains historical SwiftUI soft-deprecation annotations whose distant version values suppress current compiler warnings. The discussion distinguishes discouraged APIs from diagnosed deprecations and records why raising deployment targets became an invalid workaround.
+- [custom rules configuration](https://github.com/realm/SwiftLint) — Those Who Swift · Devs for Devs: The Tradeoffs Behind Modernizing an Existing iOS App — Source repository · Topics: Developer Tools · Swift
+  **Published:** `2026-10-25T21:02:33.678Z`
+  **NeKI brief:** Documents SwiftLint integration, configurable rule sets, and regex custom rules for enforcing project conventions. Distinguishes syntax-filtered lint rules from slower compiler-log analysis, and explains nested configuration and toolchain selection.
+- [open source](https://github.com/dmbfm/imageflow) — iOS Dev Weekly · Issue 773 — Source repository · Topics: Graphics, Media & Games · macOS & AppKit · Swift
+  **Published:** `23rd October 2026`
+  **NeKI brief:** Introduces a native macOS node-based image editor with non-destructive processing and GPU previews. The repository documents local builds and its Swift project structure, offering a concrete codebase for studying a document-based graphics workflow.
+- [Swift Logging: Use OSLog Instead of print()](https://go.peterfriese.dev/swift-logging-use-oslog-instead-of-print?s=web&t=ext) — Not only Swift · Issue 107 — Article · Topics: Developer Tools · Performance · Security & Privacy · Swift
+  **Published:** `2026-10-22`
+  **NeKI brief:** Replaces print-based diagnostics with categorized Logger messages and deliberate severity levels. Shows privacy annotations, deferred formatting, Console filters, command-line streaming, and a staged migration that prioritizes error and lifecycle paths.
+- [Factory](https://go.peterfriese.dev/factory-issue-107?s=web&t=ext) — Not only Swift · Issue 107 — Article · Topics: Dependency Injection · Swift · SwiftUI
+  **Published:** `2026-10-22`
+  **NeKI brief:** Factory is a Swift dependency-injection container using property wrappers and scoped registrations for SwiftUI and UIKit. Use it when dependency overrides must be concise in previews and tests, while keeping registration ownership visible.
+- [Resolver](https://go.peterfriese.dev/resolver-issue-107?s=web&t=ext) — Not only Swift · Issue 107 — Article · Topics: Dependency Injection · Swift
+  **Published:** `2026-10-22`
+  **NeKI brief:** This source repository covers Resolver's dependency-injection approach and its deprecated status. It gives iOS and Swift developers a concrete starting point to assess the workflow, implementation boundaries, operational trade-offs, and project fit before adopting it.
+- [Swift package](https://go.peterfriese.dev/swift-package?s=web&t=ext) — Not only Swift · Issue 107 — Article · Topics: AI Development · Architecture · Swift
+  **Published:** `2026-10-22`
+  **NeKI brief:** Bridges typed Foundation Models sessions to decision-model backends through schema translation and response synthesis. The README demonstrates backend selection, package traits, confidence-based routing, offline execution, and authenticated proxy transport for mobile deployments.
 - [enumerated() Gives You an Offset, Not an Index](https://nativefirstapp.com/blog/enumerated-offset-is-not-an-index-swift) — Those Who Swift · Issue 289 — Article · Topics: Code Quality · Foundation & Data Formats · Swift
   **Published:** `2026-10-21T21:27:18.079Z`
   **NeKI brief:** Demonstrates an ArraySlice crash caused by using enumerated offsets as collection indices. Replaces subscripting with collection.indices or zip(indices, collection), while retaining offsets for display numbering.
@@ -12790,15 +12862,9 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 - [AcceptedSE-0553Task Identity](https://github.com/apple/swift-evolution/blob/main/proposals/0553-task-identity.md) — SwiftLee Weekly · Issue 345 — Source repository · Topics: Developer Tools · Performance · Swift
   **Published:** `2026-10-13T13:21:18.000Z`
   **NeKI brief:** Proposes a cheap process-unique Task.ID for tracing, structured logs, and profilers across suspension points. Useful for evaluating always-on task attribution without relying on pointer identity or expensive closure-based inspection.
-- [Active ReviewSE-0555`inout` overload of `BorrowingIteratorProtocol.skip(by:)`](https://github.com/apple/swift-evolution/blob/main/proposals/0555-iterable-inout-skip.md) — SwiftLee Weekly · Issue 345 — Source repository · Topics: Swift · Systems Programming
-  **Published:** `2026-10-13T13:21:18.000Z`
-  **NeKI brief:** Proposes an inout overload of BorrowingIteratorProtocol.skip(by:) that reports elements still to skip even after throwing. Explains default forwarding and continuation algorithms while warning that iterator resumability depends on each concrete type's post-error contract.
 - [Active ReviewSE-0556Cell, ConstCell, and Volatile](https://github.com/apple/swift-evolution/blob/main/proposals/0556-cell.md) — SwiftLee Weekly · Issue 345 — Source repository · Topics: Concurrency · Swift · Systems Programming
   **Published:** `2026-10-13T13:21:18.000Z`
   **NeKI brief:** Proposes Cell and ConstCell wrappers for memory that cannot satisfy Swift's exclusivity guarantees, plus Volatile for explicit hardware-facing loads and stores. Explains composition with spans, lifetime preservation, and why synchronization remains a separate responsibility.
-- [Active ReviewSE-0557Add `RawSpan` primitive to `Hasher`](https://github.com/apple/swift-evolution/blob/main/proposals/0557-hasher-rawspan-primitive.md) — SwiftLee Weekly · Issue 345 — Source repository · Topics: Swift · Systems Programming
-  **Published:** `2026-10-13T13:21:18.000Z`
-  **NeKI brief:** Proposes Hasher.combine(bytes:) accepting RawSpan so contiguous bytes can be hashed without constructing an UnsafeRawBufferPointer. Explains source compatibility and why the primitive remains useful even if RawSpan later adopts Hashable.
 - [Using Swift’s ‘some’ keyword beyond SwiftUI](https://www.swiftbysundell.com/articles/using-swifts-some-keyword-beyond-swiftui?ref=createwithswift.com) — Create with Swift · Issue 123 — Article · Topics: Swift · SwiftUI
   **Published:** `2026-10-09T16:00:00.000Z`
   **NeKI brief:** Uses opaque result types to hide complex concrete generic return types while preserving a single underlying type. The examples show where some improves API boundaries outside SwiftUI and where ordinary protocol values behave differently.
@@ -12925,9 +12991,6 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 - [Early Design Explorations for iPhone Duo Layouts](https://www.swiftjectivec.com/early-design-explorations-for-iphone-duo-layouts) — SwiftLee Weekly · Issue 342 — Article · Topics: Swift
   **Published:** `2026-09-22T14:09:31.000Z`
   **NeKI brief:** Shows early Elite Hoops layout sketches for open, closed, and folded iPhone Duo poses. The design exercise explores how existing content can expand into new space without gating core features by device.
-- [Active ReviewSE-0550@noSanitize attribute for functions](https://github.com/apple/swift-evolution/blob/main/proposals/0550-nosanitize-attribute.md) — SwiftLee Weekly · Issue 342 — Source repository · Topics: Developer Tools · Swift
-  **Published:** `2026-09-22T14:09:31.000Z`
-  **NeKI brief:** Proposes a function-level noSanitize attribute and a sanitized compilation condition so selected sanitizer instrumentation can be disabled deliberately. Useful for reviewing false-positive and performance cases alongside the inlining constraints.
 - [How SwiftUI animation works](https://l.fatbobman.com/w0154-03) — Fatbobman’s Swift Weekly · Issue 154 — Article · Topics: Swift · SwiftUI
   **Published:** `2026-09-21T12:01:38.360Z`
   **NeKI brief:** Traces SwiftUI animation from state changes through transactions and sampled values to Core Animation presentation, using OpenSwiftUI as an explanatory implementation. Useful when debugging interruption and frame updates beyond the surface animation modifier.
@@ -14470,9 +14533,6 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 - [dadederk/iOS-Accessibility-Agent-Skill](https://github.com/dadederk/iOS-Accessibility-Agent-Skill) — SwiftLee Weekly · Issue 314 — Source repository · Topics: Accessibility · Developer Tools · Swift
   **Published:** `2026-03-10T15:03:18.000Z`
   **NeKI brief:** Provides the linked Swift or Apple-platform source repository for dadederk/iOS-Accessibility-Agent-Skill. Use it to inspect proposal details, implementation code, or release changes directly, while checking compatibility and maintenance status before adopting it.
-- [one from Roberto Gómez](https://github.com/rgmez/apple-accessibility-skills) — SwiftLee Weekly · Issue 314 — Source repository · Topics: Accessibility · Developer Tools · Swift
-  **Published:** `2026-03-10T15:03:18.000Z`
-  **NeKI brief:** Points to one from Roberto Gómez, an open-source implementation or issue with concrete code and discussion that can inform Apple-platform development decisions.
 - [Pasquale Vittoriosi](https://github.com/PasqualeVittoriosi/swift-accessibility-skill) — SwiftLee Weekly · Issue 314 — Source repository · Topics: Accessibility · Developer Tools · Swift
   **Published:** `2026-03-10T15:03:18.000Z`
   **NeKI brief:** Points to Pasquale Vittoriosi, an open-source implementation or issue with concrete code and discussion that can inform Apple-platform development decisions.
@@ -18310,9 +18370,6 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 - [Kingfisher](https://github.com/onevcat/Kingfisher) — iOS Dev Tools · [May 2nd] iOS Dev Tools: ShipThatApp, Kingfisher, SwiftLint — Source repository · Topics: Developer Tools · Swift
   **Published:** `2024-05-02T15:20:25.175Z`
   **NeKI brief:** Kingfisher provides asynchronous image downloading, caching, and processing for Swift applications. Follow its source for concrete pipeline and cache behavior, while checking current concurrency, format, and performance support.
-- [SwiftLint](https://github.com/realm/SwiftLint) — iOS Dev Tools · [May 2nd] iOS Dev Tools: ShipThatApp, Kingfisher, SwiftLint — Source repository · Topics: Developer Tools · Swift
-  **Published:** `2024-05-02T15:20:25.175Z`
-  **NeKI brief:** Presents a concrete implementation of SwiftLint. Use it to compare API choices, state and layout trade-offs, and testing implications before adapting the pattern to a production Apple-platform codebase.
 - [How to Mirror Any View in SwiftUI?](https://holyswift.app/how-to-invert-any-view-in-swiftui) — SwiftUI Weekly · SwiftUI Weekly - Issue #184 — Article · Topics: Swift · SwiftUI
   **Published:** `2024-04-29T19:19:04.048Z`
   **NeKI brief:** Explains Hallo vrienden en familie, Leo hier. Today, we will talk about how to invert or mirror any view in SwiftUI. Useful when implementing this SwiftUI concern and comparing the page's concrete API and layout choices with the requirements of a production interface.

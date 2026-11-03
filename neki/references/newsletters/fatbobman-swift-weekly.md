@@ -3,8 +3,74 @@
 Third-party source index. It provides source attribution and routing metadata, not republished article content. Verify article conclusions independently before applying them.
 
 - Archive: [https://weekly.fatbobman.com/archive](https://weekly.fatbobman.com/archive)
-- Last collected: `2026-10-22T14:58:25Z`
-- Indexed entries: **158**
+- Last collected: `2026-11-03T16:26:50Z`
+- Indexed entries: **160**
+
+## [Issue 160](https://weekly.fatbobman.com/p/fatbobmans-swift-weekly-160)
+
+- Published: `2026-11-02T12:03:05.007Z`
+
+**Topics:** App Distribution & Store Operations · macOS & AppKit · Performance · Swift · SwiftUI · Xcode
+
+**Sections:** The Case of the Rapidly Disappearing Disk Space · Recent Recommendations · Tools
+
+**NeKI brief:** Uses runaway temporary files and retained backup snapshots to explain storage risks in agent workflows. Reading spans Swift optionals, SwiftUI performance and fold layouts, compatible dependency-injection APIs, isolated verification environments, and Mac packaging tools.
+
+**Selected links:**
+- [Run Multiple Claude Code Agents on the Same Xcode Project](https://l.fatbobman.com/w0160-7) — Article · Topics: AI Development · Developer Tools · Testing · Xcode
+  **NeKI brief:** Demonstrates parallel coding agents silently overwriting each other’s app on a shared simulator despite separate worktrees. Uses stamped build numbers to expose the collision, then isolates simulator UDIDs and DerivedData per session.
+- [SwiftyDMG: A Native SwiftUI App for Creating DMG Images](https://l.fatbobman.com/w0160-9) — Article · Topics: App Distribution & Store Operations · Developer Tools · macOS & AppKit · SwiftUI
+  **NeKI brief:** Provides a SwiftUI disk-image packaging workspace with draggable Finder layout, custom artwork, and detailed build logs. The repository explains Finder services and the packaging libraries, while separating current features from planned signing and reusable presets.
+- [SwiftUI Performance: Find Redraws in Xcode Instruments](https://l.fatbobman.com/w0160-2) — Article · Topics: Performance · SwiftUI · Xcode
+  **NeKI brief:** Profiles a focused interaction with Instruments' SwiftUI template, then follows View Body Updates from hierarchy totals to individual durations and root causes. Distinguishes expensive updates from frequent cheap redraws and calls for repeat measurements after changes.
+- [szt: An Ultra-Fast Disk Usage Analyzer Written in Swift](https://l.fatbobman.com/w0160-11) — Article · Topics: Developer Tools · Performance · Swift · Systems Programming
+  **NeKI brief:** Explains a Swift disk-usage scanner that batches filesystem metadata reads and distributes directory work across limited threads. Documents physical versus apparent size, hard-link and cloud-file handling, and a size-ranked tree constrained to the terminal.
+- [Interesting Ways of Using Swift Optionals](https://l.fatbobman.com/w0160-1) — Article · Topics: Functional Programming · Swift
+  **NeKI brief:** Explores Optional.take(), direct enum switching with a nil case, and map/flatMap chains that avoid nested unwrapping. Builds a reusable isNil(or:) predicate to express state checks while keeping optional-handling code concise.
+- [iOS 27: Now Playing Framework](https://l.fatbobman.com/w0160-3) — Article · Topics: App Services & Extensions · Graphics, Media & Games
+  **NeKI brief:** Models Now Playing metadata, playback snapshots, and remote commands in the same observable player representation. Explains session activation and teardown, the boundary with legacy Media Player APIs, and separate extensions for playback on external devices.
+- [SwiftUI Text Interpolation Beyond Plain Strings](https://l.fatbobman.com/w0160-5) — Article · Topics: Foundation & Data Formats · Localization · SwiftUI
+  **NeKI brief:** Uses Text interpolation to keep formatted numbers, live dates, styled text, and symbols inside a single localizable sentence. Explains when String variables bypass those overloads and when runtime styling calls for AttributedString instead.
+- [Positioning SwiftUI Views Around the Fold on iPhone Duo](https://l.fatbobman.com/w0160-4) — Article · Topics: Hardware & Devices · SwiftUI
+  **NeKI brief:** Reworks an adaptive book grid around reserved division regions instead of letting columns cross the fold. Reading inactive regions keeps an even column count while flat, reducing item movement when fold avoidance becomes active.
+- [PreviewMD: Quick Look and Markdown Reader for macOS](https://l.fatbobman.com/w0160-10) — Article · Topics: Developer Tools · macOS & AppKit
+  **NeKI brief:** Combines native macOS document handling and Quick Look with a bundled offline Markdown renderer. The repository describes source/preview synchronization, local export workflows, test commands, and the boundary between Swift system integration and web presentation.
+- [Applying for an ICP Filing Exemption for Apps on China’s App Store](https://l.fatbobman.com/w0160-8) — Article · Topics: App Distribution & Store Operations
+  **NeKI brief:** Documents one developer’s ICP filing exception request for a mainly local-data app on China’s App Store. Walks through support contact, app-specific declarations, signed PDF submission, and approval limits without presenting the outcome as a general exemption.
+
+## [Issue 159](https://weekly.fatbobman.com/p/fatbobmans-swift-weekly-159)
+
+- Published: `2026-10-26T12:04:07.007Z`
+
+**Topics:** Concurrency · Cross-Platform & Web · macOS & AppKit · Personal Essays · Swift · Testing
+
+**Sections:** When Apps Are No Longer Tied to a Specific Operating System · Recent Recommendations · Tools
+
+**NeKI brief:** Compares compatibility layers, simulator-hosted apps, and hidden virtual machines as routes across operating-system boundaries. Further reading examines haptics, audio concurrency, nested hosting-view teardown, realtime voice tool contracts, and measured agent-context overhead.
+
+**Selected links:**
+- [Why Tuist should build the harness on top of compute](https://l.fatbobman.com/w0159-07) — Article · Topics: AI Development · CI/CD & Automation · Developer Community & Business · Developer Tools
+  **NeKI brief:** Argues that Tuist’s opportunity lies in an agent experience above interchangeable compute, informed by build and test data. Proposes native mobile workflows, proactive flaky-test repair, and bring-your-own-model access as a product direction rather than an implemented contract.
+- [The remote development mirage](https://pepicrft.me/blog/remote-development-mirage) — Article · Topics: AI Development · CI/CD & Automation · Developer Community & Business · Developer Tools
+  **NeKI brief:** Questions remote-development sandboxes by separating provider billing incentives from developers’ local tooling and artifact needs. Identifies build-farm scaling and organization-run agents as stronger uses for rented compute, presenting a developer’s perspective on the trade-offs.
+- [The automation graph agents need](https://pepicrft.me/blog/the-automation-graph-agents-need) — Article · Topics: AI Development · Architecture · CI/CD & Automation · Developer Tools
+  **NeKI brief:** Proposes a dependency graph that tells coding agents which validation, context, and human reviews follow a change. Extends build-style fingerprinting to reusable decisions and explores fetching only the affected repository slice across providers.
+- [SimRun: Run iOS Apps in Independent Mac Windows](https://l.fatbobman.com/w0159-09) — Article · Topics: Developer Tools · macOS & AppKit · Testing · Xcode
+  **NeKI brief:** Runs existing iOS Simulator builds in standalone Mac windows and exposes profiles, scripting, and inspection tools. The repository documents an experimental runtime requiring disabled SIP, with unsandboxed apps and behavior that differs from device testing.
+- [Running Mac apps on Cutefish](https://l.fatbobman.com/w0159-01) — Article · Topics: Cross-Platform & Web · macOS & AppKit · Systems Programming
+  **NeKI brief:** Describes Cutefish’s reimplementation of macOS interfaces for running unchanged graphical Mac apps on Linux. Covers Mach-O loading, AppKit and SwiftUI compatibility experiments, measured rendering costs, and limitations around Apple services and App Store distribution.
+- [Every iOS Haptic Pattern, With Code](https://l.fatbobman.com/w0159-03) — Article · Topics: Graphics, Media & Games · SwiftUI · UIKit
+  **NeKI brief:** Compares UIKit generators, SwiftUI sensory feedback, and custom Core Haptics timelines with runnable examples. Covers engine lifecycle, parameter curves, AHAP files, device-specific silence, and testing feedback on hardware rather than relying on the Simulator.
+- [macOS/iOS Audio Ducking and Smooth Mixing: AVFoundation Pipelines and Concurrency Pitfalls](https://l.fatbobman.com/w0159-04) — Article · Topics: Concurrency · Graphics, Media & Games · Swift
+  **NeKI brief:** Builds speech-aware audio ducking with fast attenuation, slower recovery, and generation-token debounce across utterance gaps. Connects that mixer to iOS audio-session competition and main-actor state handling, with separate macOS lifecycle considerations.
+- [Mac Android Subsystem: Bringing Android Apps to the Mac Desktop](https://l.fatbobman.com/w0159-10) — Article · Topics: Cross-Platform & Web · macOS & AppKit · Systems Programming
+  **NeKI brief:** Integrates Android apps into individual macOS windows by combining LineageOS, QEMU, and Apple’s Hypervisor framework. The repository explains app launchers, notification and clipboard bridges, virtual displays, build layout, and the absence of Google services.
+- [How I built Live Voice: one tool contract, six realtime voice providers](https://l.fatbobman.com/w0159-06) — Article · Topics: AI Development · Architecture · Cross-Platform & Web · Security & Privacy
+  **NeKI brief:** Shares one tool schema across iOS, Android, and a hosted voice relay while adapting differing audio rates and function-call formats. Describes effect-based confirmations and undo, bounded relay messages, entitlement checks, and provider-specific vision behavior.
+- [My Claude Code loads 39.6k tokens before I type anything — here’s where they go](https://l.fatbobman.com/w0159-08) — Article · Topics: AI Development · Developer Tools
+  **NeKI brief:** Audits one Claude Code session’s startup context, separating loaded instructions from deferred tools and cached billing. Shows how to measure memory, skill, and agent overhead before deduplicating rules, adding path scopes, and trimming descriptions.
+- [A Dismantled NSHostingView Can Still Create Its View Again](https://l.fatbobman.com/w0159-05) — Article · Topics: macOS & AppKit · Observation & State Management · SwiftUI
+  **NeKI brief:** Diagnoses nested NSHostingView content being recreated after its outer representable is dismantled, stealing a shared terminal view. Uses a minimal reproduction to justify explicit hosting-view teardown and recoverable ownership based on live windows.
 
 ## [Issue 158](https://weekly.fatbobman.com/p/fatbobmans-swift-weekly-158)
 

@@ -3,8 +3,72 @@
 Third-party source index. It provides source attribution and routing metadata, not republished article content. Verify article conclusions independently before applying them.
 
 - Archive: [https://peterfriese.dev/newsletter/](https://peterfriese.dev/newsletter/)
-- Last collected: `2026-10-22T15:00:02Z`
-- Indexed entries: **31**
+- Last collected: `2026-11-03T16:26:50Z`
+- Indexed entries: **33**
+
+## [Issue 108](https://peterfriese.dev/newsletter/issues/108)
+
+- Published: `2026-10-28`
+
+**Topics:** AI Development · Cross-Platform & Web · Graphics, Media & Games · Swift · SwiftUI · Xcode
+
+**Sections:** Not only Swift · SwiftUI · Driving SwiftUI animations with the hinge angle on iPhone Duo
+
+**NeKI brief:** Pairs hinge-driven Duo interfaces and a production app adaptation with comparisons of MCP, command-line tools, and agent skills. The surrounding commentary asks how automation scales beyond demos and changes engineering feedback cycles.
+
+**Selected links:**
+- [Pocket Casts on iPhone Duo](https://go.peterfriese.dev/swiftui-pocket-casts-on-iphone-duo?s=web&t=ext) — Article · Topics: AI Development · Product Design · SwiftUI · Testing · UIKit
+  **NeKI brief:** Explains Pocket Casts’ adaptation to horizontal safe areas and wider player layouts. Describes agent-driven screenshot sweeps, independent finding review, and acceptance-scenario regression runs, including simulator coverage gaps and nondeterministic testing costs.
+- [Xcode 27 MCP: higher token costs when navigating the Simulator](https://go.peterfriese.dev/ai-xcode-27-mcp-simulator-token-costs?s=web&t=ext) — Article · Topics: AI Development · Developer Tools · Xcode
+  **NeKI brief:** Compares Simulator accessibility output from Xcode’s MCP and RocketSim’s CLI, separating payload size from tool-call count and execution time. Explains the scripted benchmark’s limits and how compact hierarchies can reduce agent context consumption during navigation.
+- [Tokens to Deploy: Agent Skills are Great but CLIs are Better](https://go.peterfriese.dev/ai-tokens-to-deploy-skills-vs-clis?s=web&t=ext) — Article · Topics: AI Development · CI/CD & Automation · Developer Tools
+  **NeKI brief:** Compares token use and deployment correctness across CLI, skill, MCP, and unguided agent workflows for Cloud Run. Shows why a successful HTTP response can hide missing environment configuration, and argues for reproducible CLI-backed automation.
+- [The Problem With Waterfall](https://go.peterfriese.dev/ai-the-problem-with-waterfall?s=web&t=ext) — Article · Topics: AI Development · Developer Career & Practice
+  **NeKI brief:** Distinguishes intensive up-front agent planning from waterfall’s expensive feedback delays. Argues that short build-and-validation cycles make wrong ideas cheaper to reverse, while retaining user feedback and repeated experimentation as essential inputs.
+- [Driving SwiftUI animations with the hinge angle on iPhone Duo](https://go.peterfriese.dev/swiftui-driving-swiftui-animations-with-the-hinge-angle-on-iphone-duo?s=web&t=ext) — Article · Topics: Graphics, Media & Games · Hardware & Devices · SwiftUI
+  **NeKI brief:** Maps continuous hinge-angle changes into a clamped animation progress value, with explicit closed, fully open, and non-hinge states. Explains why fold-aware layout should use reserved regions or ArrangementView instead of updating on every hinge movement.
+- [Inside Android Skills - Built for deprecation](https://go.peterfriese.dev/ai-inside-android-skills-built-for-deprecation?s=web&t=ext) — Article · Topics: AI Development · Cross-Platform & Web · Developer Tools
+  **NeKI brief:** Explains why Android’s official skills target measured model knowledge gaps rather than basic programming. Describes evaluation with documentation access, token overhead, model-release retesting, and retiring skills when their knowledge becomes redundant.
+- [Rosettes and Other Hidden Traces of Hamburg's Tram](https://go.peterfriese.dev/fun-rosettes-and-hidden-traces-of-hamburgs-tram?s=web&t=ext) — Article · Topics: Personal Essays
+  **NeKI brief:** Reconstructs Hamburg’s former tram network from historical maps and surviving street details. Connects rosettes, reused masts, buried rails, bus lanes, and depots to walking observations; broader personal and local-history reading rather than implementation guidance.
+- [Happy 25th Anniversary, iPod](https://go.peterfriese.dev/history-happy-25th-anniversary-ipod?s=web&t=ext) — Article · Topics: Apple Platform Ecosystem · Hardware & Devices
+  **NeKI brief:** Traces the iPod’s design and product evolution from FireWire synchronization and the mechanical wheel to flash storage and iPod touch. Useful historical context for Apple’s hardware interfaces and the eventual absorption of dedicated-player functions into other devices.
+
+## [Issue 107](https://peterfriese.dev/newsletter/issues/107)
+
+- Published: `2026-10-22`
+
+**Topics:** AI Development · Developer Community & Business · Swift · SwiftUI · Testing · Xcode
+
+**Sections:** Not only Swift · What I am working on · LimeLight
+
+**NeKI brief:** Connects shared-state dependency injection problems with fold-aware SwiftUI layouts and safer logging. Adds App Attest, quieter AI code reviews, decision models with human escalation, and practical release-policy and extension-icon reading.
+
+**Selected links:**
+- [Using JEV to help a human decide](https://go.peterfriese.dev/ai-using-jev-to-help-a-human-decide?s=web&t=ext) — Article · Topics: AI Development · CI/CD & Automation · Testing
+  **NeKI brief:** Uses deterministic code to gather CI evidence, a small classifier to rank four failure causes, and a human to choose the action. Confidence changes advisory wording while model output cannot trigger merges or branch updates.
+- [Swift Logging: Use OSLog Instead of print()](https://go.peterfriese.dev/swift-logging-use-oslog-instead-of-print?s=web&t=ext) — Article · Topics: Developer Tools · Performance · Security & Privacy · Swift
+  **NeKI brief:** Replaces print-based diagnostics with categorized Logger messages and deliberate severity levels. Shows privacy annotations, deferred formatting, Console filters, command-line streaming, and a staged migration that prioritizes error and lifecycle paths.
+- [Resolver](https://go.peterfriese.dev/resolver-issue-107?s=web&t=ext) — Article · Topics: Dependency Injection · Swift
+  **NeKI brief:** This source repository covers Resolver's dependency-injection approach and its deprecated status. It gives iOS and Swift developers a concrete starting point to assess the workflow, implementation boundaries, operational trade-offs, and project fit before adopting it.
+- [How to be more ambitious: A tutorial for humans with models](https://go.peterfriese.dev/ai-how-to-be-more-ambitious?s=web&t=ext) — Tutorial · Topics: AI Development · Developer Career & Practice
+  **NeKI brief:** Breaks ambitious model use into outcome abstraction, deeper expert methods, and cross-disciplinary techniques. Gives concrete prompts for raw-data investigation and outside validation, while distinguishing real tool use from role-playing an expert’s vocabulary.
+- [agent skill](https://go.peterfriese.dev/agent-skill?s=web&t=ext) — Tutorial · Topics: AI Development · Developer Tools
+  **NeKI brief:** Documents a skill that deepens a task by asking for expert methods, raw evidence, specific tools, and an independent correctness check. It rewrites the request and stops for review before execution.
+- [Calming down Claude's code reviews](https://go.peterfriese.dev/ai-calming-down-claudes-code-reviews?s=web&t=ext) — Article · Topics: AI Development · Code Quality
+  **NeKI brief:** Uses a dedicated REVIEW.md to constrain automated Claude pull-request reviews to concrete, code-grounded findings. The example contract suppresses narration and speculative advice while preserving consequential bugs and explicit verification limits.
+- [iOS Action Extension Icon in Xcode](https://go.peterfriese.dev/tools-ios-action-extension-icon-in-xcode?s=web&t=ext) — Article · Topics: App Services & Extensions · Xcode
+  **NeKI brief:** Fixes missing Action Extension icons by connecting the extension asset catalog to ASSETCATALOG_COMPILER_APPICON_NAME in each build configuration. Explains target membership, exact asset names, an SF Symbol alternative, and why Share Extensions behave differently.
+- [shared a link that shows you how to create a blueprint icon for your app](https://go.peterfriese.dev/tools-blueprint-debug-icons?s=web&t=ext) — Article · Topics: Developer Tools · Graphics, Media & Games
+  **NeKI brief:** Documents a command-line tool that converts Icon Composer files or asset-catalog icons into blueprint-style debug variants. Covers environment badges, Xcode build-configuration selection, and Vision-based tracing for flat icons while preserving source assets.
+- [Factory](https://go.peterfriese.dev/factory-issue-107?s=web&t=ext) — Article · Topics: Dependency Injection · Swift · SwiftUI
+  **NeKI brief:** Factory is a Swift dependency-injection container using property wrappers and scoped registrations for SwiftUI and UIKit. Use it when dependency overrides must be concise in previews and tests, while keeping registration ownership visible.
+- [Apple App Attest in iOS Development](https://go.peterfriese.dev/code-apple-app-attest-in-ios-development?s=web&t=ext) — Article · Topics: App Services & Extensions · Networking · Security & Privacy
+  **NeKI brief:** Separates App Attest’s initial key attestation from later request assertions, with verification kept on the server. Covers one-time challenges, payload hashes, increasing counters, key reuse, unsupported environments, and the distinction from user authentication and TLS.
+- [Swift package](https://go.peterfriese.dev/swift-package?s=web&t=ext) — Article · Topics: AI Development · Architecture · Swift
+  **NeKI brief:** Bridges typed Foundation Models sessions to decision-model backends through schema translation and response synthesis. The README demonstrates backend selection, package traits, confidence-based routing, offline execution, and authenticated proxy transport for mobile deployments.
+- [Positioning SwiftUI views around the fold on iPhone Duo](https://go.peterfriese.dev/swiftui-positioning-swiftui-views-around-the-fold-on-iphone-duo?s=web&t=ext) — Article · Topics: Hardware & Devices · SwiftUI
+  **NeKI brief:** Reworks an adaptive book grid around reserved division regions instead of letting columns cross the fold. Reading inactive regions keeps an even column count while flat, reducing item movement when fold avoidance becomes active.
 
 ## [Issue 105](https://peterfriese.dev/newsletter/issues/105)
 

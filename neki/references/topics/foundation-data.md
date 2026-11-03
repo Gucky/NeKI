@@ -4,8 +4,8 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** Foundation APIs, dates, text, Unicode, serialization, and data formats.
 
-- Last collected: `2026-10-22T14:54:11Z`
-- Indexed links shown: **206**
+- Last collected: `2026-11-03T16:21:49Z`
+- Indexed links shown: **209**
 
 ## Direct-source reading
 
@@ -83,6 +83,15 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [SwiftUI Text Interpolation Beyond Plain Strings](https://l.fatbobman.com/w0160-5) — Fatbobman’s Swift Weekly · Issue 160 — Article · Topics: Foundation & Data Formats · Localization · SwiftUI
+  **Published:** `2026-11-02T12:03:05.007Z`
+  **NeKI brief:** Uses Text interpolation to keep formatted numbers, live dates, styled text, and symbols inside a single localizable sentence. Explains when String variables bypass those overloads and when runtime styling calls for AttributedString instead.
+- [Michael Tsai - Blog - Getting a File Path From a Swift URLGetting a File Path From a Swift URLMichael J. Tsai](https://mjtsai.com/blog/2026/10/20/getting-a-file-path-from-a-swift-url?ref=ioscodereview.com) — iOS Code Review · Issue 93 — Article · Topics: Code Quality · Foundation & Data Formats · Swift
+  **Published:** `2026-10-28T16:42:00.000Z`
+  **NeKI brief:** Examines why replacing URL.path with Xcode’s suggested API can change percent encoding or base-URL resolution. Compares absoluteURL and FilePath alternatives and highlights mixed-OS behavior, useful when reviewing file-path migrations rather than accepting a mechanical fix.
+- [Active ReviewSE-0559Add `bidiClass` to `Unicode.Scalar.Properties`](https://github.com/apple/swift-evolution/blob/main/proposals/0559-unicode-bidi-class.md) — SwiftLee Weekly · Issue 347 — Source repository · Topics: Foundation & Data Formats · Localization · Swift
+  **Published:** `2026-10-27T15:03:04.000Z`
+  **NeKI brief:** Proposes Unicode scalar bidiClass access for bidirectional text handling, including isolate-wrapping decisions. Explains a compact raw-value representation that accommodates future classes, its required default switch case, and why runtime Unicode data prevents back-deployment.
 - [enumerated() Gives You an Offset, Not an Index](https://nativefirstapp.com/blog/enumerated-offset-is-not-an-index-swift) — Those Who Swift · Issue 289 — Article · Topics: Code Quality · Foundation & Data Formats · Swift
   **Published:** `2026-10-21T21:27:18.079Z`
   **NeKI brief:** Demonstrates an ArraySlice crash caused by using enumerated offsets as collection indices. Replaces subscripting with collection.indices or zip(indices, collection), while retaining offsets for display numbering.

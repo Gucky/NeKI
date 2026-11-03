@@ -3,8 +3,46 @@
 Third-party source index. It provides source attribution and routing metadata, not republished article content. Verify article conclusions independently before applying them.
 
 - Archive: [https://ioscodereview.com/](https://ioscodereview.com/)
-- Last collected: `2026-10-22T14:58:25Z`
-- Indexed entries: **91**
+- Last collected: `2026-11-03T16:21:49Z`
+- Indexed entries: **92**
+
+## [Issue 93](https://ioscodereview.com/issues/issue-93-ios-27-2-is-out-uiview-margins-went-to-zero-and-the-duo-is-in-peoples-hands)
+
+- Published: `2026-10-28T16:42:00.000Z`
+
+**Topics:** Accessibility · macOS & AppKit · Swift · SwiftUI · UIKit · Xcode
+
+**Sections:** UIKit: Default Layout Margins Are Now Zero (iOS 27.1+) · iOS 27.2 Shipped: Check Your ATT Call and Your Subscriptions (iOS 27.2, stable) · Xcode 27.2 RC: Device Hub Can Shake, Drop, and Starve Your App (Xcode 27.2 RC)
+
+**NeKI brief:** Highlights UIKit margin changes and early iPhone Duo regressions that warrant targeted testing. Other reading covers project-file command-line tools, URL path migration traps, pager spacing, accessible custom controls, and App Store subscription changes.
+
+**Selected links:**
+- [Xcode Projects for the Command Line and Coding Agents](https://artemnovichkov.com/blog/xcode-projects-for-the-command-line-and-coding-agents?ref=ioscodereview.com) — Article · Topics: AI Development · Developer Tools · Xcode
+  **NeKI brief:** Demonstrates Apple's xcodeproj and xcprojformatter command-line tools for JSON-format projects, covering targets, synchronized groups, packages, build settings, and xcconfig files. Distinguishes raw project values from resolved settings and warns about the CocoaPods command-name collision.
+- [Michael Tsai - Blog - Getting a File Path From a Swift URLGetting a File Path From a Swift URLMichael J. Tsai](https://mjtsai.com/blog/2026/10/20/getting-a-file-path-from-a-swift-url?ref=ioscodereview.com) — Article · Topics: Code Quality · Foundation & Data Formats · Swift
+  **NeKI brief:** Examines why replacing URL.path with Xcode’s suggested API can change percent encoding or base-URL resolution. Compares absoluteURL and FilePath alternatives and highlights mixed-OS behavior, useful when reviewing file-path migrations rather than accepting a mechanical fix.
+- [iPhone Duo, Week One: What Developers Ran Into (iOS 27.1)](https://crunchybagel.com/updating-our-apps-for-iphone-duo?ref=ioscodereview.com) — Article · Topics: Apple Platform Ecosystem · Graphics, Media & Games · Product Design · SwiftUI
+  **NeKI brief:** Compares Duo adaptations across habit, workout and word-game apps. Shows why one app adopts vertical controls while another disables them, and how seated layouts split interaction from glanceable exercise or game feedback across the two halves.
+- [Swift Weekly #159](https://fatbobman.com/en/weekly/issue-159?ref=ioscodereview.com) — Article · Topics: AI Development · Apple Platform Ecosystem · Cross-Platform & Web · Developer Tools
+  **NeKI brief:** Examines compatibility layers, simulator apps in independent Mac windows, and virtualized Android integration as different routes across platform boundaries. Curated reading also covers audio concurrency, hosting-view lifecycle investigations, and measuring agent context overhead.
+- [How to use layoutMarginsGuide in SwiftUI](https://sarunw.com/posts/swiftui-content-margin-guide?ref=ioscodereview.com) — Article · Topics: Hardware & Devices · SwiftUI
+  **NeKI brief:** Compares system-selected SwiftUI container margins with fixed padding and UIKit layoutMarginsGuide. Explains iOS 27.1 availability, asymmetric Duo margins, local GeometryProxy readings, and the distinction between content margins and safe-area insets.
+- [WebKit Features for Safari 27.1](https://webkit.org/blog/18486/webkit-features-for-safari-27-1?ref=ioscodereview.com) — Article · Topics: Apple Platform Ecosystem · Cross-Platform & Web
+  **NeKI brief:** Explains Safari’s Duo viewport behavior and previews posture-aware web layouts behind feature flags. CSS media queries, segment environment variables and JavaScript change handlers show how to experiment while distinguishing shipping behavior from APIs still open to feedback.
+- [Driving SwiftUI animations with the hinge angle on iPhone Duo](https://nilcoalescing.com/blog/DrivingSwiftUIAnimationsWithTheHingeAngleOnIPhoneDuo?ref=ioscodereview.com) — Article · Topics: Graphics, Media & Games · Hardware & Devices · SwiftUI
+  **NeKI brief:** Maps continuous hinge-angle changes into a clamped animation progress value, with explicit closed, fully open, and non-hinge states. Explains why fold-aware layout should use reserved regions or ArrangementView instead of updating on every hinge movement.
+- [shutting down his course business](https://mjtsai.com/blog/2026/10/21/ios-dev-course-going-out-of-business?ref=ioscodereview.com) — Tutorial · Topics: AI Development · Developer Career & Practice · Developer Community & Business
+  **NeKI brief:** Reports the closure of an iOS course business and the resulting loss of hosted course access. Includes competing explanations about AI, free documentation and instructional packaging, useful for considering the durability and economics of developer education.
+- [https://tanaschita.com/ios-accessibility-representation-custom-controls/](https://tanaschita.com/ios-accessibility-representation-custom-controls?ref=ioscodereview.com) — Article · Topics: Accessibility · SwiftUI
+  **NeKI brief:** Gives a gesture-driven waveform scrubber native Slider accessibility semantics through accessibilityRepresentation. Sharing the playback binding supplies an adjustable interaction and formatted time value without replacing the custom visual control.
+- [tapping another app while AirPlaying can mirror your whole screen](https://mjtsai.com/blog/2026/10/21/apple-broke-an-essential-presentation-feature-of-ipads?ref=ioscodereview.com) — Article · Topics: Apple Platform Ecosystem · Security & Privacy
+  **NeKI brief:** Reports an AirPlay presentation regression where interacting with another iPad app exposes the whole device screen. Captures the presenter-mode precedence users expected, providing a concrete privacy and multitasking scenario to test when reviewing external-display experiences.
+- [blocks some identity-resolution domains](https://mjtsai.com/blog/2026/10/22/webkit-blocking-identity-resolution-infrastructure?ref=ioscodereview.com) — Article · Topics: Cross-Platform & Web · Security & Privacy
+  **NeKI brief:** Summarizes how email-based identity resolution creates cross-site tracking IDs and how WebKit blocks supporting domains. Pairs the privacy mechanism with concerns about dynamic blocklist governance, useful for assessing tracking dependencies and interpreting network failures.
+- [iPad mini](https://mjtsai.com/blog/2026/10/26/ipad-mini-8th-generation?ref=ioscodereview.com) — Article · Topics: Apple Platform Ecosystem · Hardware & Devices
+  **NeKI brief:** Collects reactions to the updated iPad mini’s display, portability and pricing alongside absent premium features. Highlights storage-dependent chip configurations and external-display support, offering context for evaluating the small-tablet segment and its overlap with Duo hardware.
+- [SwiftUI: Paging That Drifts Off by a Few Points (iOS 17+)](https://nilcoalescing.com/blog/FixMisalignedPagingInSwiftUIScrollViews?ref=ioscodereview.com) — Article · Topics: SwiftUI
+  **NeKI brief:** Diagnoses accumulating page misalignment when a paging ScrollView contains a stack with default spacing. Sets stack spacing to zero and places visual gaps inside each container-relative page so snapping remains aligned with container dimensions.
 
 ## [Issue 92](https://ioscodereview.com/issues/issue-92-xcode-27-1-is-final-app-review-names-bait-and-switch-and-your-widgets-are-headed-to-homeview)
 

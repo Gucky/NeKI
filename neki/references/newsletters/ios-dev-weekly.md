@@ -3,8 +3,64 @@
 Third-party source index. It provides source attribution and routing metadata, not republished article content. Verify article conclusions independently before applying them.
 
 - Archive: [https://iosdevweekly.com/issues/](https://iosdevweekly.com/issues/)
-- Last collected: `2026-10-22T14:58:25Z`
-- Indexed entries: **768**
+- Last collected: `2026-11-03T16:26:50Z`
+- Indexed entries: **770**
+
+## [Issue 774](https://iosdevweekly.com/issues/774)
+
+- Published: `30th October 2026`
+
+**Topics:** App Distribution & Store Operations · Hardware & Devices · macOS & AppKit · Objective-C & Cocoa · Swift · Testing
+
+**Sections:** Comment · News
+
+**NeKI brief:** Connects early iPhone Duo design experiments with the trade-offs of touch-enabled Macs. Curated reading examines staged app adaptation, Australian distribution changes, commercializing open-source libraries, and preparing an audience before an indie-app launch.
+
+**Selected links:**
+- [Pocket Casts on iPhone Duo](https://kean.blog/post/pocket-casts-iphone-duo) — Article · Topics: AI Development · Product Design · SwiftUI · Testing · UIKit
+  **NeKI brief:** Explains Pocket Casts’ adaptation to horizontal safe areas and wider player layouts. Describes agent-driven screenshot sweeps, independent finding review, and acceptance-scenario regression runs, including simulator coverage gaps and nondeterministic testing costs.
+- [vibecodetown](https://sixcolors.com/post/2026/10/sorry-new-developers-its-vibecodetown) — Article · Topics: AI Development · Developer Career & Practice · Developer Community & Business
+  **NeKI brief:** Examines how AI-written outreach and a flood of quickly built apps affect discovery for independent developers. Separates code generation from sustained debugging and support, and argues that credible differentiation becomes harder as promotional volume rises.
+- [Closing Up: Why I’m making some of my projects closed-source](https://danielsaidi.com/blog/2026/10/29/closing-up-why-i-m-making-some-of-my-projects-closed-source) — Article · Topics: AI Development · Developer Career & Practice · Developer Community & Business
+  **NeKI brief:** Explains a maintainer’s move from permissive open-source libraries to licensed commercial versions amid maintenance fatigue and AI reuse. Clarifies that archived MIT releases remain available, while future maintenance and feature access follow a different model.
+- [open-source OnboardingKit](https://github.com/danielsaidi/OnboardingKit) — Source repository · Topics: Developer Community & Business · Developer Tools · Swift Package Manager
+  **NeKI brief:** Records the original OnboardingKit repository’s move to a commercial successor and its permanent public-archive status. Useful when identifying the maintenance boundary of older integrations and distinguishing the archived project from the actively developed SDK.
+- [closed-source version](https://github.com/kankoda/onboardingkit) — Source repository · Topics: Navigation & Deep Linking · Swift Package Manager · SwiftUI
+  **NeKI brief:** Documents a licensed onboarding SDK’s public integration surface, including license registration, conditional and delayed presentation, behavior correction, and what’s-new tracking. Its README separates presentation decisions from flow containers and screen templates.
+- [Apple forced to change app store rules in a win for roughly 15 million Australian users](https://www.abc.net.au/news/2026-10-23/fortnite-epic-games-back-in-apple-app-store/107302160) — Article · Topics: App Distribution & Store Operations · Developer Community & Business
+  **NeKI brief:** Reports Australian court remedies affecting alternative app stores and payment methods, with a stated implementation deadline and Apple’s planned appeal. Use as dated reporting on distribution conditions and stakeholder positions, with legal requirements verified against primary material.
+- [Don’t Launch to an Empty Room](https://www.swiftjectivec.com/dont-launch-to-an-empty-room) — Article · Topics: App Distribution & Store Operations · Developer Community & Business
+  **NeKI brief:** Proposes building an audience before an indie app launches: collect interested emails, find communities matching the intended customers, then invite the list to preorder. Separates an interest list from gating an advertised TestFlight behind email collection.
+- [Design the interface for functionality not familiarity](https://lapcatsoftware.com/articles/2026/10/10.html) — Article · Topics: Hardware & Devices · macOS & AppKit · Product Design
+  **NeKI brief:** Challenges touch-screen Mac design based primarily on users’ existing habits. Compares physical controls, indirect pointing, device constraints, and learned interface power, arguing that functional suitability should outweigh familiarity when choosing interaction methods.
+- [Nuke](https://github.com/kean/Nuke) — Source repository · Topics: Apple Platform Ecosystem · Developer Tools · Graphics, Media & Games
+  **NeKI brief:** Nuke provides image loading, caching, processing, and prefetching for Apple platforms, with UIKit and SwiftUI integrations. Use it when remote-image behavior needs explicit cache policy, progressive rendering, or processing pipelines beyond a minimal loader.
+
+## [Issue 773](https://iosdevweekly.com/issues/773)
+
+- Published: `23rd October 2026`
+
+**Topics:** Developer Community & Business · Developer Tools · Functional Programming · macOS & AppKit · Swift · SwiftUI
+
+**Sections:** Comment · News
+
+**NeKI brief:** Examines what adapting iPad-first and iPhone-first apps for iPhone Duo actually requires. The issue pairs layout-margin guidance and concrete redesign accounts with visual SwiftUI examples and source-available Mac tools.
+
+**Selected links:**
+- [Designing for iPhone Duo | Pockity Blog](https://pockity.app/blog/2026-10-23/duo-release) — Article · Topics: Graphics, Media & Games · Product Design · SwiftUI
+  **NeKI brief:** Details Pockity’s fold-aware visual system using perceptual color mixing, eased gradient stops, and MeshGradient. Explains a custom list-detail wrapper that chooses sheet or split presentation while preserving pane identity across poses.
+- [Getting your app ready for iPhone Duo: what actually broke](https://skarol.dev/posts/getting-your-app-ready-for-iphone-duo) — Article · Topics: Apple Platform Ecosystem · SwiftUI · UIKit
+  **NeKI brief:** Uses Lake’s UIKit and SwiftUI migration to expose fixed-phone assumptions: side safe areas, vertical controls, idiom checks and stale geometry. Supplies a three-pose audit and explains what simulator and XCUITest workflows can actually exercise.
+- [iPhone Duo](https://exploreswiftui.com/duo) — Article · Topics: Apple Platform Ecosystem · Product Design · SwiftUI
+  **NeKI brief:** Collects SwiftUI examples across Duo postures and orientations with matching code and compatibility metadata. The visible toolbar example demonstrates prioritizing toolbar items during vertical compression, making the gallery useful for comparing adaptive control placement.
+- [open source](https://github.com/dmbfm/imageflow) — Source repository · Topics: Graphics, Media & Games · macOS & AppKit · Swift
+  **NeKI brief:** Introduces a native macOS node-based image editor with non-destructive processing and GPU previews. The repository documents local builds and its Swift project structure, offering a concrete codebase for studying a document-based graphics workflow.
+- [cold season](https://github.com/saragordic/window-sweaters) — Source repository · Topics: Graphics, Media & Games · macOS & AppKit · Objective-C & Cocoa
+  **NeKI brief:** Documents a macOS menu bar utility that draws patterned borders around focused windows. Source builds, per-app color rules and a private window API dependency make it a concrete desktop customization example with an explicit compatibility limitation.
+- [How to use layoutMarginsGuide in SwiftUI](https://sarunw.com/posts/swiftui-content-margin-guide) — Article · Topics: Hardware & Devices · SwiftUI
+  **NeKI brief:** Compares system-selected SwiftUI container margins with fixed padding and UIKit layoutMarginsGuide. Explains iOS 27.1 availability, asymmetric Duo margins, local GeometryProxy readings, and the distinction between content margins and safe-area insets.
+- [Explore SwiftUI Visually](https://exploreswiftui.com/) — Article · Topics: Developer Tools · SwiftUI
+  **NeKI brief:** Indexes SwiftUI initializers, modifiers, environment values, and styles as visual examples with ready-to-use snippets. Its platform filters and dedicated Duo catalogue help compare controls and discover adaptive-layout APIs before opening individual examples.
 
 ## [Issue 772](https://iosdevweekly.com/issues/772)
 
@@ -8872,7 +8928,7 @@ Third-party source index. It provides source attribution and routing metadata, n
 - [Matthew Bischoff](https://www.youtube.com/watch?v=1g78NWM_GIM) — Video · Topics: Accessibility · Developer Community & Business · Graphics, Media & Games
   **NeKI brief:** Examines Auf YouTube findest du die angesagtesten Videos und Tracks. Außerdem kannst du eigene Inhalte hochladen und mit Freunden oder gleich der ganzen Welt teilen. Follow it when evaluating the implementation choices, constraints, or workflow described on this page in an Apple-platform project.
 - [SwiftLint](https://github.com/realm/SwiftLint) — Source repository · Topics: Developer Tools · Swift
-  **NeKI brief:** Presents a concrete implementation of SwiftLint. Use it to compare API choices, state and layout trade-offs, and testing implications before adapting the pattern to a production Apple-platform codebase.
+  **NeKI brief:** Documents SwiftLint integration, configurable rule sets, and regex custom rules for enforcing project conventions. Distinguishes syntax-filtered lint rules from slower compiler-log analysis, and explains nested configuration and toolchain selection.
 - [here are the raw results](https://iosdevweekly.typeform.com/report/zIF06B/pKBSSNpfGxUiMPGo) — Article · Topics: Developer Community & Business · Swift · Swift Package Manager
   **NeKI brief:** Last week’s “one question” Swift Package Manager survey wasn’t on the same scale as the full community survey, but it was a nice update on how people feel about the SPM. As promised, here are the raw results. Thanks for taking the time to fill in the survey!
 - [Supporting Dynamic Type with Custom Fonts](https://blog.timroesner.com/supporting-dynamic-type) — Article · Topics: Accessibility
@@ -9136,7 +9192,7 @@ Third-party source index. It provides source attribution and routing metadata, n
 - [SourceKit for Safari](https://github.com/kishikawakatsumi/SourceKitForSafari) — Source repository · Topics: Developer Tools · Swift
   **NeKI brief:** What a very cool proof of concept from Kishikawa Katsumi. It’s a browser extension (Safari and Chrome) that’ll silently clone a GitHub repository locally and run SourceKit-LSP against it to provide quick help and navigation through Swift project source…
 - [SwiftLint](https://github.com/realm/SwiftLint) — Source repository · Topics: Developer Tools · Swift
-  **NeKI brief:** Presents a concrete implementation of SwiftLint. Use it to compare API choices, state and layout trade-offs, and testing implications before adapting the pattern to a production Apple-platform codebase.
+  **NeKI brief:** Documents SwiftLint integration, configurable rule sets, and regex custom rules for enforcing project conventions. Distinguishes syntax-filtered lint rules from slower compiler-log analysis, and explains nested configuration and toolchain selection.
 - [Mac App Store in a nutshell](https://lapcatsoftware.com/articles/nutshell.html) — Article · Topics: App Distribution & Store Operations · Cross-Platform & Web
   **NeKI brief:** Examines Mac App Store in a nutshell. Follow it when evaluating the implementation choices, constraints, or workflow described on this page in an Apple-platform project.
 - [Supporting Pointer Interactions](https://pspdfkit.com/blog/2020/supporting-pointer-interactions) — Article
@@ -9722,7 +9778,7 @@ Third-party source index. It provides source attribution and routing metadata, n
 
 **Selected links:**
 - [SwiftLint](https://github.com/realm/SwiftLint) — Source repository · Topics: Developer Tools · Personal Essays · Swift
-  **NeKI brief:** Presents a concrete implementation of SwiftLint. Use it to compare API choices, state and layout trade-offs, and testing implications before adapting the pattern to a production Apple-platform codebase.
+  **NeKI brief:** Documents SwiftLint integration, configurable rule sets, and regex custom rules for enforcing project conventions. Distinguishes syntax-filtered lint rules from slower compiler-log analysis, and explains nested configuration and toolchain selection.
 - [Environmental overrides in Xcode](https://useyourloaf.com/blog/xcode-11-environmental-overrides) — Article · Topics: Accessibility · Xcode
   **NeKI brief:** Shows Xcode preview environment overrides for traits such as Dynamic Type and accessibility-related settings. Follow it to exercise alternate interface conditions during development before those configurations become manual simulator-only checks.
 - [in his talk](https://youtu.be/iODbwD5QfrM?t=342) — Video · Topics: Accessibility · Xcode
@@ -11178,7 +11234,7 @@ Third-party source index. It provides source attribution and routing metadata, n
 - [It’s time to use Swift Package Manager](http://artsy.github.io/blog/2019/01/05/its-time-to-use-spm) — Article · Topics: Developer Tools · Swift · Swift Package Manager
   **NeKI brief:** Covers It's time to use Swift Package Manager, focusing on Swift tooling and build integration. Use the examples to compare implementation choices, assess edge cases, and plan verification in a production codebase; confirm current SDK support before adopting this historical guidance.
 - [SwiftLint](https://github.com/realm/SwiftLint) — Source repository · Topics: Developer Tools · Swift · Swift Package Manager
-  **NeKI brief:** Presents a concrete implementation of SwiftLint. Use it to compare API choices, state and layout trade-offs, and testing implications before adapting the pattern to a production Apple-platform codebase.
+  **NeKI brief:** Documents SwiftLint integration, configurable rule sets, and regex custom rules for enforcing project conventions. Distinguishes syntax-filtered lint rules from slower compiler-log analysis, and explains nested configuration and toolchain selection.
 - [SwiftFormat](https://github.com/nicklockwood/SwiftFormat) — Source repository · Topics: Developer Tools · Swift · Swift Package Manager
   **NeKI brief:** SwiftFormat offers configurable source-formatting rules and a mature command-line workflow. Follow it when comparing formatter policy, rule customization, and repository integration against Apple's swift-format rather than treating formatting as purely cosmetic.
 - [Danger](https://github.com/danger/danger) — Source repository · Topics: Developer Tools · Swift · Swift Package Manager
@@ -11874,7 +11930,7 @@ Third-party source index. It provides source attribution and routing metadata, n
 - [xiblint](https://github.com/lyft/xiblint) — Source repository · Topics: Accessibility · Developer Tools · Swift
   **NeKI brief:** Examines xiblint, focusing on swiftlint is a fantastic tool for keeping your code standards in check, but what about storyboards and xibs? with checks…. Use it as a focused research reference for related Apple-platform work, and verify version-specific details against current documentation.
 - [SwiftLint](https://github.com/realm/SwiftLint) — Source repository · Topics: Accessibility · Developer Tools · Swift
-  **NeKI brief:** Presents a concrete implementation of SwiftLint. Use it to compare API choices, state and layout trade-offs, and testing implications before adapting the pattern to a production Apple-platform codebase.
+  **NeKI brief:** Documents SwiftLint integration, configurable rule sets, and regex custom rules for enforcing project conventions. Distinguishes syntax-filtered lint rules from slower compiler-log analysis, and explains nested configuration and toolchain selection.
 - [xcode-install](https://github.com/krausefx/xcode-install) — Source repository · Topics: Developer Tools · Xcode
   **NeKI brief:** Examines xcode-install, focusing on the author’s note that saw this tweet by felix krause this week and it seemed like a good idea to remind everyone that during this period of…. Use it as a focused research reference for related Apple-platform work, and verify version-specific details against current.
 - [his new app](https://www.dropbox.com/s/atzhip7esxeszwt/Unwrap.mp4) — Article · Topics: Developer Tools · Swift
@@ -12420,7 +12476,7 @@ Third-party source index. It provides source attribution and routing metadata, n
 - [ShineUpdater: Enterprise app updates](https://github.com/EightyThreeCreative/ShineUpdater) — Source repository · Topics: App Distribution & Store Operations · Developer Tools
   **NeKI brief:** The GitHub repository provides ShineUpdater, a library for distributing enterprise application updates on Apple platforms.
 - [SwiftLint](https://github.com/realm/SwiftLint) — Source repository · Topics: Developer Community & Business · Developer Tools · Swift
-  **NeKI brief:** Presents a concrete implementation of SwiftLint. Use it to compare API choices, state and layout trade-offs, and testing implications before adapting the pattern to a production Apple-platform codebase.
+  **NeKI brief:** Documents SwiftLint integration, configurable rule sets, and regex custom rules for enforcing project conventions. Distinguishes syntax-filtered lint rules from slower compiler-log analysis, and explains nested configuration and toolchain selection.
 - [latest release](https://github.com/realm/SwiftLint/releases/tag/0.25.1) — Source repository · Topics: Developer Community & Business · Swift · Testing
   **NeKI brief:** Examines latest release, focusing on the author’s note that said a couple of weeks ago that i was going to link to some established, and well maintained frameworks and when i came…. Use it as a focused research reference for related Apple-platform work, and verify version-specific details against.
 - [Level up Your iOS Development Skills - 20% Off!](https://nsscreencast.com/r/iosdevweekly-53152) — Article · Topics: Objective-C & Cocoa
@@ -12826,7 +12882,7 @@ Third-party source index. It provides source attribution and routing metadata, n
 - [Mint](https://github.com/yonaskolb/Mint) — Source repository · Topics: Developer Tools · Swift
   **NeKI brief:** Mint installs and runs Swift Package Manager command-line tools at project-pinned versions. Use it to make generators, linters, and other developer executables reproducible without committing their binaries or relying on globally installed versions.
 - [SwiftLint](https://github.com/realm/SwiftLint) — Source repository · Topics: Developer Tools · Swift
-  **NeKI brief:** Presents a concrete implementation of SwiftLint. Use it to compare API choices, state and layout trade-offs, and testing implications before adapting the pattern to a production Apple-platform codebase.
+  **NeKI brief:** Documents SwiftLint integration, configurable rule sets, and regex custom rules for enforcing project conventions. Distinguishes syntax-filtered lint rules from slower compiler-log analysis, and explains nested configuration and toolchain selection.
 - [Do You Have to Manually Unregister Block-based NotificationCenter Observers?](https://oleb.net/blog/2018/01/notificationcenter-removeobserver) — Article
   **NeKI brief:** Tests block-based NotificationCenter observers and explains their lifetime under modern Foundation, including why relying on automatic cleanup can still leave a retained observer active. Useful when reviewing observer teardown and closure ownership.
 - [Swift Non-Nil Values In An Array Of Optionals](https://useyourloaf.com/blog/swift-non-nil-values-in-an-array-of-optionals) — Article · Topics: Swift
@@ -16688,7 +16744,7 @@ Third-party source index. It provides source attribution and routing metadata, n
 - [JHChainableAnimations](https://github.com/jhurray/JHChainableAnimations) — Source repository · Topics: Developer Tools · Graphics, Media & Games · Swift
   **NeKI brief:** Examines Easy to read and write chainable animations in Objective-C and Swift - jhurray/JHChainableAnimations. Follow it when evaluating the implementation choices, constraints, or workflow described on this page in an Apple-platform project.
 - [SwiftLint](https://github.com/realm/SwiftLint) — Source repository · Topics: Developer Tools · Swift
-  **NeKI brief:** Presents a concrete implementation of SwiftLint. Use it to compare API choices, state and layout trade-offs, and testing implications before adapting the pattern to a production Apple-platform codebase.
+  **NeKI brief:** Documents SwiftLint integration, configurable rule sets, and regex custom rules for enforcing project conventions. Distinguishes syntax-filtered lint rules from slower compiler-log analysis, and explains nested configuration and toolchain selection.
 - [Senior iOS Engineer (Twenty20 / Los Angeles, CA)](http://twenty20.theresumator.com/apply/Y6eZhv/Sr-Mobile-Software-Engineer.html) — Article · Topics: Cross-Platform & Web
   **NeKI brief:** Come build the next generation of stock photography in sunny Los Angeles.
 - [UIViewController Initialization](http://littlebitesofcocoa.com/post/119286766047/1-uiviewcontroller-initialization-in-swift-so) — Article · Topics: Objective-C & Cocoa · Swift

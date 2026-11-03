@@ -4,11 +4,14 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** App Store delivery, TestFlight, StoreKit commerce, signing, review, releases, and monetisation workflows.
 
-- Last collected: `2026-10-22T14:54:11Z`
-- Indexed links shown: **639**
+- Last collected: `2026-11-03T16:26:50Z`
+- Indexed links shown: **651**
 
 ## Direct-source reading
 
+- [Don’t Launch to an Empty Room](https://swiftjectivec.com/Dont-Launch-to-an-Empty-Room) — Swiftjective-C · article catalogue
+  **Published:** `2026-10-27`
+  **NeKI brief:** Proposes building an audience before an indie app launches: collect interested emails, find communities matching the intended customers, then invite the list to preorder. Separates an interest list from gating an advertised TestFlight behind email collection.
 - [How to fix "The frame rate of your app video preview is too high" error | Sarunw](https://sarunw.com/posts/how-to-fix-the-frame-rate-of-your-app-video-preview-is-too-high) — Sarunw · article catalogue
   **Published:** `2026-08-24`
   **NeKI brief:** Explains why 60 fps or variable-frame-rate screen recordings can be rejected and supplies an ffmpeg conversion to a constant 30 fps stream. Useful with the companion checks for exact dimensions, audio presence, duration, and supported encoding.
@@ -148,6 +151,42 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [Applying for an ICP Filing Exemption for Apps on China’s App Store](https://l.fatbobman.com/w0160-8) — Fatbobman’s Swift Weekly · Issue 160 — Article · Topics: App Distribution & Store Operations
+  **Published:** `2026-11-02T12:03:05.007Z`
+  **NeKI brief:** Documents one developer’s ICP filing exception request for a mainly local-data app on China’s App Store. Walks through support contact, app-specific declarations, signed PDF submission, and approval limits without presenting the outcome as a general exemption.
+- [SwiftyDMG: A Native SwiftUI App for Creating DMG Images](https://l.fatbobman.com/w0160-9) — Fatbobman’s Swift Weekly · Issue 160 — Article · Topics: App Distribution & Store Operations · Developer Tools · macOS & AppKit · SwiftUI
+  **Published:** `2026-11-02T12:03:05.007Z`
+  **NeKI brief:** Provides a SwiftUI disk-image packaging workspace with draggable Finder layout, custom artwork, and detailed build logs. The repository explains Finder services and the packaging libraries, while separating current features from planned signing and reusable presets.
+- [Apple forced to change app store rules in a win for roughly 15 million Australian users](https://www.abc.net.au/news/2026-10-23/fortnite-epic-games-back-in-apple-app-store/107302160) — iOS Dev Weekly · Issue 774 — Article · Topics: App Distribution & Store Operations · Developer Community & Business
+  **Published:** `30th October 2026`
+  **NeKI brief:** Reports Australian court remedies affecting alternative app stores and payment methods, with a stated implementation deadline and Apple’s planned appeal. Use as dated reporting on distribution conditions and stakeholder positions, with legal requirements verified against primary material.
+- [Don’t Launch to an Empty Room](https://www.swiftjectivec.com/dont-launch-to-an-empty-room) — iOS Dev Weekly · Issue 774 — Article · Topics: App Distribution & Store Operations · Developer Community & Business
+  **Published:** `30th October 2026`
+  **NeKI brief:** Proposes building an audience before an indie app launches: collect interested emails, find communities matching the intended customers, then invite the list to preorder. Separates an interest list from gating an advertised TestFlight behind email collection.
+- [Appstead](https://apps.apple.com/us/app/appstead-app-sales-dashboard/id6781631782) — iOS Dev Tools · iOS Dev Tools: Simulator Broker, SwiftPieces, Appstead — Article · Topics: App Distribution & Store Operations · Developer Community & Business · Developer Tools
+  **Published:** `2026-10-29T17:30:48.266Z`
+  **NeKI brief:** Describes an App Store business dashboard that connects directly with App Store Connect API credentials. Isolated workspaces, review translation, exports and proceeds trends make it a lead for monitoring independent apps or keeping client portfolios separate.
+- [NoMac](https://nomac.app/) — iOS Dev Tools · iOS Dev Tools: Simulator Broker, SwiftPieces, Appstead — Article · Topics: App Distribution & Store Operations · Security & Privacy · Testing
+  **Published:** `2026-10-29T17:30:48.266Z`
+  **NeKI brief:** Offers an agent-oriented cloud pipeline that creates signed iOS builds, installs them on a phone, sends them to TestFlight, and submits to the App Store. Its model avoids local Xcode and certificate handling.
+- [A/B testing App Store screenshots on a small app](https://roland.leth.ro/blog/tech/ab-testing-app-store-screenshots-on-a-small-app) — Those Who Swift · Issue 290 — Article · Topics: AI Development · App Distribution & Store Operations · Product Design
+  **Published:** `2026-10-28T21:31:01.553Z`
+  **NeKI brief:** Plans Product Page Optimization rounds around distinct promises before refining visuals. Explains why sparse traffic cannot establish small lifts, and describes resumable screenshot uploads with ordered assets while leaving test submission for human review.
+- [App Store preview videos with Claude Code | Roland Leth](https://roland.leth.ro/blog/tech/app-store-preview-videos-with-claude-code) — SwiftLee Weekly · Issue 347 — Article · Topics: AI Development · App Distribution & Store Operations · Graphics, Media & Games
+  **Published:** `2026-10-27T15:03:04.000Z`
+  **NeKI brief:** Describes generating App Store previews as deterministic canvas frames piped to ffmpeg, sharing sample data with screenshots. Explains pixel checks, soundtrack fingerprints, and the maintenance risk of manually redrawing app views, with final playback reviewed by a person.
+- [🧩 Shipped with Helm: Art of Fauna](https://helm-app.com/changelog/shipped-with-helm-art-of-fauna) — iOS CI Newsletter · Issue 96 — Article · Topics: Accessibility · App Distribution & Store Operations · Developer Career & Practice
+  **Published:** `2026-10-24T00:00:00.000Z`
+  **NeKI brief:** Describes an indie release process built around calendar-led content updates and early App Store feature nominations. Combines accessibility audits, incremental TestFlight releases, native-speaker localization checks, and a deliberately small release toolset.
+- [🤖 Automate App Store screenshots with Claude Code](https://roland.leth.ro/blog/tech/automating-app-store-screenshots-with-claude-code) — iOS CI Newsletter · Issue 96 — Article · Topics: AI Development · App Distribution & Store Operations · CI/CD & Automation · SwiftUI
+  **Published:** `2026-10-24T00:00:00.000Z`
+  **NeKI brief:** Builds marketing screenshots from real SwiftUI components and isolated in-memory fixtures inside a debug-only exporter. Explains window-based rendering for UIKit-backed controls, fixed device canvases, launch-argument automation, and the maintenance cost of custom screen compositions.
+- [Applore](https://applore.app/) — iOS Dev Tools · iOS Dev Tools: PaletteWright, Applore, Sukuji — Article · Topics: App Distribution & Store Operations · Developer Tools · Product Design
+  **Published:** `2026-10-22T16:30:46.744Z`
+  **NeKI brief:** Combines an app-icon reference library with redesign history, device previews and export tools. Explains how browsing differs from generated assets and paid AI credits, useful for researching visual direction before producing store-ready icon variants.
+- [Sukuji](https://sukuji.com/en) — iOS Dev Tools · iOS Dev Tools: PaletteWright, Applore, Sukuji — Article · Topics: AI Development · App Distribution & Store Operations · Developer Tools · Localization
+  **Published:** `2026-10-22T16:30:46.744Z`
+  **NeKI brief:** Turns uploaded app captures into framed store screenshots with generated headlines and downloadable size packs. Describes multilingual variants and separate iPhone, iPad and Duo outputs, useful for comparing listing-production workflows and their free-generation limits.
 - [I Shipped an iPhone Duo App Before I Had the Phone. Thanks, App Reviewer.](https://samwize.com/2026/10/20/i-launched-an-app-without-typing-a-line-of-code) — Those Who Swift · Issue 289 — Article · Topics: AI Development · App Distribution & Store Operations
   **Published:** `2026-10-21T21:27:18.079Z`
   **NeKI brief:** Recounts shipping an agent-built iPhone Duo app and using Codex to address an App Review naming rejection across five localized listings. The author explicitly notes the absence of physical-device testing.
@@ -247,9 +286,6 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 - [StoreSync](https://apps.apple.com/us/app/storesync-metadata-manager/id6775701704?mt=12) — iOS Dev Tools · iOS Dev Tools: Simple Simulator Manager, StoreSync, JsonXmlEditor — Article · Topics: App Distribution & Store Operations · Developer Career & Practice · Persistence & Synchronisation
   **Published:** `2026-08-13T16:30:38.104Z`
   **NeKI brief:** Manages App Store Connect metadata, localizations, diffs, keyword tracking, and competitor research from a native macOS client. API keys stay in Keychain while requests go directly to Apple, clarifying its privacy and workflow model.
-- [NoMac](https://nomac.app/) — iOS Dev Tools · iOS Dev Tools: Simple Simulator Manager, StoreSync, JsonXmlEditor — Article · Topics: AI Development · App Distribution & Store Operations · Testing
-  **Published:** `2026-08-13T16:30:38.104Z`
-  **NeKI brief:** Offers an agent-oriented cloud pipeline that creates signed iOS builds, installs them on a phone, sends them to TestFlight, and submits to the App Store. Its model avoids local Xcode and certificate handling.
 - [Understanding code signing and provisioning in iOS](https://tanaschita.com/ios-code-signing-provisioning?ref=createwithswift.com) — Create with Swift · Issue 118 — Article · Topics: App Distribution & Store Operations · Performance · Security & Privacy
   **Published:** `2026-08-01T15:00:04.000Z`
   **NeKI brief:** Code signing and provisioning connect certificates, profiles, entitlements, and bundle identifiers. The guide is useful for diagnosing build and distribution failures by separating identity, capability, and installation concerns.

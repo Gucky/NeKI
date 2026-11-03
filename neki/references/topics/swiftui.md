@@ -4,11 +4,23 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** SwiftUI views, layout, rendering, animation, interaction, and platform adaptation.
 
-- Last collected: `2026-10-22T14:58:25Z`
-- Indexed links shown: **3355**
+- Last collected: `2026-11-03T16:26:50Z`
+- Indexed links shown: **3392**
 
 ## Direct-source reading
 
+- [The role of layout priority in SwiftUI containers](https://nilcoalescing.com/blog/TheRoleOfLayoutPriorityInSwiftUIContainers) — Nil Coalescing · article catalogue
+  **Published:** `2026-11-03`
+  **NeKI brief:** Distinguishes how stacks allocate space by priority from how ZStack derives its own size. Shows custom Layout access to subview priorities and explains why lazy containers, list rows, and ViewThatFits follow different sizing or selection policies.
+- [Adapting SwiftUI layouts for iPhone Duo](https://tanaschita.com/iphone-duo-adaptive-swiftui-layouts) — Tanaschita · article catalogue
+  **Published:** `2026-11-02`
+  **NeKI brief:** Adapts list-detail navigation and table content to changing window space using NavigationSplitView and horizontalSizeClass. Keeps selection intact during presentation changes and distinguishes content-fitting decisions from device checks and decorative safe-area overrides.
+- [Driving SwiftUI animations with the hinge angle on iPhone Duo](https://nilcoalescing.com/blog/DrivingSwiftUIAnimationsWithTheHingeAngleOnIPhoneDuo) — Nil Coalescing · article catalogue
+  **Published:** `2026-10-27`
+  **NeKI brief:** Maps continuous hinge-angle changes into a clamped animation progress value, with explicit closed, fully open, and non-hinge states. Explains why fold-aware layout should use reserved regions or ArrangementView instead of updating on every hinge movement.
+- [Size classes inside ArrangementView](https://sarunw.com/posts/arrangementview-inner-size-classes) — Sarunw · article catalogue
+  **Published:** `2026-10-26`
+  **NeKI brief:** Compares window and pane size classes inside ArrangementView across iOS 27.1 and 27.2. Documents a top-view inconsistency, a nested-container workaround, and matching SwiftUI/UIKit measurements across Duo poses and iPad orientations.
 - [How to use layoutMarginsGuide in SwiftUI | Sarunw](https://sarunw.com/posts/swiftui-content-margin-guide) — Sarunw · article catalogue
   **Published:** `2026-10-22`
   **NeKI brief:** Compares system-selected SwiftUI container margins with fixed padding and UIKit layoutMarginsGuide. Explains iOS 27.1 availability, asymmetric Duo margins, local GeometryProxy readings, and the distinction between content margins and safe-area insets.
@@ -5700,6 +5712,105 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [SwiftUI Performance: Find Redraws in Xcode Instruments](https://l.fatbobman.com/w0160-2) — Fatbobman’s Swift Weekly · Issue 160 — Article · Topics: Performance · SwiftUI · Xcode
+  **Published:** `2026-11-02T12:03:05.007Z`
+  **NeKI brief:** Profiles a focused interaction with Instruments' SwiftUI template, then follows View Body Updates from hierarchy totals to individual durations and root causes. Distinguishes expensive updates from frequent cheap redraws and calls for repeat measurements after changes.
+- [Positioning SwiftUI Views Around the Fold on iPhone Duo](https://l.fatbobman.com/w0160-4) — Fatbobman’s Swift Weekly · Issue 160 — Article · Topics: Hardware & Devices · SwiftUI
+  **Published:** `2026-11-02T12:03:05.007Z`
+  **NeKI brief:** Reworks an adaptive book grid around reserved division regions instead of letting columns cross the fold. Reading inactive regions keeps an even column count while flat, reducing item movement when fold avoidance becomes active.
+- [SwiftUI Text Interpolation Beyond Plain Strings](https://l.fatbobman.com/w0160-5) — Fatbobman’s Swift Weekly · Issue 160 — Article · Topics: Foundation & Data Formats · Localization · SwiftUI
+  **Published:** `2026-11-02T12:03:05.007Z`
+  **NeKI brief:** Uses Text interpolation to keep formatted numbers, live dates, styled text, and symbols inside a single localizable sentence. Explains when String variables bypass those overloads and when runtime styling calls for AttributedString instead.
+- [SwiftyDMG: A Native SwiftUI App for Creating DMG Images](https://l.fatbobman.com/w0160-9) — Fatbobman’s Swift Weekly · Issue 160 — Article · Topics: App Distribution & Store Operations · Developer Tools · macOS & AppKit · SwiftUI
+  **Published:** `2026-11-02T12:03:05.007Z`
+  **NeKI brief:** Provides a SwiftUI disk-image packaging workspace with draggable Finder layout, custom artwork, and detailed build logs. The repository explains Finder services and the packaging libraries, while separating current features from planned signing and reusable presets.
+- [Dynamic Type for Custom Fonts in SwiftUI - A 4-Line Fix](https://www.sagarunagar.com/blog/swiftui-custom-fonts-dynamic-type?ref=createwithswift.com) — Create with Swift · Issue 125 — Article · Topics: Accessibility · Product Design · SwiftUI
+  **Published:** `2026-10-31T17:00:00.000Z`
+  **NeKI brief:** Builds a custom-font modifier that combines ScaledMetric with fixedSize to avoid double scaling. Compares the built-in relativeTo alternative, named typography styles, accessibility-size layout changes, font registration, and manual verification.
+- [Driving SwiftUI animations with the hinge angle on iPhone Duo](https://nilcoalescing.com/blog/DrivingSwiftUIAnimationsWithTheHingeAngleOnIPhoneDuo?ref=createwithswift.com) — Create with Swift · Issue 125 — Article · Topics: Graphics, Media & Games · Hardware & Devices · SwiftUI
+  **Published:** `2026-10-31T17:00:00.000Z`
+  **NeKI brief:** Maps continuous hinge-angle changes into a clamped animation progress value, with explicit closed, fully open, and non-hinge states. Explains why fold-aware layout should use reserved regions or ArrangementView instead of updating on every hinge movement.
+- [Pocket Casts on iPhone Duo](https://kean.blog/post/pocket-casts-iphone-duo) — iOS Dev Weekly · Issue 774 — Article · Topics: AI Development · Product Design · SwiftUI · Testing · UIKit
+  **Published:** `30th October 2026`
+  **NeKI brief:** Explains Pocket Casts’ adaptation to horizontal safe areas and wider player layouts. Describes agent-driven screenshot sweeps, independent finding review, and acceptance-scenario regression runs, including simulator coverage gaps and nondeterministic testing costs.
+- [Nuke](https://github.com/kean/Nuke) — iOS Dev Weekly · Issue 774 — Source repository · Topics: Apple Platform Ecosystem · Developer Tools · Graphics, Media & Games
+  **Published:** `30th October 2026`
+  **NeKI brief:** Nuke provides image loading, caching, processing, and prefetching for Apple platforms, with UIKit and SwiftUI integrations. Use it when remote-image behavior needs explicit cache policy, progressive rendering, or processing pipelines beyond a minimal loader.
+- [closed-source version](https://github.com/kankoda/onboardingkit) — iOS Dev Weekly · Issue 774 — Source repository · Topics: Navigation & Deep Linking · Swift Package Manager · SwiftUI
+  **Published:** `30th October 2026`
+  **NeKI brief:** Documents a licensed onboarding SDK’s public integration surface, including license registration, conditional and delayed presentation, behavior correction, and what’s-new tracking. Its README separates presentation decisions from flow containers and screen templates.
+- [SwiftPieces](https://swiftpieces.com/) — iOS Dev Tools · iOS Dev Tools: Simulator Broker, SwiftPieces, Appstead — Article · Topics: AI Development · Developer Tools · SwiftUI
+  **Published:** `2026-10-29T17:30:48.266Z`
+  **NeKI brief:** Catalogues self-contained SwiftUI components that can be copied or installed through a CLI or MCP registry. Explains platform baselines and Liquid Glass fallbacks while separating the free component collection from paid screens, flows and app templates.
+- [iOS 27 has some weird Dynamic Island behavior](https://christianselig.com/2026/10/ios-27-dynamic-island-bug) — Those Who Swift · Issue 290 — Article · Topics: App Services & Extensions · Apple Platform Ecosystem · SwiftUI
+  **Published:** `2026-10-28T21:31:01.553Z`
+  **NeKI brief:** Reproduces oversized Dynamic Island layouts when compactTrailing is EmptyView and isDynamicIslandLimitedInWidth is true. Compares SDK-dependent behavior and supplies minimal ActivityKit code, while identifying the reported iOS 27 regression and feedback reference.
+- [Designing Apps for iPhone Duo: Lessons From Adapting Three Apps](https://dxn.studio/blog/designing-apps-for-iphone-duo-lessons-from-adapting-three-apps) — Those Who Swift · Issue 290 — Article · Topics: Apple Platform Ecosystem · Product Design · SwiftUI
+  **Published:** `2026-10-28T21:31:01.553Z`
+  **NeKI brief:** Compares three app adaptations that use book, browsing, and tabletop layouts differently. Explains equal-page splits, displaced camera controls, persistent player sides, and restrained use of fold-aware features, with simulator-only camera verification explicitly limited.
+- [Designing for iPhone Duo](https://pockity.app/blog/2026-10-23/duo-release) — Those Who Swift · Issue 290 — Article · Topics: Graphics, Media & Games · Product Design · SwiftUI
+  **Published:** `2026-10-28T21:31:01.553Z`
+  **NeKI brief:** Details Pockity’s fold-aware visual system using perceptual color mixing, eased gradient stops, and MeshGradient. Explains a custom list-detail wrapper that chooses sheet or split presentation while preserving pane identity across poses.
+- [Dynamic Type for Custom Fonts in SwiftUI - A 4-Line Fix](https://www.sagarunagar.com/blog/swiftui-custom-fonts-dynamic-type) — Those Who Swift · Issue 290 — Article · Topics: Accessibility · Product Design · SwiftUI
+  **Published:** `2026-10-28T21:31:01.553Z`
+  **NeKI brief:** Builds a custom-font modifier that combines ScaledMetric with fixedSize to avoid double scaling. Compares the built-in relativeTo alternative, named typography styles, accessibility-size layout changes, font registration, and manual verification.
+- [How to use layoutMarginsGuide in SwiftUI](https://sarunw.com/posts/swiftui-content-margin-guide?ref=ioscodereview.com) — iOS Code Review · Issue 93 — Article · Topics: Hardware & Devices · SwiftUI
+  **Published:** `2026-10-28T16:42:00.000Z`
+  **NeKI brief:** Compares system-selected SwiftUI container margins with fixed padding and UIKit layoutMarginsGuide. Explains iOS 27.1 availability, asymmetric Duo margins, local GeometryProxy readings, and the distinction between content margins and safe-area insets.
+- [iPhone Duo, Week One: What Developers Ran Into (iOS 27.1)](https://crunchybagel.com/updating-our-apps-for-iphone-duo?ref=ioscodereview.com) — iOS Code Review · Issue 93 — Article · Topics: Apple Platform Ecosystem · Graphics, Media & Games · Product Design · SwiftUI
+  **Published:** `2026-10-28T16:42:00.000Z`
+  **NeKI brief:** Compares Duo adaptations across habit, workout and word-game apps. Shows why one app adopts vertical controls while another disables them, and how seated layouts split interaction from glanceable exercise or game feedback across the two halves.
+- [Driving SwiftUI animations with the hinge angle on iPhone Duo](https://nilcoalescing.com/blog/DrivingSwiftUIAnimationsWithTheHingeAngleOnIPhoneDuo?ref=ioscodereview.com) — iOS Code Review · Issue 93 — Article · Topics: Graphics, Media & Games · Hardware & Devices · SwiftUI
+  **Published:** `2026-10-28T16:42:00.000Z`
+  **NeKI brief:** Maps continuous hinge-angle changes into a clamped animation progress value, with explicit closed, fully open, and non-hinge states. Explains why fold-aware layout should use reserved regions or ArrangementView instead of updating on every hinge movement.
+- [SwiftUI: Paging That Drifts Off by a Few Points (iOS 17+)](https://nilcoalescing.com/blog/FixMisalignedPagingInSwiftUIScrollViews?ref=ioscodereview.com) — iOS Code Review · Issue 93 — Article · Topics: SwiftUI
+  **Published:** `2026-10-28T16:42:00.000Z`
+  **NeKI brief:** Diagnoses accumulating page misalignment when a paging ScrollView contains a stack with default spacing. Sets stack spacing to zero and places visual gaps inside each container-relative page so snapping remains aligned with container dimensions.
+- [https://tanaschita.com/ios-accessibility-representation-custom-controls/](https://tanaschita.com/ios-accessibility-representation-custom-controls?ref=ioscodereview.com) — iOS Code Review · Issue 93 — Article · Topics: Accessibility · SwiftUI
+  **Published:** `2026-10-28T16:42:00.000Z`
+  **NeKI brief:** Gives a gesture-driven waveform scrubber native Slider accessibility semantics through accessibilityRepresentation. Sharing the playback binding supplies an adjustable interaction and formatted time value without replacing the custom visual control.
+- [Driving SwiftUI animations with the hinge angle on iPhone Duo](https://go.peterfriese.dev/swiftui-driving-swiftui-animations-with-the-hinge-angle-on-iphone-duo?s=web&t=ext) — Not only Swift · Issue 108 — Article · Topics: Graphics, Media & Games · Hardware & Devices · SwiftUI
+  **Published:** `2026-10-28`
+  **NeKI brief:** Maps continuous hinge-angle changes into a clamped animation progress value, with explicit closed, fully open, and non-hinge states. Explains why fold-aware layout should use reserved regions or ArrangementView instead of updating on every hinge movement.
+- [Pocket Casts on iPhone Duo](https://go.peterfriese.dev/swiftui-pocket-casts-on-iphone-duo?s=web&t=ext) — Not only Swift · Issue 108 — Article · Topics: AI Development · Product Design · SwiftUI · Testing · UIKit
+  **Published:** `2026-10-28`
+  **NeKI brief:** Explains Pocket Casts’ adaptation to horizontal safe areas and wider player layouts. Describes agent-driven screenshot sweeps, independent finding review, and acceptance-scenario regression runs, including simulator coverage gaps and nondeterministic testing costs.
+- [Get your app working on iPhone Duo](https://appforce1.net/blog/get-your-app-working-on-iphone-duo) — SwiftUI Weekly · SwiftUI Weekly - Issue #243 — Article · Topics: Apple Platform Ecosystem · Product Design · SwiftUI · UIKit
+  **Published:** `2026-10-27T20:11:14.716Z`
+  **NeKI brief:** Proposes a bounded first Duo release: test device poses, remove screen-size assumptions, and validate vertical bars before inventing hinge features. Maps existing product needs to split layouts, arrangements, reserved regions, scene accessories, and camera APIs.
+- [iPhone Duo Changes SwiftUI Layouts: Here’s How to Adapt Your App](https://www.youtube.com/watch?v=bH5JdHgGW3o) — SwiftUI Weekly · SwiftUI Weekly - Issue #243 — Video · Topics: Apple Platform Ecosystem · Product Design · SwiftUI
+  **Published:** `2026-10-27T20:11:14.716Z`
+  **NeKI brief:** Demonstrates adapting a SwiftUI planner through toolbar priorities, sheet behavior, fold visualization, and primary-secondary arrangement panes. The detailed chapter guide includes compatibility helpers for older systems and reserved-region spacing around the hinge.
+- [Every iOS Haptic Pattern, With Code](https://l.fatbobman.com/w0159-03) — Fatbobman’s Swift Weekly · Issue 159 — Article · Topics: Graphics, Media & Games · SwiftUI · UIKit
+  **Published:** `2026-10-26T12:04:07.007Z`
+  **NeKI brief:** Compares UIKit generators, SwiftUI sensory feedback, and custom Core Haptics timelines with runnable examples. Covers engine lifecycle, parameter curves, AHAP files, device-specific silence, and testing feedback on hardware rather than relying on the Simulator.
+- [A Dismantled NSHostingView Can Still Create Its View Again](https://l.fatbobman.com/w0159-05) — Fatbobman’s Swift Weekly · Issue 159 — Article · Topics: macOS & AppKit · Observation & State Management · SwiftUI
+  **Published:** `2026-10-26T12:04:07.007Z`
+  **NeKI brief:** Diagnoses nested NSHostingView content being recreated after its outer representable is dismantled, stealing a shared terminal view. Uses a minimal reproduction to justify explicit hosting-view teardown and recoverable ownership based on live windows.
+- [Apple Accessibility Skills](https://github.com/rgmez/apple-accessibility-skills) — Those Who Swift · Devs for Devs: The Tradeoffs Behind Modernizing an Existing iOS App — Source repository · Topics: Accessibility · Developer Tools · Swift
+  **Published:** `2026-10-25T21:02:33.678Z`
+  **NeKI brief:** Provides framework-specific accessibility audit skills for SwiftUI, UIKit, and AppKit. Defines severity-based findings and manual verification checklists across semantics, reading order, input methods, Dynamic Type, and visual accommodations, with localized fixes as the goal.
+- [Swift Forums discussion](https://forums.swift.org/t/dont-see-any-deprecation-warning-due-to-deprecated-100000-0-whats-the-rationale-for-marking-it-this-way/38404) — Those Who Swift · Devs for Devs: The Tradeoffs Behind Modernizing an Existing iOS App — Article · Topics: Code Quality · Swift · SwiftUI
+  **Published:** `2026-10-25T21:02:33.678Z`
+  **NeKI brief:** Explains historical SwiftUI soft-deprecation annotations whose distant version values suppress current compiler warnings. The discussion distinguishes discouraged APIs from diagnosed deprecations and records why raising deployment targets became an invalid workaround.
+- [🤖 Automate App Store screenshots with Claude Code](https://roland.leth.ro/blog/tech/automating-app-store-screenshots-with-claude-code) — iOS CI Newsletter · Issue 96 — Article · Topics: AI Development · App Distribution & Store Operations · CI/CD & Automation · SwiftUI
+  **Published:** `2026-10-24T00:00:00.000Z`
+  **NeKI brief:** Builds marketing screenshots from real SwiftUI components and isolated in-memory fixtures inside a debug-only exporter. Explains window-based rendering for UIKit-backed controls, fixed device canvases, launch-argument automation, and the maintenance cost of custom screen compositions.
+- [Getting your app ready for iPhone Duo: what actually broke](https://skarol.dev/posts/getting-your-app-ready-for-iphone-duo) — iOS Dev Weekly · Issue 773 — Article · Topics: Apple Platform Ecosystem · SwiftUI · UIKit
+  **Published:** `23rd October 2026`
+  **NeKI brief:** Uses Lake’s UIKit and SwiftUI migration to expose fixed-phone assumptions: side safe areas, vertical controls, idiom checks and stale geometry. Supplies a three-pose audit and explains what simulator and XCUITest workflows can actually exercise.
+- [Explore SwiftUI Visually](https://exploreswiftui.com/) — iOS Dev Weekly · Issue 773 — Article · Topics: Developer Tools · SwiftUI
+  **Published:** `23rd October 2026`
+  **NeKI brief:** Indexes SwiftUI initializers, modifiers, environment values, and styles as visual examples with ready-to-use snippets. Its platform filters and dedicated Duo catalogue help compare controls and discover adaptive-layout APIs before opening individual examples.
+- [iPhone Duo](https://exploreswiftui.com/duo) — iOS Dev Weekly · Issue 773 — Article · Topics: Apple Platform Ecosystem · Product Design · SwiftUI
+  **Published:** `23rd October 2026`
+  **NeKI brief:** Collects SwiftUI examples across Duo postures and orientations with matching code and compatibility metadata. The visible toolbar example demonstrates prioritizing toolbar items during vertical compression, making the gallery useful for comparing adaptive control placement.
+- [Factory](https://go.peterfriese.dev/factory-issue-107?s=web&t=ext) — Not only Swift · Issue 107 — Article · Topics: Dependency Injection · Swift · SwiftUI
+  **Published:** `2026-10-22`
+  **NeKI brief:** Factory is a Swift dependency-injection container using property wrappers and scoped registrations for SwiftUI and UIKit. Use it when dependency overrides must be concise in previews and tests, while keeping registration ownership visible.
+- [Positioning SwiftUI views around the fold on iPhone Duo](https://go.peterfriese.dev/swiftui-positioning-swiftui-views-around-the-fold-on-iphone-duo?s=web&t=ext) — Not only Swift · Issue 107 — Article · Topics: Hardware & Devices · SwiftUI
+  **Published:** `2026-10-22`
+  **NeKI brief:** Reworks an adaptive book grid around reserved division regions instead of letting columns cross the fold. Reading inactive regions keeps an even column count while flat, reducing item movement when fold avoidance becomes active.
 - [Simplifying Sorting, Filtering, and Pagination in SwiftUI Using HotelQuery](https://azamsharp.com/2026/10/17/simplifying-sorting-filtering-and-pagination-in-swiftui-using-hotelquery.html) — Those Who Swift · Issue 289 — Article · Topics: Architecture · Networking · SwiftUI
   **Published:** `2026-10-21T21:27:18.079Z`
   **NeKI brief:** Groups sort order, filters, and page size into an Equatable HotelQuery while keeping page progression inside the store. Query changes reset pagination; the article also identifies overlapping-request and end-of-results limitations.

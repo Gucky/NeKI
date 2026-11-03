@@ -4,8 +4,8 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** WWDC and platform announcements, Apple ecosystem context, compatibility history, and release-overview reading.
 
-- Last collected: `2026-10-22T15:00:02Z`
-- Indexed links shown: **665**
+- Last collected: `2026-11-03T16:26:50Z`
+- Indexed links shown: **679**
 
 ## Direct-source reading
 
@@ -739,6 +739,48 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [Nuke](https://github.com/kean/Nuke) — iOS Dev Weekly · Issue 774 — Source repository · Topics: Apple Platform Ecosystem · Developer Tools · Graphics, Media & Games
+  **Published:** `30th October 2026`
+  **NeKI brief:** Nuke provides image loading, caching, processing, and prefetching for Apple platforms, with UIKit and SwiftUI integrations. Use it when remote-image behavior needs explicit cache policy, progressive rendering, or processing pipelines beyond a minimal loader.
+- [When Apps Are No Longer Tied to a Specific Operating System](https://fatbobman.com/en/weekly/issue-159) — Those Who Swift · Issue 290 — Article · Topics: AI Development · Apple Platform Ecosystem · Cross-Platform & Web · Developer Tools
+  **Published:** `2026-10-28T21:31:01.553Z`
+  **NeKI brief:** Examines compatibility layers, simulator apps in independent Mac windows, and virtualized Android integration as different routes across platform boundaries. Curated reading also covers audio concurrency, hosting-view lifecycle investigations, and measuring agent context overhead.
+- [iOS 27 has some weird Dynamic Island behavior](https://christianselig.com/2026/10/ios-27-dynamic-island-bug) — Those Who Swift · Issue 290 — Article · Topics: App Services & Extensions · Apple Platform Ecosystem · SwiftUI
+  **Published:** `2026-10-28T21:31:01.553Z`
+  **NeKI brief:** Reproduces oversized Dynamic Island layouts when compactTrailing is EmptyView and isDynamicIslandLimitedInWidth is true. Compares SDK-dependent behavior and supplies minimal ActivityKit code, while identifying the reported iOS 27 regression and feedback reference.
+- [Designing Apps for iPhone Duo: Lessons From Adapting Three Apps](https://dxn.studio/blog/designing-apps-for-iphone-duo-lessons-from-adapting-three-apps) — Those Who Swift · Issue 290 — Article · Topics: Apple Platform Ecosystem · Product Design · SwiftUI
+  **Published:** `2026-10-28T21:31:01.553Z`
+  **NeKI brief:** Compares three app adaptations that use book, browsing, and tabletop layouts differently. Explains equal-page splits, displaced camera controls, persistent player sides, and restrained use of fold-aware features, with simulator-only camera verification explicitly limited.
+- [iPhone Duo, Week One: What Developers Ran Into (iOS 27.1)](https://crunchybagel.com/updating-our-apps-for-iphone-duo?ref=ioscodereview.com) — iOS Code Review · Issue 93 — Article · Topics: Apple Platform Ecosystem · Graphics, Media & Games · Product Design · SwiftUI
+  **Published:** `2026-10-28T16:42:00.000Z`
+  **NeKI brief:** Compares Duo adaptations across habit, workout and word-game apps. Shows why one app adopts vertical controls while another disables them, and how seated layouts split interaction from glanceable exercise or game feedback across the two halves.
+- [WebKit Features for Safari 27.1](https://webkit.org/blog/18486/webkit-features-for-safari-27-1?ref=ioscodereview.com) — iOS Code Review · Issue 93 — Article · Topics: Apple Platform Ecosystem · Cross-Platform & Web
+  **Published:** `2026-10-28T16:42:00.000Z`
+  **NeKI brief:** Explains Safari’s Duo viewport behavior and previews posture-aware web layouts behind feature flags. CSS media queries, segment environment variables and JavaScript change handlers show how to experiment while distinguishing shipping behavior from APIs still open to feedback.
+- [tapping another app while AirPlaying can mirror your whole screen](https://mjtsai.com/blog/2026/10/21/apple-broke-an-essential-presentation-feature-of-ipads?ref=ioscodereview.com) — iOS Code Review · Issue 93 — Article · Topics: Apple Platform Ecosystem · Security & Privacy
+  **Published:** `2026-10-28T16:42:00.000Z`
+  **NeKI brief:** Reports an AirPlay presentation regression where interacting with another iPad app exposes the whole device screen. Captures the presenter-mode precedence users expected, providing a concrete privacy and multitasking scenario to test when reviewing external-display experiences.
+- [iPad mini](https://mjtsai.com/blog/2026/10/26/ipad-mini-8th-generation?ref=ioscodereview.com) — iOS Code Review · Issue 93 — Article · Topics: Apple Platform Ecosystem · Hardware & Devices
+  **Published:** `2026-10-28T16:42:00.000Z`
+  **NeKI brief:** Collects reactions to the updated iPad mini’s display, portability and pricing alongside absent premium features. Highlights storage-dependent chip configurations and external-display support, offering context for evaluating the small-tablet segment and its overlap with Duo hardware.
+- [Swift Weekly #159](https://fatbobman.com/en/weekly/issue-159?ref=ioscodereview.com) — iOS Code Review · Issue 93 — Article · Topics: AI Development · Apple Platform Ecosystem · Cross-Platform & Web · Developer Tools
+  **Published:** `2026-10-28T16:42:00.000Z`
+  **NeKI brief:** Examines compatibility layers, simulator apps in independent Mac windows, and virtualized Android integration as different routes across platform boundaries. Curated reading also covers audio concurrency, hosting-view lifecycle investigations, and measuring agent context overhead.
+- [Happy 25th Anniversary, iPod](https://go.peterfriese.dev/history-happy-25th-anniversary-ipod?s=web&t=ext) — Not only Swift · Issue 108 — Article · Topics: Apple Platform Ecosystem · Hardware & Devices
+  **Published:** `2026-10-28`
+  **NeKI brief:** Traces the iPod’s design and product evolution from FireWire synchronization and the mechanical wheel to flash storage and iPod touch. Useful historical context for Apple’s hardware interfaces and the eventual absorption of dedicated-player functions into other devices.
+- [Get your app working on iPhone Duo](https://appforce1.net/blog/get-your-app-working-on-iphone-duo) — SwiftUI Weekly · SwiftUI Weekly - Issue #243 — Article · Topics: Apple Platform Ecosystem · Product Design · SwiftUI · UIKit
+  **Published:** `2026-10-27T20:11:14.716Z`
+  **NeKI brief:** Proposes a bounded first Duo release: test device poses, remove screen-size assumptions, and validate vertical bars before inventing hinge features. Maps existing product needs to split layouts, arrangements, reserved regions, scene accessories, and camera APIs.
+- [iPhone Duo Changes SwiftUI Layouts: Here’s How to Adapt Your App](https://www.youtube.com/watch?v=bH5JdHgGW3o) — SwiftUI Weekly · SwiftUI Weekly - Issue #243 — Video · Topics: Apple Platform Ecosystem · Product Design · SwiftUI
+  **Published:** `2026-10-27T20:11:14.716Z`
+  **NeKI brief:** Demonstrates adapting a SwiftUI planner through toolbar priorities, sheet behavior, fold visualization, and primary-secondary arrangement panes. The detailed chapter guide includes compatibility helpers for older systems and reserved-region spacing around the hinge.
+- [Getting your app ready for iPhone Duo: what actually broke](https://skarol.dev/posts/getting-your-app-ready-for-iphone-duo) — iOS Dev Weekly · Issue 773 — Article · Topics: Apple Platform Ecosystem · SwiftUI · UIKit
+  **Published:** `23rd October 2026`
+  **NeKI brief:** Uses Lake’s UIKit and SwiftUI migration to expose fixed-phone assumptions: side safe areas, vertical controls, idiom checks and stale geometry. Supplies a three-pose audit and explains what simulator and XCUITest workflows can actually exercise.
+- [iPhone Duo](https://exploreswiftui.com/duo) — iOS Dev Weekly · Issue 773 — Article · Topics: Apple Platform Ecosystem · Product Design · SwiftUI
+  **Published:** `23rd October 2026`
+  **NeKI brief:** Collects SwiftUI examples across Duo postures and orientations with matching code and compatibility metadata. The visible toolbar example demonstrates prioritizing toolbar items during vertical compression, making the gallery useful for comparing adaptive control placement.
 - [Why I still shun passkeys](https://lapcatsoftware.com/articles/2026/10/6.html) — Those Who Swift · Issue 289 — Article · Topics: Apple Platform Ecosystem · Security & Privacy
   **Published:** `2026-10-21T21:27:18.079Z`
   **NeKI brief:** Explains one developer’s resistance to passkeys through two requirements: signing in on unfamiliar devices and maintaining independent credential backups. Evaluates iCloud Keychain and hardware-key trade-offs from that Apple-specific workflow.

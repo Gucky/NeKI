@@ -3,9 +3,13 @@
 Third-party source index. It provides source attribution and routing metadata, not republished article content. Verify article conclusions independently before applying them.
 
 - Archive: [https://www.swiftbysundell.com/archive/](https://www.swiftbysundell.com/archive/)
-- Last collected: `2026-10-02T13:36:35Z`
-- Indexed entries: **484**
+- Last collected: `2026-11-03T16:21:49Z`
+- Indexed entries: **485**
 
+- [Interesting ways of using Swift optionals](https://www.swiftbysundell.com/articles/interesting-ways-of-using-swift-optionals)
+  **Published:** `2026-10-30`
+  **Topics:** Functional Programming · Swift
+  **NeKI brief:** Explores Optional.take(), direct enum switching with a nil case, and map/flatMap chains that avoid nested unwrapping. Builds a reusable isNil(or:) predicate to express state checks while keeping optional-handling code concise.
 - [Using Swift’s ‘some’ keyword beyond SwiftUI | Swift by Sundell](https://www.swiftbysundell.com/articles/using-swifts-some-keyword-beyond-swiftui)
   **Published:** `2026-09-30`
   **Topics:** Swift

@@ -4,8 +4,8 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** VoiceOver, Dynamic Type, interaction accessibility, and inclusive interface design.
 
-- Last collected: `2026-10-22T14:58:25Z`
-- Indexed links shown: **262**
+- Last collected: `2026-11-03T16:21:49Z`
+- Indexed links shown: **268**
 
 ## Direct-source reading
 
@@ -431,6 +431,27 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [Dynamic Type for Custom Fonts in SwiftUI - A 4-Line Fix](https://www.sagarunagar.com/blog/swiftui-custom-fonts-dynamic-type?ref=createwithswift.com) — Create with Swift · Issue 125 — Article · Topics: Accessibility · Product Design · SwiftUI
+  **Published:** `2026-10-31T17:00:00.000Z`
+  **NeKI brief:** Builds a custom-font modifier that combines ScaledMetric with fixedSize to avoid double scaling. Compares the built-in relativeTo alternative, named typography styles, accessibility-size layout changes, font registration, and manual verification.
+- [Hit targets you can't see aren't affordances](https://en.kou-works.jp/blog/invisible-hit-targets) — Those Who Swift · Issue 290 — Article · Topics: Accessibility · Graphics, Media & Games · Product Design
+  **Published:** `2026-10-28T21:31:01.553Z`
+  **NeKI brief:** Uses a video editor to diagnose mismatched drawing and hit-testing coordinate spaces. Shows why shared position mappings, snapping, step controls, and visible draggable markers solve different parts of touch-target usability.
+- [Dynamic Type for Custom Fonts in SwiftUI - A 4-Line Fix](https://www.sagarunagar.com/blog/swiftui-custom-fonts-dynamic-type) — Those Who Swift · Issue 290 — Article · Topics: Accessibility · Product Design · SwiftUI
+  **Published:** `2026-10-28T21:31:01.553Z`
+  **NeKI brief:** Builds a custom-font modifier that combines ScaledMetric with fixedSize to avoid double scaling. Compares the built-in relativeTo alternative, named typography styles, accessibility-size layout changes, font registration, and manual verification.
+- [https://tanaschita.com/ios-accessibility-representation-custom-controls/](https://tanaschita.com/ios-accessibility-representation-custom-controls?ref=ioscodereview.com) — iOS Code Review · Issue 93 — Article · Topics: Accessibility · SwiftUI
+  **Published:** `2026-10-28T16:42:00.000Z`
+  **NeKI brief:** Gives a gesture-driven waveform scrubber native Slider accessibility semantics through accessibilityRepresentation. Sharing the playback binding supplies an adjustable interaction and formatted time value without replacing the custom visual control.
+- [Apple Accessibility Skills](https://github.com/rgmez/apple-accessibility-skills) — Those Who Swift · Devs for Devs: The Tradeoffs Behind Modernizing an Existing iOS App — Source repository · Topics: Accessibility · Developer Tools · Swift
+  **Published:** `2026-10-25T21:02:33.678Z`
+  **NeKI brief:** Provides framework-specific accessibility audit skills for SwiftUI, UIKit, and AppKit. Defines severity-based findings and manual verification checklists across semantics, reading order, input methods, Dynamic Type, and visual accommodations, with localized fixes as the goal.
+- [🧩 Shipped with Helm: Art of Fauna](https://helm-app.com/changelog/shipped-with-helm-art-of-fauna) — iOS CI Newsletter · Issue 96 — Article · Topics: Accessibility · App Distribution & Store Operations · Developer Career & Practice
+  **Published:** `2026-10-24T00:00:00.000Z`
+  **NeKI brief:** Describes an indie release process built around calendar-led content updates and early App Store feature nominations. Combines accessibility audits, incremental TestFlight releases, native-speaker localization checks, and a deliberately small release toolset.
+- [PaletteWright](https://palettewright.com/) — iOS Dev Tools · iOS Dev Tools: PaletteWright, Applore, Sukuji — Article · Topics: Accessibility · CI/CD & Automation · Developer Tools · Product Design
+  **Published:** `2026-10-22T16:30:46.744Z`
+  **NeKI brief:** Connects semantic color roles with declared contrast relationships, review states and versioned validation evidence. Describes handoff to Figma, SwiftUI and design tokens plus CLI/CI reports, useful for assessing a color-system workflow across design and code.
 - [Supporting Differentiate Without Color in SwiftUILearn how to support Differentiate Without Color in SwiftUI by adding visual cues to color-coded states.](https://tanaschita.com/ios-accessibility-differentiate-without-color?ref=ioscodereview.com) — iOS Code Review · Issue 92 — Article · Topics: Accessibility · SwiftUI
   **Published:** `2026-10-20T17:12:00.000Z`
   **NeKI brief:** Adds checkmark and cross overlays when accessibilityDifferentiateWithoutColor is enabled, keeping visible status distinguishable beyond red and green. Discusses always-visible symbols and preview or Accessibility Inspector checks for both presentations.
@@ -530,9 +551,6 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 - [dadederk/iOS-Accessibility-Agent-Skill](https://github.com/dadederk/iOS-Accessibility-Agent-Skill) — SwiftLee Weekly · Issue 314 — Source repository · Topics: Accessibility · Developer Tools · Swift
   **Published:** `2026-03-10T15:03:18.000Z`
   **NeKI brief:** Provides the linked Swift or Apple-platform source repository for dadederk/iOS-Accessibility-Agent-Skill. Use it to inspect proposal details, implementation code, or release changes directly, while checking compatibility and maintenance status before adopting it.
-- [one from Roberto Gómez](https://github.com/rgmez/apple-accessibility-skills) — SwiftLee Weekly · Issue 314 — Source repository · Topics: Accessibility · Developer Tools · Swift
-  **Published:** `2026-03-10T15:03:18.000Z`
-  **NeKI brief:** Points to one from Roberto Gómez, an open-source implementation or issue with concrete code and discussion that can inform Apple-platform development decisions.
 - [Pasquale Vittoriosi](https://github.com/PasqualeVittoriosi/swift-accessibility-skill) — SwiftLee Weekly · Issue 314 — Source repository · Topics: Accessibility · Developer Tools · Swift
   **Published:** `2026-03-10T15:03:18.000Z`
   **NeKI brief:** Points to Pasquale Vittoriosi, an open-source implementation or issue with concrete code and discussion that can inform Apple-platform development decisions.
@@ -742,7 +760,7 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
   **NeKI brief:** Examines xiblint, focusing on swiftlint is a fantastic tool for keeping your code standards in check, but what about storyboards and xibs? with checks…. Use it as a focused research reference for related Apple-platform work, and verify version-specific details against current documentation.
 - [SwiftLint](https://github.com/realm/SwiftLint) — iOS Dev Weekly · Issue 364 — Source repository · Topics: Accessibility · Developer Tools · Swift
   **Published:** `10th August 2018`
-  **NeKI brief:** Presents a concrete implementation of SwiftLint. Use it to compare API choices, state and layout trade-offs, and testing implications before adapting the pattern to a production Apple-platform codebase.
+  **NeKI brief:** Documents SwiftLint integration, configurable rule sets, and regex custom rules for enforcing project conventions. Distinguishes syntax-filtered lint rules from slower compiler-log analysis, and explains nested configuration and toolchain selection.
 - [Smart Color Invert](https://duan.ca/2017/12/20/smart-invert-support-for-you-app) — iOS Dev Weekly · Issue 332 — Article · Topics: Accessibility
   **Published:** `22nd December 2017`
   **NeKI brief:** Profiles Smart Color Invert, a developer tool or product relevant to Apple-platform workflows. Evaluate its integration surface, operational costs, privacy implications, and fit for the current project, then verify supported SDKs and capabilities before adoption.

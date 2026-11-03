@@ -3,9 +3,13 @@
 Third-party source index. It provides source attribution and routing metadata, not republished article content. Verify article conclusions independently before applying them.
 
 - Archive: [https://www.pointfree.co/blog](https://www.pointfree.co/blog)
-- Last collected: `2026-10-22T14:54:11Z`
-- Indexed entries: **164**
+- Last collected: `2026-11-03T16:21:49Z`
+- Indexed entries: **165**
 
+- [Beta preview: CompilationTesting](https://www.pointfree.co/blog/posts/234-beta-preview-compilationtesting)
+  **Published:** `2026-10-26`
+  **Topics:** Macros & Metaprogramming · Swift · Testing
+  **NeKI brief:** Introduces compiler-diagnostic snapshots for Swift snippets, including code that must fail compilation. Demonstrates dependency and macro-plugin discovery plus language-mode configuration; the explanatory article is public, while the library beta requires Point-Free Max membership.
 - [Advanced macro technique #2: Type inference](https://www.pointfree.co/blog/posts/233-advanced-macro-technique-2-type-inference)
   **Published:** `2026-10-08T00:00:00Z`
   **Topics:** Macros & Metaprogramming · Swift

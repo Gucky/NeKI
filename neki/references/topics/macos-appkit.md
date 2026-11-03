@@ -4,8 +4,8 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** macOS app lifecycle, menu-bar apps, Cocoa, and AppKit integration.
 
-- Last collected: `2026-10-22T14:54:11Z`
-- Indexed links shown: **570**
+- Last collected: `2026-11-03T16:21:49Z`
+- Indexed links shown: **588**
 
 ## Direct-source reading
 
@@ -113,6 +113,60 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [SwiftyDMG: A Native SwiftUI App for Creating DMG Images](https://l.fatbobman.com/w0160-9) — Fatbobman’s Swift Weekly · Issue 160 — Article · Topics: App Distribution & Store Operations · Developer Tools · macOS & AppKit · SwiftUI
+  **Published:** `2026-11-02T12:03:05.007Z`
+  **NeKI brief:** Provides a SwiftUI disk-image packaging workspace with draggable Finder layout, custom artwork, and detailed build logs. The repository explains Finder services and the packaging libraries, while separating current features from planned signing and reusable presets.
+- [PreviewMD: Quick Look and Markdown Reader for macOS](https://l.fatbobman.com/w0160-10) — Fatbobman’s Swift Weekly · Issue 160 — Article · Topics: Developer Tools · macOS & AppKit
+  **Published:** `2026-11-02T12:03:05.007Z`
+  **NeKI brief:** Combines native macOS document handling and Quick Look with a bundled offline Markdown renderer. The repository describes source/preview synchronization, local export workflows, test commands, and the boundary between Swift system integration and web presentation.
+- [Design the interface for functionality not familiarity](https://lapcatsoftware.com/articles/2026/10/10.html) — iOS Dev Weekly · Issue 774 — Article · Topics: Hardware & Devices · macOS & AppKit · Product Design
+  **Published:** `30th October 2026`
+  **NeKI brief:** Challenges touch-screen Mac design based primarily on users’ existing habits. Compares physical controls, indirect pointing, device constraints, and learned interface power, arguing that functional suitability should outweigh familiarity when choosing interaction methods.
+- [Ramback](https://ramback.app/) — iOS Dev Tools · iOS Dev Tools: Simulator Broker, SwiftPieces, Appstead — Article · Topics: AI Development · Developer Tools · macOS & AppKit · Performance
+  **Published:** `2026-10-29T17:30:48.266Z`
+  **NeKI brief:** Groups simulators, containers, daemons and dev servers by their originating tool or agent, then stops them through native commands. Documents protected databases, builds and pins plus CLI/MCP access, useful for assessing cleanup of abandoned development processes.
+- [OpenHistory](https://openhistory.sh/) — iOS Dev Tools · iOS Dev Tools: Simulator Broker, SwiftPieces, Appstead — Article · Topics: AI Development · Developer Tools · macOS & AppKit · Security & Privacy
+  **Published:** `2026-10-29T17:30:48.266Z`
+  **NeKI brief:** Turns permitted macOS activity context into a local work timeline that agents can query through an authenticated MCP server. Explains capture exclusions, optional model providers and a redacted read-only agent view, useful for evaluating personal work-history tooling.
+- [DiskFox](https://diskfox.app/) — iOS Dev Tools · iOS Dev Tools: Simulator Broker, SwiftPieces, Appstead — Article · Topics: Developer Tools · macOS & AppKit · Performance
+  **Published:** `2026-10-29T17:30:48.266Z`
+  **NeKI brief:** Investigates disk growth by comparing storage scans, separating measured changes from inferred causes and recording reviewed cleanup actions. Explains local processing and regrowth monitoring, useful when large Xcode or simulator data needs evidence before removal.
+- [TrimyMac](https://trimymac.com/) — iOS Dev Tools · iOS Dev Tools: Simulator Broker, SwiftPieces, Appstead — Article · Topics: Developer Tools · macOS & AppKit · Performance
+  **Published:** `2026-10-29T17:30:48.266Z`
+  **NeKI brief:** Describes a Mac cleanup workflow covering Xcode artifacts, package caches and duplicate files. Groups candidates for review and uses a recoverable holding area; its documented scan categories and free cleanup cap help assess fit before installing.
+- [Running Mac apps on Cutefish](https://l.fatbobman.com/w0159-01) — Fatbobman’s Swift Weekly · Issue 159 — Article · Topics: Cross-Platform & Web · macOS & AppKit · Systems Programming
+  **Published:** `2026-10-26T12:04:07.007Z`
+  **NeKI brief:** Describes Cutefish’s reimplementation of macOS interfaces for running unchanged graphical Mac apps on Linux. Covers Mach-O loading, AppKit and SwiftUI compatibility experiments, measured rendering costs, and limitations around Apple services and App Store distribution.
+- [A Dismantled NSHostingView Can Still Create Its View Again](https://l.fatbobman.com/w0159-05) — Fatbobman’s Swift Weekly · Issue 159 — Article · Topics: macOS & AppKit · Observation & State Management · SwiftUI
+  **Published:** `2026-10-26T12:04:07.007Z`
+  **NeKI brief:** Diagnoses nested NSHostingView content being recreated after its outer representable is dismantled, stealing a shared terminal view. Uses a minimal reproduction to justify explicit hosting-view teardown and recoverable ownership based on live windows.
+- [SimRun: Run iOS Apps in Independent Mac Windows](https://l.fatbobman.com/w0159-09) — Fatbobman’s Swift Weekly · Issue 159 — Article · Topics: Developer Tools · macOS & AppKit · Testing · Xcode
+  **Published:** `2026-10-26T12:04:07.007Z`
+  **NeKI brief:** Runs existing iOS Simulator builds in standalone Mac windows and exposes profiles, scripting, and inspection tools. The repository documents an experimental runtime requiring disabled SIP, with unsandboxed apps and behavior that differs from device testing.
+- [Mac Android Subsystem: Bringing Android Apps to the Mac Desktop](https://l.fatbobman.com/w0159-10) — Fatbobman’s Swift Weekly · Issue 159 — Article · Topics: Cross-Platform & Web · macOS & AppKit · Systems Programming
+  **Published:** `2026-10-26T12:04:07.007Z`
+  **NeKI brief:** Integrates Android apps into individual macOS windows by combining LineageOS, QEMU, and Apple’s Hypervisor framework. The repository explains app launchers, notification and clipboard bridges, virtual displays, build layout, and the absence of Google services.
+- [Apple Accessibility Skills](https://github.com/rgmez/apple-accessibility-skills) — Those Who Swift · Devs for Devs: The Tradeoffs Behind Modernizing an Existing iOS App — Source repository · Topics: Accessibility · Developer Tools · Swift
+  **Published:** `2026-10-25T21:02:33.678Z`
+  **NeKI brief:** Provides framework-specific accessibility audit skills for SwiftUI, UIKit, and AppKit. Defines severity-based findings and manual verification checklists across semantics, reading order, input methods, Dynamic Type, and visual accommodations, with localized fixes as the goal.
+- [open source](https://github.com/dmbfm/imageflow) — iOS Dev Weekly · Issue 773 — Source repository · Topics: Graphics, Media & Games · macOS & AppKit · Swift
+  **Published:** `23rd October 2026`
+  **NeKI brief:** Introduces a native macOS node-based image editor with non-destructive processing and GPU previews. The repository documents local builds and its Swift project structure, offering a concrete codebase for studying a document-based graphics workflow.
+- [cold season](https://github.com/saragordic/window-sweaters) — iOS Dev Weekly · Issue 773 — Source repository · Topics: Graphics, Media & Games · macOS & AppKit · Objective-C & Cocoa
+  **Published:** `23rd October 2026`
+  **NeKI brief:** Documents a macOS menu bar utility that draws patterned borders around focused windows. Source builds, per-app color rules and a private window API dependency make it a concrete desktop customization example with an explicit compatibility limitation.
+- [AgentAwake](https://syncedge.tech/en/agentawake) — iOS Dev Tools · iOS Dev Tools: PaletteWright, Applore, Sukuji — Article · Topics: AI Development · Developer Tools · macOS & AppKit
+  **Published:** `2026-10-22T16:30:46.744Z`
+  **NeKI brief:** Keeps MacBook agent tasks running with the lid closed by combining work-detection hooks, caffeinate signals and CPU activity. Documents battery floors, thermal guards and watchdog restoration, useful for assessing unattended local-agent workflows.
+- [Farol](https://farol.sh/) — iOS Dev Tools · iOS Dev Tools: PaletteWright, Applore, Sukuji — Article · Topics: AI Development · Developer Tools · macOS & AppKit
+  **Published:** `2026-10-22T16:30:46.744Z`
+  **NeKI brief:** Presents a native libghostty-based terminal for supervising parallel coding agents. Per-session status, task-specific Git worktrees and integrated diff review connect execution with human oversight, while menu bar and remote notifications expose sessions waiting for input.
+- [Just Copy](https://justcopy.app/) — iOS Dev Tools · iOS Dev Tools: PaletteWright, Applore, Sukuji — Article · Topics: AI Development · Developer Tools · macOS & AppKit
+  **Published:** `2026-10-22T16:30:46.744Z`
+  **NeKI brief:** Keeps clipboard items in a visual tray with OCR search, smart folders and sequential Paste Stack behavior. Describes optional MCP access, capture exclusions and iCloud sync, useful for comparing local clipboard workflows and how agents can access them.
+- [I Know My Mac](https://iknowmymac.com/) — iOS Dev Tools · iOS Dev Tools: PaletteWright, Applore, Sukuji — Article · Topics: AI Development · Developer Tools · macOS & AppKit · Performance
+  **Published:** `2026-10-22T16:30:46.744Z`
+  **NeKI brief:** Groups Mac helper processes by app and retains history for diagnosing memory, storage and sleep problems. Developer-focused views connect agent sessions, leftover servers and project ports, while the page documents local diagnosis and optional network features.
 - [yomado: A Virtual Workspace for AI Agents](https://l.fatbobman.com/w0158-08) — Fatbobman’s Swift Weekly · Issue 158 — Article · Topics: AI Development · macOS & AppKit
   **Published:** `2026-10-19T12:04:49.151Z`
   **NeKI brief:** Creates macOS virtual displays for visual coding-agent workflows and moves selected app windows with restoration checks. Documents shared keyboard focus, private-API compatibility risks, and the unverified boundary around working with physical monitors switched off.

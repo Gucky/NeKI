@@ -4,11 +4,14 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** Career development, workplace practice, communication, learning, leadership, and sustainable engineering habits.
 
-- Last collected: `2026-10-22T14:54:11Z`
-- Indexed links shown: **257**
+- Last collected: `2026-11-03T16:26:50Z`
+- Indexed links shown: **267**
 
 ## Direct-source reading
 
+- [The new core skills: agentic engineering at Granola](https://blog.jacobstechtavern.com/p/the-new-core-skills) — Jacob’s Tech Tavern · newsletter edition
+  **Published:** `2026-10-28`
+  **NeKI brief:** Reflects on parallel agent work at Granola through concrete verification and review routines. Connects stacked changes, screenshots, and system-design ownership with the attention budget needed to avoid accumulating knowledge debt while implementation becomes faster.
 - [It’s Over | Swiftjective-C](https://swiftjectivec.com/Its-Over) — Swiftjective-C · article catalogue
   **Published:** `2026-09-26T00:00:00-05:00`
   **NeKI brief:** Reflects on how agent-assisted code generation changes the daily work and identity of a software engineer. Useful as a dated personal perspective on adaptation, not as evidence that one development workflow has replaced all others.
@@ -239,6 +242,33 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [Guidelines and Guardrails Belong in Git](https://allenpike.com/2026/in-repo-agent-instructions) — SwiftLee Weekly · Issue 348 — Article · Topics: AI Development · Code Quality · Developer Career & Practice
+  **Published:** `2026-11-03T15:05:23.000Z`
+  **NeKI brief:** Argues for versioning team agent guidance alongside deterministic checks, reproducible environments, and review ownership. Explains graduated lint feedback, ratchets, and session observability as ways to improve shared behavior without bloating global instructions.
+- [Bring Receipts](https://kean.blog/post/pr-reviews-are-for-humans) — SwiftLee Weekly · Issue 348 — Article · Topics: AI Development · Code Quality · Developer Career & Practice · Testing
+  **Published:** `2026-11-03T15:05:23.000Z`
+  **NeKI brief:** Moves agent code review and evidence gathering before opening a pull request. Describes reproduced failures, before-and-after artifacts, independent integration review, and risk tiers that increase human scrutiny for critical areas while preserving merge responsibility.
+- [Closing Up: Why I’m making some of my projects closed-source](https://danielsaidi.com/blog/2026/10/29/closing-up-why-i-m-making-some-of-my-projects-closed-source) — SwiftLee Weekly · Issue 348 — Article · Topics: AI Development · Developer Career & Practice · Developer Community & Business
+  **Published:** `2026-11-03T15:05:23.000Z`
+  **NeKI brief:** Explains a maintainer’s move from permissive open-source libraries to licensed commercial versions amid maintenance fatigue and AI reuse. Clarifies that archived MIT releases remain available, while future maintenance and feature access follow a different model.
+- [vibecodetown](https://sixcolors.com/post/2026/10/sorry-new-developers-its-vibecodetown) — iOS Dev Weekly · Issue 774 — Article · Topics: AI Development · Developer Career & Practice · Developer Community & Business
+  **Published:** `30th October 2026`
+  **NeKI brief:** Examines how AI-written outreach and a flood of quickly built apps affect discovery for independent developers. Separates code generation from sustained debugging and support, and argues that credible differentiation becomes harder as promotional volume rises.
+- [shutting down his course business](https://mjtsai.com/blog/2026/10/21/ios-dev-course-going-out-of-business?ref=ioscodereview.com) — iOS Code Review · Issue 93 — Tutorial · Topics: AI Development · Developer Career & Practice · Developer Community & Business
+  **Published:** `2026-10-28T16:42:00.000Z`
+  **NeKI brief:** Reports the closure of an iOS course business and the resulting loss of hosted course access. Includes competing explanations about AI, free documentation and instructional packaging, useful for considering the durability and economics of developer education.
+- [The Problem With Waterfall](https://go.peterfriese.dev/ai-the-problem-with-waterfall?s=web&t=ext) — Not only Swift · Issue 108 — Article · Topics: AI Development · Developer Career & Practice
+  **Published:** `2026-10-28`
+  **NeKI brief:** Distinguishes intensive up-front agent planning from waterfall’s expensive feedback delays. Argues that short build-and-validation cycles make wrong ideas cheaper to reverse, while retaining user feedback and repeated experimentation as essential inputs.
+- [The Problem With Waterfall](https://build.ms/2026/10/22/the-problem-with-waterfall) — SwiftLee Weekly · Issue 347 — Article · Topics: AI Development · Developer Career & Practice · Product Design
+  **Published:** `2026-10-27T15:03:04.000Z`
+  **NeKI brief:** Distinguishes intensive up-front agent planning from waterfall’s expensive feedback delays. Argues that short build-and-validation cycles make wrong ideas cheaper to reverse, while retaining user feedback and repeated experimentation as essential inputs.
+- [🧩 Shipped with Helm: Art of Fauna](https://helm-app.com/changelog/shipped-with-helm-art-of-fauna) — iOS CI Newsletter · Issue 96 — Article · Topics: Accessibility · App Distribution & Store Operations · Developer Career & Practice
+  **Published:** `2026-10-24T00:00:00.000Z`
+  **NeKI brief:** Describes an indie release process built around calendar-led content updates and early App Store feature nominations. Combines accessibility audits, incremental TestFlight releases, native-speaker localization checks, and a deliberately small release toolset.
+- [How to be more ambitious: A tutorial for humans with models](https://go.peterfriese.dev/ai-how-to-be-more-ambitious?s=web&t=ext) — Not only Swift · Issue 107 — Tutorial · Topics: AI Development · Developer Career & Practice
+  **Published:** `2026-10-22`
+  **NeKI brief:** Breaks ambitious model use into outcome abstraction, deeper expert methods, and cross-disciplinary techniques. Gives concrete prompts for raw-data investigation and outside validation, while distinguishing real tool use from role-playing an expert’s vocabulary.
 - [AI Job Search](https://github.com/MadsLorentzen/ai-job-search) — iOS Dev Tools · iOS Dev Tools: DuoShot, App Availability, Asoly — Source repository · Topics: AI Development · Developer Career & Practice
   **Published:** `2026-10-01T17:02:01.317Z`
   **NeKI brief:** Provides a local Claude Code workflow for evaluating job postings, tailoring a CV, drafting letters, and interview preparation. Useful as an inspectable example of agent-assisted career work with user-owned files.

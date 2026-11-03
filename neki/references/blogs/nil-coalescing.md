@@ -3,9 +3,17 @@
 Third-party source index. It provides source attribution and routing metadata, not republished article content. Verify article conclusions independently before applying them.
 
 - Archive: [https://nilcoalescing.com/blog/](https://nilcoalescing.com/blog/)
-- Last collected: `2026-10-22T14:54:11Z`
-- Indexed entries: **229**
+- Last collected: `2026-11-03T16:21:49Z`
+- Indexed entries: **231**
 
+- [The role of layout priority in SwiftUI containers](https://nilcoalescing.com/blog/TheRoleOfLayoutPriorityInSwiftUIContainers)
+  **Published:** `2026-11-03`
+  **Topics:** SwiftUI
+  **NeKI brief:** Distinguishes how stacks allocate space by priority from how ZStack derives its own size. Shows custom Layout access to subview priorities and explains why lazy containers, list rows, and ViewThatFits follow different sizing or selection policies.
+- [Driving SwiftUI animations with the hinge angle on iPhone Duo](https://nilcoalescing.com/blog/DrivingSwiftUIAnimationsWithTheHingeAngleOnIPhoneDuo)
+  **Published:** `2026-10-27`
+  **Topics:** Graphics, Media & Games · Hardware & Devices · SwiftUI
+  **NeKI brief:** Maps continuous hinge-angle changes into a clamped animation progress value, with explicit closed, fully open, and non-hinge states. Explains why fold-aware layout should use reserved regions or ArrangementView instead of updating on every hinge movement.
 - [Positioning SwiftUI views around the fold on iPhone Duo](https://nilcoalescing.com/blog/PositioningSwiftUIViewsAroundTheFoldOnIPhoneDuo)
   **Published:** `2026-10-21`
   **Topics:** Hardware & Devices · SwiftUI

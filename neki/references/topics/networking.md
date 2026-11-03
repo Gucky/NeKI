@@ -4,8 +4,8 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** URLSession, HTTP, GraphQL, WebSockets, API clients, and network reliability.
 
-- Last collected: `2026-10-22T14:54:11Z`
-- Indexed links shown: **290**
+- Last collected: `2026-11-03T16:26:50Z`
+- Indexed links shown: **292**
 
 ## Direct-source reading
 
@@ -523,6 +523,12 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [Apple App Attest in iOS Development](https://livsycode.com/best-practices/apple-app-attest-in-ios-development?ref=createwithswift.com) — Create with Swift · Issue 125 — Article · Topics: Architecture · Networking · Security & Privacy
+  **Published:** `2026-10-31T17:00:00.000Z`
+  **NeKI brief:** Separates App Attest’s initial key attestation from later request assertions, with verification kept on the server. Covers one-time challenges, payload hashes, increasing counters, key reuse, unsupported environments, and the distinction from user authentication and TLS.
+- [Apple App Attest in iOS Development](https://go.peterfriese.dev/code-apple-app-attest-in-ios-development?s=web&t=ext) — Not only Swift · Issue 107 — Article · Topics: App Services & Extensions · Networking · Security & Privacy
+  **Published:** `2026-10-22`
+  **NeKI brief:** Separates App Attest’s initial key attestation from later request assertions, with verification kept on the server. Covers one-time challenges, payload hashes, increasing counters, key reuse, unsupported environments, and the distinction from user authentication and TLS.
 - [Swift Actor Reentrancy: Stop Duplicate Network Requests](https://warmodroid.com/posts/swift-actor-reentrancy-network-requests) — Those Who Swift · Issue 289 — Article · Topics: Concurrency · Networking
   **Published:** `2026-10-21T21:27:18.079Z`
   **NeKI brief:** Builds an actor cache that stores in-flight tasks before suspension, coalesces duplicate requests, and rejects obsolete completions by identity. Explicit cancellation and invalidation policies expose the limits of shared work ownership.

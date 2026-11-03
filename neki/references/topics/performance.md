@@ -4,8 +4,8 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** Profiling, Instruments, rendering cost, launch time, memory, and runtime efficiency.
 
-- Last collected: `2026-10-22T14:58:25Z`
-- Indexed links shown: **532**
+- Last collected: `2026-11-03T16:26:50Z`
+- Indexed links shown: **541**
 
 ## Direct-source reading
 
@@ -698,6 +698,33 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [SwiftUI Performance: Find Redraws in Xcode Instruments](https://l.fatbobman.com/w0160-2) — Fatbobman’s Swift Weekly · Issue 160 — Article · Topics: Performance · SwiftUI · Xcode
+  **Published:** `2026-11-02T12:03:05.007Z`
+  **NeKI brief:** Profiles a focused interaction with Instruments' SwiftUI template, then follows View Body Updates from hierarchy totals to individual durations and root causes. Distinguishes expensive updates from frequent cheap redraws and calls for repeat measurements after changes.
+- [szt: An Ultra-Fast Disk Usage Analyzer Written in Swift](https://l.fatbobman.com/w0160-11) — Fatbobman’s Swift Weekly · Issue 160 — Article · Topics: Developer Tools · Performance · Swift · Systems Programming
+  **Published:** `2026-11-02T12:03:05.007Z`
+  **NeKI brief:** Explains a Swift disk-usage scanner that batches filesystem metadata reads and distributes directory work across limited threads. Documents physical versus apparent size, hard-link and cloud-file handling, and a size-ranked tree constrained to the terminal.
+- [Ramback](https://ramback.app/) — iOS Dev Tools · iOS Dev Tools: Simulator Broker, SwiftPieces, Appstead — Article · Topics: AI Development · Developer Tools · macOS & AppKit · Performance
+  **Published:** `2026-10-29T17:30:48.266Z`
+  **NeKI brief:** Groups simulators, containers, daemons and dev servers by their originating tool or agent, then stops them through native commands. Documents protected databases, builds and pins plus CLI/MCP access, useful for assessing cleanup of abandoned development processes.
+- [DiskFox](https://diskfox.app/) — iOS Dev Tools · iOS Dev Tools: Simulator Broker, SwiftPieces, Appstead — Article · Topics: Developer Tools · macOS & AppKit · Performance
+  **Published:** `2026-10-29T17:30:48.266Z`
+  **NeKI brief:** Investigates disk growth by comparing storage scans, separating measured changes from inferred causes and recording reviewed cleanup actions. Explains local processing and regrowth monitoring, useful when large Xcode or simulator data needs evidence before removal.
+- [TrimyMac](https://trimymac.com/) — iOS Dev Tools · iOS Dev Tools: Simulator Broker, SwiftPieces, Appstead — Article · Topics: Developer Tools · macOS & AppKit · Performance
+  **Published:** `2026-10-29T17:30:48.266Z`
+  **NeKI brief:** Describes a Mac cleanup workflow covering Xcode artifacts, package caches and duplicate files. Groups candidates for review and uses a recoverable holding area; its documented scan categories and free cleanup cap help assess fit before installing.
+- [Your On-Device AI Doesn't Crash in Minute One. It Crashes at Minute Sixty](https://sairamkotha.hashnode.dev/your-on-device-ai-doesn-t-crash-in-minute-one-it-crashes-at-minute-sixty) — Those Who Swift · Issue 290 — Article · Topics: AI Development · Performance · Testing
+  **Published:** `2026-10-28T21:31:01.553Z`
+  **NeKI brief:** Connects growing on-device model state to jetsam diagnostics and bounded conversation budgets. Distinguishes measured memory evidence from unverified Foundation Models assumptions, and proposes sustained-device testing instead of extrapolating server KV-cache measurements.
+- [AcceptedSE-0550@instrumentation attribute for functions](https://github.com/apple/swift-evolution/blob/main/proposals/0550-nosanitize-attribute.md) — SwiftLee Weekly · Issue 347 — Source repository · Topics: Developer Tools · Performance · Swift · Systems Programming
+  **Published:** `2026-10-27T15:03:04.000Z`
+  **NeKI brief:** Defines @instrumentation(disable:) for selectively disabling sanitizer or coverage instrumentation, with reset behavior for nested closures. Introduces moduleInstrumentation checks and explains why forced inlining conflicts with preserving an uninstrumented callee.
+- [I Know My Mac](https://iknowmymac.com/) — iOS Dev Tools · iOS Dev Tools: PaletteWright, Applore, Sukuji — Article · Topics: AI Development · Developer Tools · macOS & AppKit · Performance
+  **Published:** `2026-10-22T16:30:46.744Z`
+  **NeKI brief:** Groups Mac helper processes by app and retains history for diagnosing memory, storage and sleep problems. Developer-focused views connect agent sessions, leftover servers and project ports, while the page documents local diagnosis and optional network features.
+- [Swift Logging: Use OSLog Instead of print()](https://go.peterfriese.dev/swift-logging-use-oslog-instead-of-print?s=web&t=ext) — Not only Swift · Issue 107 — Article · Topics: Developer Tools · Performance · Security & Privacy · Swift
+  **Published:** `2026-10-22`
+  **NeKI brief:** Replaces print-based diagnostics with categorized Logger messages and deliberate severity levels. Shows privacy annotations, deferred formatting, Console filters, command-line streaming, and a staged migration that prioritizes error and lifecycle paths.
 - [Why my Swift debouncer got 50× faster](https://ivanmagda.dev/posts/swift-debounce-runtime-investigation) — SwiftLee Weekly · Issue 346 — Article · Topics: Concurrency · Performance · Systems Programming
   **Published:** `2026-10-20T14:04:07.000Z`
   **NeKI brief:** Investigates debounce costs through task reuse, locks, clock representation, generic specialization, and inlinable helpers. Provides benchmark conditions and generated-code observations while separating aggregate implementation gains from experiments that cannot isolate individual causes.

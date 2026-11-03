@@ -4,8 +4,8 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** Privacy, credentials, secure configuration, encryption, sandboxing, and application security.
 
-- Last collected: `2026-10-22T14:54:11Z`
-- Indexed links shown: **227**
+- Last collected: `2026-11-03T16:26:50Z`
+- Indexed links shown: **235**
 
 ## Direct-source reading
 
@@ -74,6 +74,30 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [Apple App Attest in iOS Development](https://livsycode.com/best-practices/apple-app-attest-in-ios-development?ref=createwithswift.com) — Create with Swift · Issue 125 — Article · Topics: Architecture · Networking · Security & Privacy
+  **Published:** `2026-10-31T17:00:00.000Z`
+  **NeKI brief:** Separates App Attest’s initial key attestation from later request assertions, with verification kept on the server. Covers one-time challenges, payload hashes, increasing counters, key reuse, unsupported environments, and the distinction from user authentication and TLS.
+- [OpenHistory](https://openhistory.sh/) — iOS Dev Tools · iOS Dev Tools: Simulator Broker, SwiftPieces, Appstead — Article · Topics: AI Development · Developer Tools · macOS & AppKit · Security & Privacy
+  **Published:** `2026-10-29T17:30:48.266Z`
+  **NeKI brief:** Turns permitted macOS activity context into a local work timeline that agents can query through an authenticated MCP server. Explains capture exclusions, optional model providers and a redacted read-only agent view, useful for evaluating personal work-history tooling.
+- [NoMac](https://nomac.app/) — iOS Dev Tools · iOS Dev Tools: Simulator Broker, SwiftPieces, Appstead — Article · Topics: App Distribution & Store Operations · Security & Privacy · Testing
+  **Published:** `2026-10-29T17:30:48.266Z`
+  **NeKI brief:** Offers an agent-oriented cloud pipeline that creates signed iOS builds, installs them on a phone, sends them to TestFlight, and submits to the App Store. Its model avoids local Xcode and certificate handling.
+- [tapping another app while AirPlaying can mirror your whole screen](https://mjtsai.com/blog/2026/10/21/apple-broke-an-essential-presentation-feature-of-ipads?ref=ioscodereview.com) — iOS Code Review · Issue 93 — Article · Topics: Apple Platform Ecosystem · Security & Privacy
+  **Published:** `2026-10-28T16:42:00.000Z`
+  **NeKI brief:** Reports an AirPlay presentation regression where interacting with another iPad app exposes the whole device screen. Captures the presenter-mode precedence users expected, providing a concrete privacy and multitasking scenario to test when reviewing external-display experiences.
+- [blocks some identity-resolution domains](https://mjtsai.com/blog/2026/10/22/webkit-blocking-identity-resolution-infrastructure?ref=ioscodereview.com) — iOS Code Review · Issue 93 — Article · Topics: Cross-Platform & Web · Security & Privacy
+  **Published:** `2026-10-28T16:42:00.000Z`
+  **NeKI brief:** Summarizes how email-based identity resolution creates cross-site tracking IDs and how WebKit blocks supporting domains. Pairs the privacy mechanism with concerns about dynamic blocklist governance, useful for assessing tracking dependencies and interpreting network failures.
+- [How I built Live Voice: one tool contract, six realtime voice providers](https://l.fatbobman.com/w0159-06) — Fatbobman’s Swift Weekly · Issue 159 — Article · Topics: AI Development · Architecture · Cross-Platform & Web · Security & Privacy
+  **Published:** `2026-10-26T12:04:07.007Z`
+  **NeKI brief:** Shares one tool schema across iOS, Android, and a hosted voice relay while adapting differing audio rates and function-call formats. Describes effect-based confirmations and undo, bounded relay messages, entitlement checks, and provider-specific vision behavior.
+- [Swift Logging: Use OSLog Instead of print()](https://go.peterfriese.dev/swift-logging-use-oslog-instead-of-print?s=web&t=ext) — Not only Swift · Issue 107 — Article · Topics: Developer Tools · Performance · Security & Privacy · Swift
+  **Published:** `2026-10-22`
+  **NeKI brief:** Replaces print-based diagnostics with categorized Logger messages and deliberate severity levels. Shows privacy annotations, deferred formatting, Console filters, command-line streaming, and a staged migration that prioritizes error and lifecycle paths.
+- [Apple App Attest in iOS Development](https://go.peterfriese.dev/code-apple-app-attest-in-ios-development?s=web&t=ext) — Not only Swift · Issue 107 — Article · Topics: App Services & Extensions · Networking · Security & Privacy
+  **Published:** `2026-10-22`
+  **NeKI brief:** Separates App Attest’s initial key attestation from later request assertions, with verification kept on the server. Covers one-time challenges, payload hashes, increasing counters, key reuse, unsupported environments, and the distinction from user authentication and TLS.
 - [Failures that don't crash never reach you](https://en.kou-works.jp/blog/copy-details-button) — Those Who Swift · Issue 289 — Article · Topics: Code Quality · Developer Tools · Security & Privacy
   **Published:** `2026-10-21T21:27:18.079Z`
   **NeKI brief:** Uses an on-device Copy Details report to recover handled import, analysis, and export failures. Centralized error recording and redaction preserve diagnostic chains while removing file paths, filenames, and absolute uptime.

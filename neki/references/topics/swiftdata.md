@@ -4,8 +4,8 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** SwiftData models, queries, migrations, CloudKit integration, and data modelling.
 
-- Last collected: `2026-10-22T14:54:11Z`
-- Indexed links shown: **151**
+- Last collected: `2026-11-03T16:21:49Z`
+- Indexed links shown: **152**
 
 ## Direct-source reading
 
@@ -218,6 +218,9 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [SwiftData rollback after a failed save](https://roland.leth.ro/blog/tech/swiftdata-rollback-after-a-failed-save) — SwiftLee Weekly · Issue 348 — Article · Topics: Persistence & Synchronisation · SwiftData · Testing
+  **Published:** `2026-11-03T15:05:23.000Z`
+  **NeKI brief:** Centralizes SwiftData failed-save rollback so pending edits cannot leak into a later save. Explains the shared-context trade-off, processPendingChanges before rollback in injected failures, and task-local failure flags that isolate parallel tests.
 - [SwiftDataSync: Building CloudKit Sync and Sharing for SwiftData Apps](https://l.fatbobman.com/w0158-10) — Fatbobman’s Swift Weekly · Issue 158 — Article · Topics: Persistence & Synchronisation · SwiftData
   **Published:** `2026-10-19T12:04:49.151Z`
   **NeKI brief:** Connects an app-owned SwiftData store to private and shared CloudKit zones with CKSyncEngine and a durable outbox. Keeps record mapping, merge policy, and revoked-share recovery explicit in the app's adapter instead of reflecting arbitrary models.

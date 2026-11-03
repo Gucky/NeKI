@@ -3,8 +3,18 @@
 Third-party source index. It provides source attribution and routing metadata, not republished article content. Verify article conclusions independently before applying them.
 
 - Archive: [https://blog.jacobstechtavern.com/archive](https://blog.jacobstechtavern.com/archive)
-- Last collected: `2026-10-22T14:54:11Z`
-- Indexed entries: **90**
+- Last collected: `2026-11-03T16:21:49Z`
+- Indexed entries: **91**
+
+## [The new core skills: agentic engineering at Granola](https://blog.jacobstechtavern.com/p/the-new-core-skills)
+
+- Published: `2026-10-28`
+
+**Topics:** AI Development · Architecture · Developer Career & Practice
+
+**Sections:** December 2025: GPT-5.2 and Opus 4.5 · January 2026: No major releases · February 2026: GPT-5.3 and Opus 4.6
+
+**NeKI brief:** Reflects on parallel agent work at Granola through concrete verification and review routines. Connects stacked changes, screenshots, and system-design ownership with the attention budget needed to avoid accumulating knowledge debt while implementation becomes faster.
 
 ## [Maths, Metal, Mandelbrot, and SwiftUI](https://blog.jacobstechtavern.com/p/maths-metal-mandelbrot)
 

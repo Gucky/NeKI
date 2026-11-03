@@ -4,8 +4,8 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** Cross-platform, Android, Flutter, web, and interoperability work adjacent to Apple-platform development.
 
-- Last collected: `2026-10-22T14:58:25Z`
-- Indexed links shown: **689**
+- Last collected: `2026-11-03T16:26:50Z`
+- Indexed links shown: **697**
 
 ## Direct-source reading
 
@@ -111,6 +111,30 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [When Apps Are No Longer Tied to a Specific Operating System](https://fatbobman.com/en/weekly/issue-159) — Those Who Swift · Issue 290 — Article · Topics: AI Development · Apple Platform Ecosystem · Cross-Platform & Web · Developer Tools
+  **Published:** `2026-10-28T21:31:01.553Z`
+  **NeKI brief:** Examines compatibility layers, simulator apps in independent Mac windows, and virtualized Android integration as different routes across platform boundaries. Curated reading also covers audio concurrency, hosting-view lifecycle investigations, and measuring agent context overhead.
+- [WebKit Features for Safari 27.1](https://webkit.org/blog/18486/webkit-features-for-safari-27-1?ref=ioscodereview.com) — iOS Code Review · Issue 93 — Article · Topics: Apple Platform Ecosystem · Cross-Platform & Web
+  **Published:** `2026-10-28T16:42:00.000Z`
+  **NeKI brief:** Explains Safari’s Duo viewport behavior and previews posture-aware web layouts behind feature flags. CSS media queries, segment environment variables and JavaScript change handlers show how to experiment while distinguishing shipping behavior from APIs still open to feedback.
+- [blocks some identity-resolution domains](https://mjtsai.com/blog/2026/10/22/webkit-blocking-identity-resolution-infrastructure?ref=ioscodereview.com) — iOS Code Review · Issue 93 — Article · Topics: Cross-Platform & Web · Security & Privacy
+  **Published:** `2026-10-28T16:42:00.000Z`
+  **NeKI brief:** Summarizes how email-based identity resolution creates cross-site tracking IDs and how WebKit blocks supporting domains. Pairs the privacy mechanism with concerns about dynamic blocklist governance, useful for assessing tracking dependencies and interpreting network failures.
+- [Swift Weekly #159](https://fatbobman.com/en/weekly/issue-159?ref=ioscodereview.com) — iOS Code Review · Issue 93 — Article · Topics: AI Development · Apple Platform Ecosystem · Cross-Platform & Web · Developer Tools
+  **Published:** `2026-10-28T16:42:00.000Z`
+  **NeKI brief:** Examines compatibility layers, simulator apps in independent Mac windows, and virtualized Android integration as different routes across platform boundaries. Curated reading also covers audio concurrency, hosting-view lifecycle investigations, and measuring agent context overhead.
+- [Inside Android Skills - Built for deprecation](https://go.peterfriese.dev/ai-inside-android-skills-built-for-deprecation?s=web&t=ext) — Not only Swift · Issue 108 — Article · Topics: AI Development · Cross-Platform & Web · Developer Tools
+  **Published:** `2026-10-28`
+  **NeKI brief:** Explains why Android’s official skills target measured model knowledge gaps rather than basic programming. Describes evaluation with documentation access, token overhead, model-release retesting, and retiring skills when their knowledge becomes redundant.
+- [Running Mac apps on Cutefish](https://l.fatbobman.com/w0159-01) — Fatbobman’s Swift Weekly · Issue 159 — Article · Topics: Cross-Platform & Web · macOS & AppKit · Systems Programming
+  **Published:** `2026-10-26T12:04:07.007Z`
+  **NeKI brief:** Describes Cutefish’s reimplementation of macOS interfaces for running unchanged graphical Mac apps on Linux. Covers Mach-O loading, AppKit and SwiftUI compatibility experiments, measured rendering costs, and limitations around Apple services and App Store distribution.
+- [How I built Live Voice: one tool contract, six realtime voice providers](https://l.fatbobman.com/w0159-06) — Fatbobman’s Swift Weekly · Issue 159 — Article · Topics: AI Development · Architecture · Cross-Platform & Web · Security & Privacy
+  **Published:** `2026-10-26T12:04:07.007Z`
+  **NeKI brief:** Shares one tool schema across iOS, Android, and a hosted voice relay while adapting differing audio rates and function-call formats. Describes effect-based confirmations and undo, bounded relay messages, entitlement checks, and provider-specific vision behavior.
+- [Mac Android Subsystem: Bringing Android Apps to the Mac Desktop](https://l.fatbobman.com/w0159-10) — Fatbobman’s Swift Weekly · Issue 159 — Article · Topics: Cross-Platform & Web · macOS & AppKit · Systems Programming
+  **Published:** `2026-10-26T12:04:07.007Z`
+  **NeKI brief:** Integrates Android apps into individual macOS windows by combining LineageOS, QEMU, and Apple’s Hypervisor framework. The repository explains app launchers, notification and clipboard bridges, virtual displays, build layout, and the absence of Google services.
 - [Shopify’s move back to native](https://shopify.engineering/back-to-native) — iOS Dev Weekly · Issue 772 — Article · Topics: AI Development · Cross-Platform & Web · Swift
   **Published:** `16th October 2026`
   **NeKI brief:** Explains why Shopify is moving its mobile apps from React Native back to Swift and Kotlin: coding agents changed native-development economics while platform-specific UI and capabilities increased the value of direct SDK access.

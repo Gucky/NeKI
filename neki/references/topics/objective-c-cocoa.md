@@ -4,8 +4,8 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** Objective-C language/runtime, Cocoa and Foundation-era APIs, and historical Mac/iOS implementation techniques.
 
-- Last collected: `2026-10-22T14:58:25Z`
-- Indexed links shown: **1155**
+- Last collected: `2026-11-03T16:21:49Z`
+- Indexed links shown: **1156**
 
 ## Direct-source reading
 
@@ -471,6 +471,9 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [cold season](https://github.com/saragordic/window-sweaters) — iOS Dev Weekly · Issue 773 — Source repository · Topics: Graphics, Media & Games · macOS & AppKit · Objective-C & Cocoa
+  **Published:** `23rd October 2026`
+  **NeKI brief:** Documents a macOS menu bar utility that draws patterned borders around focused windows. Source builds, per-app color rules and a private window API dependency make it a concrete desktop customization example with an explicit compatibility limitation.
 - [Deployment Target Conditional Compilation](https://forums.swift.org/t/se-0554-deployment-target-conditional-compilation/89822) — Those Who Swift · Issue 286 — Article · Topics: Objective-C & Cocoa · Swift
   **Published:** `2026-09-30T20:30:56.651Z`
   **NeKI brief:** Hosts review of compile-time conditions based on a deployment target, including syntax and cross-platform questions. Useful for evaluating a proposed way to remove unavailable code paths during compilation.

@@ -4,11 +4,14 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** Macros, compiler plugins, generated code, and metaprogramming techniques.
 
-- Last collected: `2026-10-22T14:58:25Z`
-- Indexed links shown: **175**
+- Last collected: `2026-11-03T16:21:49Z`
+- Indexed links shown: **176**
 
 ## Direct-source reading
 
+- [Beta preview: CompilationTesting](https://www.pointfree.co/blog/posts/234-beta-preview-compilationtesting) — Point-Free · article catalogue
+  **Published:** `2026-10-26`
+  **NeKI brief:** Introduces compiler-diagnostic snapshots for Swift snippets, including code that must fail compilation. Demonstrates dependency and macro-plugin discovery plus language-mode configuration; the explanatory article is public, while the library beta requires Point-Free Max membership.
 - [Advanced macro technique #2: Type inference](https://www.pointfree.co/blog/posts/233-advanced-macro-technique-2-type-inference) — Point-Free · article catalogue
   **Published:** `2026-10-08T00:00:00Z`
   **NeKI brief:** Builds a memberwise initializer without requiring explicit property type annotations. Generated nested protocols and witness types let associated-type inference recover field types from defaults, including function results and closures, for use in expanded declarations.

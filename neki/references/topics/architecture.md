@@ -4,11 +4,14 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** Application boundaries, modularity, state ownership, dependency direction, and design trade-offs.
 
-- Last collected: `2026-10-22T14:58:25Z`
-- Indexed links shown: **382**
+- Last collected: `2026-11-03T16:26:50Z`
+- Indexed links shown: **387**
 
 ## Direct-source reading
 
+- [The new core skills: agentic engineering at Granola](https://blog.jacobstechtavern.com/p/the-new-core-skills) — Jacob’s Tech Tavern · newsletter edition
+  **Published:** `2026-10-28`
+  **NeKI brief:** Reflects on parallel agent work at Granola through concrete verification and review routines. Connects stacked changes, screenshots, and system-design ownership with the attention budget needed to avoid accumulating knowledge debt while implementation becomes faster.
 - [AI-Friendly Frameworks - As Abstraction Moves Up, How Can Verification Keep Pace?](https://fatbobman.com/en/posts/ai-friendly-framework) — Fatbobman · article catalogue
   **Published:** `2026-10-07T14:00:00.000Z`
   **NeKI brief:** Evaluates framework suitability for coding agents through observable behavior and deterministic verification rather than abstraction level alone. Uses SwiftUI transform measurements, SwiftFairy checks, and InnoDI graph validation to illustrate stronger feedback loops.
@@ -624,6 +627,18 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [Apple App Attest in iOS Development](https://livsycode.com/best-practices/apple-app-attest-in-ios-development?ref=createwithswift.com) — Create with Swift · Issue 125 — Article · Topics: Architecture · Networking · Security & Privacy
+  **Published:** `2026-10-31T17:00:00.000Z`
+  **NeKI brief:** Separates App Attest’s initial key attestation from later request assertions, with verification kept on the server. Covers one-time challenges, payload hashes, increasing counters, key reuse, unsupported environments, and the distinction from user authentication and TLS.
+- [How I built Live Voice: one tool contract, six realtime voice providers](https://l.fatbobman.com/w0159-06) — Fatbobman’s Swift Weekly · Issue 159 — Article · Topics: AI Development · Architecture · Cross-Platform & Web · Security & Privacy
+  **Published:** `2026-10-26T12:04:07.007Z`
+  **NeKI brief:** Shares one tool schema across iOS, Android, and a hosted voice relay while adapting differing audio rates and function-call formats. Describes effect-based confirmations and undo, bounded relay messages, entitlement checks, and provider-specific vision behavior.
+- [The automation graph agents need](https://pepicrft.me/blog/the-automation-graph-agents-need) — Fatbobman’s Swift Weekly · Issue 159 — Article · Topics: AI Development · Architecture · CI/CD & Automation · Developer Tools
+  **Published:** `2026-10-26T12:04:07.007Z`
+  **NeKI brief:** Proposes a dependency graph that tells coding agents which validation, context, and human reviews follow a change. Extends build-style fingerprinting to reusable decisions and explores fetching only the affected repository slice across providers.
+- [Swift package](https://go.peterfriese.dev/swift-package?s=web&t=ext) — Not only Swift · Issue 107 — Article · Topics: AI Development · Architecture · Swift
+  **Published:** `2026-10-22`
+  **NeKI brief:** Bridges typed Foundation Models sessions to decision-model backends through schema translation and response synthesis. The README demonstrates backend selection, package traits, confidence-based routing, offline execution, and authenticated proxy transport for mobile deployments.
 - [Simplifying Sorting, Filtering, and Pagination in SwiftUI Using HotelQuery](https://azamsharp.com/2026/10/17/simplifying-sorting-filtering-and-pagination-in-swiftui-using-hotelquery.html) — Those Who Swift · Issue 289 — Article · Topics: Architecture · Networking · SwiftUI
   **Published:** `2026-10-21T21:27:18.079Z`
   **NeKI brief:** Groups sort order, filters, and page size into an Equatable HotelQuery while keeping page progression inside the store. Query changes reset pagination; the article also identifies overlapping-request and end-of-results limitations.

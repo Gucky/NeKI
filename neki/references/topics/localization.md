@@ -4,8 +4,8 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** String Catalogs, pluralization, translation resources, and localizable app content.
 
-- Last collected: `2026-10-22T14:54:11Z`
-- Indexed links shown: **34**
+- Last collected: `2026-11-03T16:21:49Z`
+- Indexed links shown: **38**
 
 ## Direct-source reading
 
@@ -19,6 +19,18 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [SwiftUI Text Interpolation Beyond Plain Strings](https://l.fatbobman.com/w0160-5) — Fatbobman’s Swift Weekly · Issue 160 — Article · Topics: Foundation & Data Formats · Localization · SwiftUI
+  **Published:** `2026-11-02T12:03:05.007Z`
+  **NeKI brief:** Uses Text interpolation to keep formatted numbers, live dates, styled text, and symbols inside a single localizable sentence. Explains when String variables bypass those overloads and when runtime styling calls for AttributedString instead.
+- [Active ReviewSE-0559Add `bidiClass` to `Unicode.Scalar.Properties`](https://github.com/apple/swift-evolution/blob/main/proposals/0559-unicode-bidi-class.md) — SwiftLee Weekly · Issue 347 — Source repository · Topics: Foundation & Data Formats · Localization · Swift
+  **Published:** `2026-10-27T15:03:04.000Z`
+  **NeKI brief:** Proposes Unicode scalar bidiClass access for bidirectional text handling, including isolate-wrapping decisions. Explains a compact raw-value representation that accommodates future classes, its required default switch case, and why runtime Unicode data prevents back-deployment.
+- [Sukuji](https://sukuji.com/en) — iOS Dev Tools · iOS Dev Tools: PaletteWright, Applore, Sukuji — Article · Topics: AI Development · App Distribution & Store Operations · Developer Tools · Localization
+  **Published:** `2026-10-22T16:30:46.744Z`
+  **NeKI brief:** Turns uploaded app captures into framed store screenshots with generated headlines and downloadable size packs. Describes multilingual variants and separate iPhone, iPad and Duo outputs, useful for comparing listing-production workflows and their free-generation limits.
+- [Ampersand](https://apps.apple.com/us/app/ampersand-explore-typography/id6795253024) — iOS Dev Tools · iOS Dev Tools: PaletteWright, Applore, Sukuji — Article · Topics: Developer Tools · Localization · Product Design
+  **Published:** `2026-10-22T16:30:46.744Z`
+  **NeKI brief:** Provides a typography browser for comparing Google Fonts through variable axes, glyphs, language coverage and metrics. Collections and editable sample text make it a practical reference tool when choosing and sharing typefaces for interface design.
 - [🌍 Fail the build when a translation goes stale](https://appforce1.net/blog/fail-the-build-when-a-translation-goes-stale) — iOS CI Newsletter · Issue 95 — Article · Topics: CI/CD & Automation · Localization
   **Published:** `2026-10-18T00:00:00.000Z`
   **NeKI brief:** Implements an Xcode build-phase checker for missing or stale translations, empty values, placeholder mismatches, and literal localization keys. Includes a cached macOS Swift helper and explains limitations around plural variations and catalog diagnostic line numbers.

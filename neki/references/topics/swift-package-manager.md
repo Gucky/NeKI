@@ -4,11 +4,14 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** Swift packages, manifests, plugins, dependency resolution, and package distribution.
 
-- Last collected: `2026-10-22T14:54:11Z`
-- Indexed links shown: **325**
+- Last collected: `2026-11-03T16:21:49Z`
+- Indexed links shown: **329**
 
 ## Direct-source reading
 
+- [What’s New in Swift 6.4?](https://www.kodeco.com/53754585-what-s-new-in-swift-6-4) — Kodeco / Ray Wenderlich archive · article catalogue
+  **Published:** `2026-10-30T18:00:16Z`
+  **NeKI brief:** Tours Swift 6.4 changes with migration examples for availability checks, memberwise initializers, diagnostics, asynchronous cleanup, and cancellation shielding. Later pages cover XCTest interoperability, weighted progress reporting, and the unified Swift Build toolchain.
 - [Swift Package Manager for iOS | Kodeco](https://www.kodeco.com/7242045-swift-package-manager-for-ios) — Kodeco / Ray Wenderlich archive · article catalogue
   **Published:** `2026-07-17`
   **NeKI brief:** A practical SwiftPM tour covers creating, updating, and consuming local or remote packages, clarifying the dependency workflow for an iOS project.
@@ -304,6 +307,15 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [Active ReviewSE-0560Build configuration conditionals for target dependencies](https://github.com/apple/swift-evolution/blob/main/proposals/0560-swiftpm-build-configuration-conditional-target-dependencies.md) — SwiftLee Weekly · Issue 348 — Source repository · Topics: Swift · Swift Package Manager
+  **Published:** `2026-11-03T15:05:23.000Z`
+  **NeKI brief:** Proposes conditional SwiftPM target dependencies for debug and release configurations. Explains combining configuration, platform, and trait conditions while keeping dependency resolution unchanged and guarding source references separately when a target is omitted.
+- [open-source OnboardingKit](https://github.com/danielsaidi/OnboardingKit) — iOS Dev Weekly · Issue 774 — Source repository · Topics: Developer Community & Business · Developer Tools · Swift Package Manager
+  **Published:** `30th October 2026`
+  **NeKI brief:** Records the original OnboardingKit repository’s move to a commercial successor and its permanent public-archive status. Useful when identifying the maintenance boundary of older integrations and distinguishing the archived project from the actively developed SDK.
+- [closed-source version](https://github.com/kankoda/onboardingkit) — iOS Dev Weekly · Issue 774 — Source repository · Topics: Navigation & Deep Linking · Swift Package Manager · SwiftUI
+  **Published:** `30th October 2026`
+  **NeKI brief:** Documents a licensed onboarding SDK’s public integration surface, including license registration, conditional and delayed presentation, behavior correction, and what’s-new tracking. Its README separates presentation decisions from flow containers and screen templates.
 - [Swift 6.4 Support and the Move to Swift Build](https://swiftpackageindex.com/blog/swift-6-4-support-and-the-move-to-swift-build) — Those Who Swift · Issue 289 — Article · Topics: CI/CD & Automation · Developer Tools · Swift Package Manager
   **Published:** `2026-10-21T21:27:18.079Z`
   **NeKI brief:** Explains how SwiftPM’s switch to Swift Build affects Package Index compatibility checks. Shows how to isolate regressions with the native build system and obtain relocated artifacts through --show-bin-path.
@@ -951,7 +963,7 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
   **NeKI brief:** Covers It's time to use Swift Package Manager, focusing on Swift tooling and build integration. Use the examples to compare implementation choices, assess edge cases, and plan verification in a production codebase; confirm current SDK support before adopting this historical guidance.
 - [SwiftLint](https://github.com/realm/SwiftLint) — iOS Dev Weekly · Issue 386 — Source repository · Topics: Developer Tools · Swift · Swift Package Manager
   **Published:** `11th January 2019`
-  **NeKI brief:** Presents a concrete implementation of SwiftLint. Use it to compare API choices, state and layout trade-offs, and testing implications before adapting the pattern to a production Apple-platform codebase.
+  **NeKI brief:** Documents SwiftLint integration, configurable rule sets, and regex custom rules for enforcing project conventions. Distinguishes syntax-filtered lint rules from slower compiler-log analysis, and explains nested configuration and toolchain selection.
 - [SwiftFormat](https://github.com/nicklockwood/SwiftFormat) — iOS Dev Weekly · Issue 386 — Source repository · Topics: Developer Tools · Swift · Swift Package Manager
   **Published:** `11th January 2019`
   **NeKI brief:** SwiftFormat offers configurable source-formatting rules and a mature command-line workflow. Follow it when comparing formatter policy, rule customization, and repository integration against Apple's swift-format rather than treating formatting as purely cosmetic.

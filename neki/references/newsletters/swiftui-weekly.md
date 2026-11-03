@@ -3,8 +3,26 @@
 Third-party source index. It provides source attribution and routing metadata, not republished article content. Verify article conclusions independently before applying them.
 
 - Archive: [https://weekly.swiftwithmajid.com/archive](https://weekly.swiftwithmajid.com/archive)
-- Last collected: `2026-10-22T14:58:25Z`
-- Indexed entries: **216**
+- Last collected: `2026-11-03T16:21:49Z`
+- Indexed entries: **217**
+
+## [SwiftUI Weekly - Issue #243](https://weekly.swiftwithmajid.com/p/swiftui-weekly-issue-243)
+
+- Published: `2026-10-27T20:11:14.716Z`
+
+**Topics:** Graphics, Media & Games · Maps & Location · Swift · SwiftUI · Testing · UIKit
+
+**NeKI brief:** Collects complementary approaches to bringing SwiftUI apps to iPhone Duo, from ordinary adaptive containers to reserved regions and fold-aware placement. Includes size-class diagnostics, a pragmatic first-release checklist, and a pose-sensitive layout demonstration.
+
+**Selected links:**
+- [Get your app working on iPhone Duo](https://appforce1.net/blog/get-your-app-working-on-iphone-duo) — Article · Topics: Apple Platform Ecosystem · Product Design · SwiftUI · UIKit
+  **NeKI brief:** Proposes a bounded first Duo release: test device poses, remove screen-size assumptions, and validate vertical bars before inventing hinge features. Maps existing product needs to split layouts, arrangements, reserved regions, scene accessories, and camera APIs.
+- [iPhone Duo Changes SwiftUI Layouts: Here’s How to Adapt Your App](https://www.youtube.com/watch?v=bH5JdHgGW3o) — Video · Topics: Apple Platform Ecosystem · Product Design · SwiftUI
+  **NeKI brief:** Demonstrates adapting a SwiftUI planner through toolbar priorities, sheet behavior, fold visualization, and primary-secondary arrangement panes. The detailed chapter guide includes compatibility helpers for older systems and reserved-region spacing around the hinge.
+- [Size classes inside ArrangementView](https://sarunw.com/posts/arrangementview-inner-size-classes) — Article · Topics: Hardware & Devices · SwiftUI · UIKit
+  **NeKI brief:** Compares window and pane size classes inside ArrangementView across iOS 27.1 and 27.2. Documents a top-view inconsistency, a nested-container workaround, and matching SwiftUI/UIKit measurements across Duo poses and iPad orientations.
+- [Positioning SwiftUI views around the fold on iPhone Duo](https://nilcoalescing.com/blog/PositioningSwiftUIViewsAroundTheFoldOnIPhoneDuo) — Article · Topics: Hardware & Devices · SwiftUI
+  **NeKI brief:** Reworks an adaptive book grid around reserved division regions instead of letting columns cross the fold. Reading inactive regions keeps an even column count while flat, reducing item movement when fold avoidance becomes active.
 
 ## [SwiftUI Weekly - Issue #242](https://weekly.swiftwithmajid.com/p/swiftui-weekly-issue-242)
 

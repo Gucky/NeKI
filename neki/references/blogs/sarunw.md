@@ -3,9 +3,13 @@
 Third-party source index. It provides source attribution and routing metadata, not republished article content. Verify article conclusions independently before applying them.
 
 - Archive: [https://sarunw.com/posts/](https://sarunw.com/posts/)
-- Last collected: `2026-10-22T14:54:11Z`
-- Indexed entries: **490**
+- Last collected: `2026-11-03T16:21:49Z`
+- Indexed entries: **491**
 
+- [Size classes inside ArrangementView](https://sarunw.com/posts/arrangementview-inner-size-classes)
+  **Published:** `2026-10-26`
+  **Topics:** Hardware & Devices · SwiftUI · UIKit
+  **NeKI brief:** Compares window and pane size classes inside ArrangementView across iOS 27.1 and 27.2. Documents a top-view inconsistency, a nested-container workaround, and matching SwiftUI/UIKit measurements across Duo poses and iPad orientations.
 - [How to use layoutMarginsGuide in SwiftUI | Sarunw](https://sarunw.com/posts/swiftui-content-margin-guide)
   **Published:** `2026-10-22`
   **Topics:** Hardware & Devices · SwiftUI

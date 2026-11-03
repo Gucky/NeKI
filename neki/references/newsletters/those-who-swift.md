@@ -3,8 +3,82 @@
 Third-party source index. It provides source attribution and routing metadata, not republished article content. Verify article conclusions independently before applying them.
 
 - Archive: [https://thosewhoswift.substack.com/archive](https://thosewhoswift.substack.com/archive)
-- Last collected: `2026-10-22T15:00:02Z`
-- Indexed entries: **105**
+- Last collected: `2026-11-03T16:21:49Z`
+- Indexed entries: **108**
+
+## [Devs for Devs: AI Won't Replace You. Ignoring It Might.](https://thosewhoswift.substack.com/p/devs-for-devs-ai-wont-replace-you)
+
+- Published: `2026-11-01T22:30:54.765Z`
+
+**Topics:** AI Development · Cross-Platform & Web · Security & Privacy · Swift
+
+**Sections:** Those Who Swift · The Anxiety Nobody Wants to Admit · 2026 Was the Turning Point
+
+**NeKI brief:** Frames agentic coding as delegated execution with retained human responsibility. Connects code-review literacy, cross-model checks, and indie experimentation to the broader judgment and product skills developers need as implementation becomes cheaper.
+
+## [Issue 290](https://thosewhoswift.substack.com/p/those-who-swift-issue-290)
+
+- Published: `2026-10-28T21:31:01.553Z`
+
+**Topics:** Accessibility · App Distribution & Store Operations · Swift · SwiftUI · Testing · Xcode
+
+**Sections:** Those Who Swift · Those Who Swift - Issue 290 · Weekly note ✏️
+
+**NeKI brief:** Uses simulator token consumption, accumulated agent tooling, and growing on-device AI memory as examples of hidden engineering costs. Extends that diagnostic theme into hit testing, Duo layouts, accessibility, build analysis, and release automation.
+
+**Selected links:**
+- [Pocket Casts on iPhone Duo](https://kean.blog/post/pocket-casts-iphone-duo) — Article · Topics: AI Development · Product Design · SwiftUI · Testing · UIKit
+  **NeKI brief:** Explains Pocket Casts’ adaptation to horizontal safe areas and wider player layouts. Describes agent-driven screenshot sweeps, independent finding review, and acceptance-scenario regression runs, including simulator coverage gaps and nondeterministic testing costs.
+- [Xcode 27 MCP: higher token costs when navigating the Simulator](https://www.avanderlee.com/ai-development/xcode-mcp-simulator-token-costs) — Article · Topics: AI Development · Developer Tools · Xcode
+  **NeKI brief:** Compares Simulator accessibility output from Xcode’s MCP and RocketSim’s CLI, separating payload size from tool-call count and execution time. Explains the scripted benchmark’s limits and how compact hierarchies can reduce agent context consumption during navigation.
+- [iOS 27 has some weird Dynamic Island behavior](https://christianselig.com/2026/10/ios-27-dynamic-island-bug) — Article · Topics: App Services & Extensions · Apple Platform Ecosystem · SwiftUI
+  **NeKI brief:** Reproduces oversized Dynamic Island layouts when compactTrailing is EmptyView and isDynamicIslandLimitedInWidth is true. Compares SDK-dependent behavior and supplies minimal ActivityKit code, while identifying the reported iOS 27 regression and feedback reference.
+- [Xcode Projects for the Command Line and Coding Agents](https://artemnovichkov.com/blog/xcode-projects-for-the-command-line-and-coding-agents) — Article · Topics: AI Development · Developer Tools · Xcode
+  **NeKI brief:** Demonstrates Apple's xcodeproj and xcprojformatter command-line tools for JSON-format projects, covering targets, synchronized groups, packages, build settings, and xcconfig files. Distinguishes raw project values from resolved settings and warns about the CocoaPods command-name collision.
+- [Dynamic Type for Custom Fonts in SwiftUI - A 4-Line Fix](https://www.sagarunagar.com/blog/swiftui-custom-fonts-dynamic-type) — Article · Topics: Accessibility · Product Design · SwiftUI
+  **NeKI brief:** Builds a custom-font modifier that combines ScaledMetric with fixedSize to avoid double scaling. Compares the built-in relativeTo alternative, named typography styles, accessibility-size layout changes, font registration, and manual verification.
+- [When Apps Are No Longer Tied to a Specific Operating System](https://fatbobman.com/en/weekly/issue-159) — Article · Topics: AI Development · Apple Platform Ecosystem · Cross-Platform & Web · Developer Tools
+  **NeKI brief:** Examines compatibility layers, simulator apps in independent Mac windows, and virtualized Android integration as different routes across platform boundaries. Curated reading also covers audio concurrency, hosting-view lifecycle investigations, and measuring agent context overhead.
+- [What Bazel Thinks Has Changed](https://adincebic.com/2026/10/25/what-bazel-thinks-has-changed.html) — Article · Topics: CI/CD & Automation · Developer Tools
+  **NeKI brief:** Shows how to inspect Bazel server-log DiffAwareness entries with ripgrep to diagnose unexpected rebuilds. Separates files detected as changed from actions actually rerun, and notes the per-event limit on listed paths.
+- [How to use layoutMarginsGuide in SwiftUI](https://sarunw.com/posts/swiftui-content-margin-guide) — Article · Topics: Hardware & Devices · SwiftUI
+  **NeKI brief:** Compares system-selected SwiftUI container margins with fixed padding and UIKit layoutMarginsGuide. Explains iOS 27.1 availability, asymmetric Duo margins, local GeometryProxy readings, and the distinction between content margins and safe-area insets.
+- [Your On-Device AI Doesn't Crash in Minute One. It Crashes at Minute Sixty](https://sairamkotha.hashnode.dev/your-on-device-ai-doesn-t-crash-in-minute-one-it-crashes-at-minute-sixty) — Article · Topics: AI Development · Performance · Testing
+  **NeKI brief:** Connects growing on-device model state to jetsam diagnostics and bounded conversation budgets. Distinguishes measured memory evidence from unverified Foundation Models assumptions, and proposes sustained-device testing instead of extrapolating server KV-cache measurements.
+- [Hit targets you can't see aren't affordances](https://en.kou-works.jp/blog/invisible-hit-targets) — Article · Topics: Accessibility · Graphics, Media & Games · Product Design
+  **NeKI brief:** Uses a video editor to diagnose mismatched drawing and hit-testing coordinate spaces. Shows why shared position mappings, snapping, step controls, and visible draggable markers solve different parts of touch-target usability.
+- [Designing Apps for iPhone Duo: Lessons From Adapting Three Apps](https://dxn.studio/blog/designing-apps-for-iphone-duo-lessons-from-adapting-three-apps) — Article · Topics: Apple Platform Ecosystem · Product Design · SwiftUI
+  **NeKI brief:** Compares three app adaptations that use book, browsing, and tabletop layouts differently. Explains equal-page splits, displaced camera controls, persistent player sides, and restrained use of fold-aware features, with simulator-only camera verification explicitly limited.
+- [Designing for iPhone Duo](https://pockity.app/blog/2026-10-23/duo-release) — Article · Topics: Graphics, Media & Games · Product Design · SwiftUI
+  **NeKI brief:** Details Pockity’s fold-aware visual system using perceptual color mixing, eased gradient stops, and MeshGradient. Explains a custom list-detail wrapper that chooses sheet or split presentation while preserving pane identity across poses.
+- [Adapting your app for iPhone Duo](https://swiftwithmajid.com/2026/10/14/adapting-your-app-for-iPhone-duo) — Article · Topics: Hardware & Devices · Navigation & Deep Linking · SwiftUI
+  **NeKI brief:** Uses size classes, sidebar-adaptable tabs, NavigationSplitView, and AnyLayout to reuse an app across folded and unfolded displays. Offers an initial adaptation path centered on available space while preserving view identity during layout changes.
+- [Testing callbacks with confirmations in Swift Testing](https://tanaschita.com/testing-swift-testing-confirmations) — Article · Topics: Concurrency · Swift · Testing
+  **NeKI brief:** Verifies progress callbacks with Swift Testing confirmations and explicit event counts, including zero occurrences. Explains that confirmations stop observing when their closure returns, and why a continuation is preferable for a single callback result that arrives later.
+- [A/B testing App Store screenshots on a small app](https://roland.leth.ro/blog/tech/ab-testing-app-store-screenshots-on-a-small-app) — Article · Topics: AI Development · App Distribution & Store Operations · Product Design
+  **NeKI brief:** Plans Product Page Optimization rounds around distinct promises before refining visuals. Explains why sparse traffic cannot establish small lifts, and describes resumable screenshot uploads with ordered assets while leaving test submission for human review.
+- [My Claude Skills Setup Was Getting Out of Control...](https://www.natashatherobot.com/p/claude-skills-plugins-setup) — Article · Topics: AI Development · Developer Tools
+  **NeKI brief:** Describes keeping external skills in a visible folder, auditing overlaps and contradictions, and updating selected trusted repositories. Useful for reducing duplicated agent context while retaining explicit control over configuration changes.
+
+## [Devs for Devs: The Tradeoffs Behind Modernizing an Existing iOS App](https://thosewhoswift.substack.com/p/devs-for-devs-the-tradeoffs-behind)
+
+- Published: `2026-10-25T21:02:33.678Z`
+
+**Topics:** Accessibility · Concurrency · Cross-Platform & Web · Developer Tools · Swift · SwiftUI
+
+**Sections:** Those Who Swift · What the Replacement Has to Preserve · Following the Change Through the App
+
+**NeKI brief:** Shows why replacing soft-deprecated SwiftUI APIs requires tracing type contracts, shared components, and OS compatibility before editing. Connects focused behavioral verification with lint guards and explicit removal conditions for retained compatibility code.
+
+**Selected links:**
+- [Swift Comments That Matter](https://github.com/rgmez/swift-comments-that-matter) — Source repository · Topics: AI Development · Code Quality · Swift
+  **NeKI brief:** Offers a Swift comment-review standard that favors enforceable contracts and refactoring before explanatory prose. Uses stale-response and token-refresh examples to distinguish implementation repetition from invariants, concurrency risks, evidence, and useful public API documentation.
+- [Swift Forums discussion](https://forums.swift.org/t/dont-see-any-deprecation-warning-due-to-deprecated-100000-0-whats-the-rationale-for-marking-it-this-way/38404) — Article · Topics: Code Quality · Swift · SwiftUI
+  **NeKI brief:** Explains historical SwiftUI soft-deprecation annotations whose distant version values suppress current compiler warnings. The discussion distinguishes discouraged APIs from diagnosed deprecations and records why raising deployment targets became an invalid workaround.
+- [custom rules configuration](https://github.com/realm/SwiftLint) — Source repository · Topics: Developer Tools · Swift
+  **NeKI brief:** Documents SwiftLint integration, configurable rule sets, and regex custom rules for enforcing project conventions. Distinguishes syntax-filtered lint rules from slower compiler-log analysis, and explains nested configuration and toolchain selection.
+- [Apple Accessibility Skills](https://github.com/rgmez/apple-accessibility-skills) — Source repository · Topics: Accessibility · Developer Tools · Swift
+  **NeKI brief:** Provides framework-specific accessibility audit skills for SwiftUI, UIKit, and AppKit. Defines severity-based findings and manual verification checklists across semantics, reading order, input methods, Dynamic Type, and visual accommodations, with localized fixes as the goal.
 
 ## [Issue 289](https://thosewhoswift.substack.com/p/those-who-swift-issue-289)
 

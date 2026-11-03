@@ -4,11 +4,14 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** Developer conferences, publications, courses, podcasts, membership, sponsorship, and community business news.
 
-- Last collected: `2026-10-22T14:58:25Z`
-- Indexed links shown: **697**
+- Last collected: `2026-11-03T16:26:50Z`
+- Indexed links shown: **707**
 
 ## Direct-source reading
 
+- [Don’t Launch to an Empty Room](https://swiftjectivec.com/Dont-Launch-to-an-Empty-Room) — Swiftjective-C · article catalogue
+  **Published:** `2026-10-27`
+  **NeKI brief:** Proposes building an audience before an indie app launches: collect interested emails, find communities matching the intended customers, then invite the list to preorder. Separates an interest list from gating an advertised TestFlight behind email collection.
 - [10k MRR in the Most Boring Way Possible | Swiftjective-C](https://swiftjectivec.com/10k-MRR-in-the-Most-Boring-Way-Possible) — Swiftjective-C · article catalogue
   **Published:** `2026-09-30T00:00:00-05:00`
   **NeKI brief:** Reflects on reaching a recurring-revenue milestone through repeated product support and incremental improvements. Useful as a developer-business perspective on retention and steady operations rather than a technical growth formula.
@@ -141,6 +144,33 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [Closing Up: Why I’m making some of my projects closed-source](https://danielsaidi.com/blog/2026/10/29/closing-up-why-i-m-making-some-of-my-projects-closed-source) — SwiftLee Weekly · Issue 348 — Article · Topics: AI Development · Developer Career & Practice · Developer Community & Business
+  **Published:** `2026-11-03T15:05:23.000Z`
+  **NeKI brief:** Explains a maintainer’s move from permissive open-source libraries to licensed commercial versions amid maintenance fatigue and AI reuse. Clarifies that archived MIT releases remain available, while future maintenance and feature access follow a different model.
+- [vibecodetown](https://sixcolors.com/post/2026/10/sorry-new-developers-its-vibecodetown) — iOS Dev Weekly · Issue 774 — Article · Topics: AI Development · Developer Career & Practice · Developer Community & Business
+  **Published:** `30th October 2026`
+  **NeKI brief:** Examines how AI-written outreach and a flood of quickly built apps affect discovery for independent developers. Separates code generation from sustained debugging and support, and argues that credible differentiation becomes harder as promotional volume rises.
+- [Apple forced to change app store rules in a win for roughly 15 million Australian users](https://www.abc.net.au/news/2026-10-23/fortnite-epic-games-back-in-apple-app-store/107302160) — iOS Dev Weekly · Issue 774 — Article · Topics: App Distribution & Store Operations · Developer Community & Business
+  **Published:** `30th October 2026`
+  **NeKI brief:** Reports Australian court remedies affecting alternative app stores and payment methods, with a stated implementation deadline and Apple’s planned appeal. Use as dated reporting on distribution conditions and stakeholder positions, with legal requirements verified against primary material.
+- [open-source OnboardingKit](https://github.com/danielsaidi/OnboardingKit) — iOS Dev Weekly · Issue 774 — Source repository · Topics: Developer Community & Business · Developer Tools · Swift Package Manager
+  **Published:** `30th October 2026`
+  **NeKI brief:** Records the original OnboardingKit repository’s move to a commercial successor and its permanent public-archive status. Useful when identifying the maintenance boundary of older integrations and distinguishing the archived project from the actively developed SDK.
+- [Don’t Launch to an Empty Room](https://www.swiftjectivec.com/dont-launch-to-an-empty-room) — iOS Dev Weekly · Issue 774 — Article · Topics: App Distribution & Store Operations · Developer Community & Business
+  **Published:** `30th October 2026`
+  **NeKI brief:** Proposes building an audience before an indie app launches: collect interested emails, find communities matching the intended customers, then invite the list to preorder. Separates an interest list from gating an advertised TestFlight behind email collection.
+- [Appstead](https://apps.apple.com/us/app/appstead-app-sales-dashboard/id6781631782) — iOS Dev Tools · iOS Dev Tools: Simulator Broker, SwiftPieces, Appstead — Article · Topics: App Distribution & Store Operations · Developer Community & Business · Developer Tools
+  **Published:** `2026-10-29T17:30:48.266Z`
+  **NeKI brief:** Describes an App Store business dashboard that connects directly with App Store Connect API credentials. Isolated workspaces, review translation, exports and proceeds trends make it a lead for monitoring independent apps or keeping client portfolios separate.
+- [shutting down his course business](https://mjtsai.com/blog/2026/10/21/ios-dev-course-going-out-of-business?ref=ioscodereview.com) — iOS Code Review · Issue 93 — Tutorial · Topics: AI Development · Developer Career & Practice · Developer Community & Business
+  **Published:** `2026-10-28T16:42:00.000Z`
+  **NeKI brief:** Reports the closure of an iOS course business and the resulting loss of hosted course access. Includes competing explanations about AI, free documentation and instructional packaging, useful for considering the durability and economics of developer education.
+- [Why Tuist should build the harness on top of compute](https://l.fatbobman.com/w0159-07) — Fatbobman’s Swift Weekly · Issue 159 — Article · Topics: AI Development · CI/CD & Automation · Developer Community & Business · Developer Tools
+  **Published:** `2026-10-26T12:04:07.007Z`
+  **NeKI brief:** Argues that Tuist’s opportunity lies in an agent experience above interchangeable compute, informed by build and test data. Proposes native mobile workflows, proactive flaky-test repair, and bring-your-own-model access as a product direction rather than an implemented contract.
+- [The remote development mirage](https://pepicrft.me/blog/remote-development-mirage) — Fatbobman’s Swift Weekly · Issue 159 — Article · Topics: AI Development · CI/CD & Automation · Developer Community & Business · Developer Tools
+  **Published:** `2026-10-26T12:04:07.007Z`
+  **NeKI brief:** Questions remote-development sandboxes by separating provider billing incentives from developers’ local tooling and artifact needs. Identifies build-farm scaling and organization-run agents as stronger uses for rented compute, presenting a developer’s perspective on the trade-offs.
 - [Who Is the Real Threat to AI-Relay Apps?](https://fatbobman.com/en/weekly/issue-158) — Those Who Swift · Issue 289 — Article · Topics: AI Development · Developer Community & Business
   **Published:** `2026-10-21T21:27:18.079Z`
   **NeKI brief:** Questions the defensibility of apps built mainly from prompts, a polished interface, and third-party cloud models. Argues that general-purpose agents and model providers can absorb their value, then links current Apple-platform implementation reading.
@@ -1448,7 +1478,7 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
   **NeKI brief:** The try! Swift series of conferences had their most recent outing to Tokyo just over a month ago and all the session videos are now available! There’s also a second YouTube channel from the conference showing the lighter side of things that happened there!
 - [SwiftLint](https://github.com/realm/SwiftLint) — iOS Dev Weekly · Issue 347 — Source repository · Topics: Developer Community & Business · Developer Tools · Swift
   **Published:** `13th April 2018`
-  **NeKI brief:** Presents a concrete implementation of SwiftLint. Use it to compare API choices, state and layout trade-offs, and testing implications before adapting the pattern to a production Apple-platform codebase.
+  **NeKI brief:** Documents SwiftLint integration, configurable rule sets, and regex custom rules for enforcing project conventions. Distinguishes syntax-filtered lint rules from slower compiler-log analysis, and explains nested configuration and toolchain selection.
 - [latest release](https://github.com/realm/SwiftLint/releases/tag/0.25.1) — iOS Dev Weekly · Issue 347 — Source repository · Topics: Developer Community & Business · Swift · Testing
   **Published:** `13th April 2018`
   **NeKI brief:** Examines latest release, focusing on the author’s note that said a couple of weeks ago that i was going to link to some established, and well maintained frameworks and when i came…. Use it as a focused research reference for related Apple-platform work, and verify version-specific details against.

@@ -3,8 +3,60 @@
 Third-party source index. It provides source attribution and routing metadata, not republished article content. Verify article conclusions independently before applying them.
 
 - Archive: [https://newsletter.avanderlee.com/posts](https://newsletter.avanderlee.com/posts)
-- Last collected: `2026-10-22T14:58:25Z`
-- Indexed entries: **106**
+- Last collected: `2026-11-03T16:26:50Z`
+- Indexed entries: **108**
+
+## [Issue 348](https://newsletter.avanderlee.com/posts/swiftlee-weekly-issue-348)
+
+- Published: `2026-11-03T15:05:23.000Z`
+
+**Topics:** Developer Community & Business · Developer Tools · Persistence & Synchronisation · Swift · SwiftData · Xcode
+
+**Sections:** SwiftLee Weekly by Antoine van der Lee · Agent hooks in Claude Code, Cursor, and Codex explained · Guidelines and Guardrails Belong in Git
+
+**NeKI brief:** Connects executable agent hooks and shared repository instructions with evidence-based local reviews. Community reading adds failed-save recovery in SwiftData, open-source sustainability, and optional modeling, alongside two Swift Evolution updates.
+
+**Selected links:**
+- [Bring Receipts](https://kean.blog/post/pr-reviews-are-for-humans) — Article · Topics: AI Development · Code Quality · Developer Career & Practice · Testing
+  **NeKI brief:** Moves agent code review and evidence gathering before opening a pull request. Describes reproduced failures, before-and-after artifacts, independent integration review, and risk tiers that increase human scrutiny for critical areas while preserving merge responsibility.
+- [Guidelines and Guardrails Belong in Git](https://allenpike.com/2026/in-repo-agent-instructions) — Article · Topics: AI Development · Code Quality · Developer Career & Practice
+  **NeKI brief:** Argues for versioning team agent guidance alongside deterministic checks, reproducible environments, and review ownership. Explains graduated lint feedback, ratchets, and session observability as ways to improve shared behavior without bloating global instructions.
+- [Interesting ways of using Swift optionals](https://www.swiftbysundell.com/articles/interesting-ways-of-using-swift-optionals) — Article · Topics: Functional Programming · Swift
+  **NeKI brief:** Explores Optional.take(), direct enum switching with a nil case, and map/flatMap chains that avoid nested unwrapping. Builds a reusable isNil(or:) predicate to express state checks while keeping optional-handling code concise.
+- [Active ReviewSE-0560Build configuration conditionals for target dependencies](https://github.com/apple/swift-evolution/blob/main/proposals/0560-swiftpm-build-configuration-conditional-target-dependencies.md) — Source repository · Topics: Swift · Swift Package Manager
+  **NeKI brief:** Proposes conditional SwiftPM target dependencies for debug and release configurations. Explains combining configuration, platform, and trait conditions while keeping dependency resolution unchanged and guarding source references separately when a target is omitted.
+- [SwiftData rollback after a failed save](https://roland.leth.ro/blog/tech/swiftdata-rollback-after-a-failed-save) — Article · Topics: Persistence & Synchronisation · SwiftData · Testing
+  **NeKI brief:** Centralizes SwiftData failed-save rollback so pending edits cannot leak into a later save. Explains the shared-context trade-off, processPendingChanges before rollback in injected failures, and task-local failure flags that isolate parallel tests.
+- [Closing Up: Why I’m making some of my projects closed-source](https://danielsaidi.com/blog/2026/10/29/closing-up-why-i-m-making-some-of-my-projects-closed-source) — Article · Topics: AI Development · Developer Career & Practice · Developer Community & Business
+  **NeKI brief:** Explains a maintainer’s move from permissive open-source libraries to licensed commercial versions amid maintenance fatigue and AI reuse. Clarifies that archived MIT releases remain available, while future maintenance and feature access follow a different model.
+- [AcceptedSE-0555`inout` overload of `BorrowingIteratorProtocol.skip(by:)`](https://github.com/apple/swift-evolution/blob/main/proposals/0555-iterable-inout-skip.md) — Source repository · Topics: Swift · Systems Programming
+  **NeKI brief:** Proposes an inout overload of BorrowingIteratorProtocol.skip(by:) that reports elements still to skip even after throwing. Explains default forwarding and continuation algorithms while warning that iterator resumability depends on each concrete type's post-error contract.
+
+## [Issue 347](https://newsletter.avanderlee.com/posts/swiftlee-weekly-issue-347)
+
+- Published: `2026-10-27T15:03:04.000Z`
+
+**Topics:** AI Development · App Distribution & Store Operations · Developer Community & Business · Graphics, Media & Games · Swift · Xcode
+
+**Sections:** SwiftLee Weekly by Antoine van der Lee · How the Xcode 27 MCP can lead to higher token costs when navigating the… · How to write an AGENTS.md that coding agents actually follow
+
+**NeKI brief:** Examines simulator automation through its token costs and the instructions agents actually follow. Pairs that workflow focus with App Store preview automation, Dynamic Island regression analysis, and Swift proposals on instrumentation, hashing, and Unicode.
+
+**Selected links:**
+- [AcceptedSE-0550@instrumentation attribute for functions](https://github.com/apple/swift-evolution/blob/main/proposals/0550-nosanitize-attribute.md) — Source repository · Topics: Developer Tools · Performance · Swift · Systems Programming
+  **NeKI brief:** Defines @instrumentation(disable:) for selectively disabling sanitizer or coverage instrumentation, with reset behavior for nested closures. Introduces moduleInstrumentation checks and explains why forced inlining conflicts with preserving an uninstrumented callee.
+- [How to write an AGENTS.md that coding agents actually follow](https://aifundamentals.dev/articles/how-to-write-agents-md) — Article · Topics: AI Development · Code Quality · Developer Tools
+  **NeKI brief:** Explains keeping AGENTS.md focused on commands, hidden project decisions, and verification criteria while moving occasional detail into references. Compares shared instruction files and Claude imports, and recommends deterministic hooks for rules that must hold.
+- [The Problem With Waterfall](https://build.ms/2026/10/22/the-problem-with-waterfall) — Article · Topics: AI Development · Developer Career & Practice · Product Design
+  **NeKI brief:** Distinguishes intensive up-front agent planning from waterfall’s expensive feedback delays. Argues that short build-and-validation cycles make wrong ideas cheaper to reverse, while retaining user feedback and repeated experimentation as essential inputs.
+- [iOS 27 has some weird Dynamic Island behavior](https://christianselig.com/2026/10/ios-27-dynamic-island-bug) — Article · Topics: App Services & Extensions · Apple Platform Ecosystem · SwiftUI
+  **NeKI brief:** Reproduces oversized Dynamic Island layouts when compactTrailing is EmptyView and isDynamicIslandLimitedInWidth is true. Compares SDK-dependent behavior and supplies minimal ActivityKit code, while identifying the reported iOS 27 regression and feedback reference.
+- [App Store preview videos with Claude Code | Roland Leth](https://roland.leth.ro/blog/tech/app-store-preview-videos-with-claude-code) — Article · Topics: AI Development · App Distribution & Store Operations · Graphics, Media & Games
+  **NeKI brief:** Describes generating App Store previews as deterministic canvas frames piped to ffmpeg, sharing sample data with screenshots. Explains pixel checks, soundtrack fingerprints, and the maintenance risk of manually redrawing app views, with final playback reviewed by a person.
+- [Active ReviewSE-0559Add `bidiClass` to `Unicode.Scalar.Properties`](https://github.com/apple/swift-evolution/blob/main/proposals/0559-unicode-bidi-class.md) — Source repository · Topics: Foundation & Data Formats · Localization · Swift
+  **NeKI brief:** Proposes Unicode scalar bidiClass access for bidirectional text handling, including isolate-wrapping decisions. Explains a compact raw-value representation that accommodates future classes, its required default switch case, and why runtime Unicode data prevents back-deployment.
+- [AcceptedSE-0557Add `RawSpan` primitive to `Hasher`](https://github.com/apple/swift-evolution/blob/main/proposals/0557-hasher-rawspan-primitive.md) — Source repository · Topics: Swift · Systems Programming
+  **NeKI brief:** Proposes Hasher.combine(bytes:) accepting RawSpan so contiguous bytes can be hashed without constructing an UnsafeRawBufferPointer. Explains source compatibility and why the primitive remains useful even if RawSpan later adopts Hashable.
 
 ## [Issue 346](https://newsletter.avanderlee.com/posts/swiftlee-weekly-issue-346)
 
@@ -147,14 +199,14 @@ Third-party source index. It provides source attribution and routing metadata, n
 **NeKI brief:** Collects early iPhone Duo simulator, vertical-toolbar, and layout reading alongside Vapor 5 and Xcode project-format changes. Useful as a dated route from device adaptation to adjacent Swift tooling updates.
 
 **Selected links:**
+- [Active ReviewSE-0550@noSanitize attribute for functions](https://github.com/apple/swift-evolution/blob/main/proposals/0550-nosanitize-attribute.md) — Source repository · Topics: Developer Tools · Performance · Swift · Systems Programming
+  **NeKI brief:** Defines @instrumentation(disable:) for selectively disabling sanitizer or coverage instrumentation, with reset behavior for nested closures. Introduces moduleInstrumentation checks and explains why forced inlining conflicts with preserving an uninstrumented callee.
 - [What's New in Vapor 5 Beta](https://blog.vapor.codes/posts/whats-new-in-vapor-5-beta) — Article · Topics: Macros & Metaprogramming · Personal Essays
   **NeKI brief:** Walks through Vapor 5 beta's revised APIs, Swift HTTP Types integration, service lifecycle, configuration, and experimental route macros. Useful for estimating migration work beyond the headline release announcement.
 - [The new JSON project format in Xcode 27.2](https://sarunw.com/posts/xcode-json-project-format-xcproj) — Article · Topics: Xcode
   **NeKI brief:** Walks through Xcode 27.2's project.xcproj JSON structure, conversion workflow, compatibility limits, and merge-oriented benefits, helping teams judge when to move away from project.pbxproj.
 - [Configuring SwiftUI toolbars on iPhone Duo](https://nilcoalescing.com/blog/ConfiguringSwiftUIToolbarsOnIPhoneDuo) — Article · Topics: Swift · SwiftUI
   **NeKI brief:** Explains how standard SwiftUI containers adapt navigation, tabs, and toolbar actions into iPhone Duo's vertical bar, then covers item axis behavior and visibility priority. Useful for checking controls that overflow or need a custom representation.
-- [Active ReviewSE-0550@noSanitize attribute for functions](https://github.com/apple/swift-evolution/blob/main/proposals/0550-nosanitize-attribute.md) — Source repository · Topics: Developer Tools · Swift
-  **NeKI brief:** Proposes a function-level noSanitize attribute and a sanitized compilation condition so selected sanitizer instrumentation can be disabled deliberately. Useful for reviewing false-positive and performance cases alongside the inlining constraints.
 - [Early Design Explorations for iPhone Duo Layouts](https://www.swiftjectivec.com/early-design-explorations-for-iphone-duo-layouts) — Article · Topics: Swift
   **NeKI brief:** Shows early Elite Hoops layout sketches for open, closed, and folded iPhone Duo poses. The design exercise explores how existing content can expand into new space without gating core features by device.
 - [RocketSim's capturing feature](https://www.rocketsim.app/docs/features/capturing/screenshots) — Article · Topics: Graphics, Media & Games
@@ -942,7 +994,7 @@ Third-party source index. It provides source attribution and routing metadata, n
 - [dadederk/iOS-Accessibility-Agent-Skill](https://github.com/dadederk/iOS-Accessibility-Agent-Skill) — Source repository · Topics: Accessibility · Developer Tools · Swift
   **NeKI brief:** Provides the linked Swift or Apple-platform source repository for dadederk/iOS-Accessibility-Agent-Skill. Use it to inspect proposal details, implementation code, or release changes directly, while checking compatibility and maintenance status before adopting it.
 - [one from Roberto Gómez](https://github.com/rgmez/apple-accessibility-skills) — Source repository · Topics: Accessibility · Developer Tools · Swift
-  **NeKI brief:** Points to one from Roberto Gómez, an open-source implementation or issue with concrete code and discussion that can inform Apple-platform development decisions.
+  **NeKI brief:** Provides framework-specific accessibility audit skills for SwiftUI, UIKit, and AppKit. Defines severity-based findings and manual verification checklists across semantics, reading order, input methods, Dynamic Type, and visual accommodations, with localized fixes as the goal.
 - [Pasquale Vittoriosi](https://github.com/PasqualeVittoriosi/swift-accessibility-skill) — Source repository · Topics: Accessibility · Developer Tools · Swift
   **NeKI brief:** Points to Pasquale Vittoriosi, an open-source implementation or issue with concrete code and discussion that can inform Apple-platform development decisions.
 - [twostraws/SwiftUI-Agent-Skill](https://github.com/twostraws/SwiftUI-Agent-Skill) — Source repository · Topics: Developer Tools · Swift · SwiftUI

@@ -3,9 +3,13 @@
 Third-party source index. It provides source attribution and routing metadata, not republished article content. Verify article conclusions independently before applying them.
 
 - Archive: [https://www.swiftjectivec.com/allposts](https://www.swiftjectivec.com/allposts)
-- Last collected: `2026-10-02T13:36:35Z`
-- Indexed entries: **206**
+- Last collected: `2026-11-03T16:21:49Z`
+- Indexed entries: **207**
 
+- [Don’t Launch to an Empty Room](https://swiftjectivec.com/Dont-Launch-to-an-Empty-Room)
+  **Published:** `2026-10-27`
+  **Topics:** App Distribution & Store Operations · Developer Community & Business
+  **NeKI brief:** Proposes building an audience before an indie app launches: collect interested emails, find communities matching the intended customers, then invite the list to preorder. Separates an interest list from gating an advertised TestFlight behind email collection.
 - [10k MRR in the Most Boring Way Possible | Swiftjective-C](https://swiftjectivec.com/10k-MRR-in-the-Most-Boring-Way-Possible)
   **Published:** `2026-09-30T00:00:00-05:00`
   **Topics:** Developer Community & Business · Product Design

@@ -3,8 +3,28 @@
 Third-party source index. It provides source attribution and routing metadata, not republished article content. Verify article conclusions independently before applying them.
 
 - Archive: [https://www.createwithswift.com/](https://www.createwithswift.com/)
-- Last collected: `2026-10-22T14:58:25Z`
-- Indexed entries: **77**
+- Last collected: `2026-11-03T16:21:49Z`
+- Indexed entries: **78**
+
+## [Issue 125](https://www.createwithswift.com/weekly-newsletter-issue-125)
+
+- Published: `2026-10-31T17:00:00.000Z`
+
+**Topics:** Accessibility · Developer Community & Business · Graphics, Media & Games · Swift · SwiftUI · Testing
+
+**Sections:** The Community · Toastie · Small Choices, Big Impact: The Environmental Cost of Mobile Design Decisions
+
+**NeKI brief:** Pairs community articles on scalable custom fonts, App Attest, advanced optional operations, and hinge-driven animation. The issue distinguishes effects tied to physical folding from layout adaptation while showcasing current independent-app design experiments.
+
+**Selected links:**
+- [Dynamic Type for Custom Fonts in SwiftUI - A 4-Line Fix](https://www.sagarunagar.com/blog/swiftui-custom-fonts-dynamic-type?ref=createwithswift.com) — Article · Topics: Accessibility · Product Design · SwiftUI
+  **NeKI brief:** Builds a custom-font modifier that combines ScaledMetric with fixedSize to avoid double scaling. Compares the built-in relativeTo alternative, named typography styles, accessibility-size layout changes, font registration, and manual verification.
+- [Interesting ways of using Swift optionals](https://www.swiftbysundell.com/articles/interesting-ways-of-using-swift-optionals?ref=createwithswift.com) — Article · Topics: Functional Programming · Swift
+  **NeKI brief:** Explores Optional.take(), direct enum switching with a nil case, and map/flatMap chains that avoid nested unwrapping. Builds a reusable isNil(or:) predicate to express state checks while keeping optional-handling code concise.
+- [Apple App Attest in iOS Development](https://livsycode.com/best-practices/apple-app-attest-in-ios-development?ref=createwithswift.com) — Article · Topics: Architecture · Networking · Security & Privacy
+  **NeKI brief:** Separates App Attest’s initial key attestation from later request assertions, with verification kept on the server. Covers one-time challenges, payload hashes, increasing counters, key reuse, unsupported environments, and the distinction from user authentication and TLS.
+- [Driving SwiftUI animations with the hinge angle on iPhone Duo](https://nilcoalescing.com/blog/DrivingSwiftUIAnimationsWithTheHingeAngleOnIPhoneDuo?ref=createwithswift.com) — Article · Topics: Graphics, Media & Games · Hardware & Devices · SwiftUI
+  **NeKI brief:** Maps continuous hinge-angle changes into a clamped animation progress value, with explicit closed, fully open, and non-hinge states. Explains why fold-aware layout should use reserved regions or ArrangementView instead of updating on every hinge movement.
 
 ## [Issue 124](https://www.createwithswift.com/weekly-newsletter-issue-124)
 

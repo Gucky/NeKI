@@ -4,8 +4,8 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** Continuous integration, delivery pipelines, build automation, and release operations.
 
-- Last collected: `2026-10-22T14:54:11Z`
-- Indexed links shown: **238**
+- Last collected: `2026-11-03T16:26:50Z`
+- Indexed links shown: **247**
 
 ## Direct-source reading
 
@@ -44,6 +44,33 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [Simulator Broker](https://github.com/fiveonecode/simulator-broker) — iOS Dev Tools · iOS Dev Tools: Simulator Broker, SwiftPieces, Appstead — Source repository · Topics: AI Development · CI/CD & Automation · Developer Tools · Xcode
+  **Published:** `2026-10-29T17:30:48.266Z`
+  **NeKI brief:** Coordinates shared iOS Simulators through purpose-based aliases and leases managed by one local broker. Documents readiness checks, device reset policies and CLI workflows, useful when parallel human, agent and CI sessions otherwise compete for simulator state.
+- [What Bazel Thinks Has Changed](https://adincebic.com/2026/10/25/what-bazel-thinks-has-changed.html) — Those Who Swift · Issue 290 — Article · Topics: CI/CD & Automation · Developer Tools
+  **Published:** `2026-10-28T21:31:01.553Z`
+  **NeKI brief:** Shows how to inspect Bazel server-log DiffAwareness entries with ripgrep to diagnose unexpected rebuilds. Separates files detected as changed from actions actually rerun, and notes the per-event limit on listed paths.
+- [Tokens to Deploy: Agent Skills are Great but CLIs are Better](https://go.peterfriese.dev/ai-tokens-to-deploy-skills-vs-clis?s=web&t=ext) — Not only Swift · Issue 108 — Article · Topics: AI Development · CI/CD & Automation · Developer Tools
+  **Published:** `2026-10-28`
+  **NeKI brief:** Compares token use and deployment correctness across CLI, skill, MCP, and unguided agent workflows for Cloud Run. Shows why a successful HTTP response can hide missing environment configuration, and argues for reproducible CLI-backed automation.
+- [Why Tuist should build the harness on top of compute](https://l.fatbobman.com/w0159-07) — Fatbobman’s Swift Weekly · Issue 159 — Article · Topics: AI Development · CI/CD & Automation · Developer Community & Business · Developer Tools
+  **Published:** `2026-10-26T12:04:07.007Z`
+  **NeKI brief:** Argues that Tuist’s opportunity lies in an agent experience above interchangeable compute, informed by build and test data. Proposes native mobile workflows, proactive flaky-test repair, and bring-your-own-model access as a product direction rather than an implemented contract.
+- [The remote development mirage](https://pepicrft.me/blog/remote-development-mirage) — Fatbobman’s Swift Weekly · Issue 159 — Article · Topics: AI Development · CI/CD & Automation · Developer Community & Business · Developer Tools
+  **Published:** `2026-10-26T12:04:07.007Z`
+  **NeKI brief:** Questions remote-development sandboxes by separating provider billing incentives from developers’ local tooling and artifact needs. Identifies build-farm scaling and organization-run agents as stronger uses for rented compute, presenting a developer’s perspective on the trade-offs.
+- [The automation graph agents need](https://pepicrft.me/blog/the-automation-graph-agents-need) — Fatbobman’s Swift Weekly · Issue 159 — Article · Topics: AI Development · Architecture · CI/CD & Automation · Developer Tools
+  **Published:** `2026-10-26T12:04:07.007Z`
+  **NeKI brief:** Proposes a dependency graph that tells coding agents which validation, context, and human reviews follow a change. Extends build-style fingerprinting to reusable decisions and explores fetching only the affected repository slice across providers.
+- [🤖 Automate App Store screenshots with Claude Code](https://roland.leth.ro/blog/tech/automating-app-store-screenshots-with-claude-code) — iOS CI Newsletter · Issue 96 — Article · Topics: AI Development · App Distribution & Store Operations · CI/CD & Automation · SwiftUI
+  **Published:** `2026-10-24T00:00:00.000Z`
+  **NeKI brief:** Builds marketing screenshots from real SwiftUI components and isolated in-memory fixtures inside a debug-only exporter. Explains window-based rendering for UIKit-backed controls, fixed device canvases, launch-argument automation, and the maintenance cost of custom screen compositions.
+- [PaletteWright](https://palettewright.com/) — iOS Dev Tools · iOS Dev Tools: PaletteWright, Applore, Sukuji — Article · Topics: Accessibility · CI/CD & Automation · Developer Tools · Product Design
+  **Published:** `2026-10-22T16:30:46.744Z`
+  **NeKI brief:** Connects semantic color roles with declared contrast relationships, review states and versioned validation evidence. Describes handoff to Figma, SwiftUI and design tokens plus CLI/CI reports, useful for assessing a color-system workflow across design and code.
+- [Using JEV to help a human decide](https://go.peterfriese.dev/ai-using-jev-to-help-a-human-decide?s=web&t=ext) — Not only Swift · Issue 107 — Article · Topics: AI Development · CI/CD & Automation · Testing
+  **Published:** `2026-10-22`
+  **NeKI brief:** Uses deterministic code to gather CI evidence, a small classifier to rank four failure causes, and a human to choose the action. Confidence changes advisory wording while model output cannot trigger merges or branch updates.
 - [Swift 6.4 Support and the Move to Swift Build](https://swiftpackageindex.com/blog/swift-6-4-support-and-the-move-to-swift-build) — Those Who Swift · Issue 289 — Article · Topics: CI/CD & Automation · Developer Tools · Swift Package Manager
   **Published:** `2026-10-21T21:27:18.079Z`
   **NeKI brief:** Explains how SwiftPM’s switch to Swift Build affects Package Index compatibility checks. Shows how to isolate regressions with the native build system and obtain relocated artifacts through --show-bin-path.
