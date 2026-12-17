@@ -4,8 +4,8 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** Swift concurrency, async/await, actors, Sendable, tasks, cancellation, and diagnostics.
 
-- Last collected: `2026-11-03T16:21:49Z`
-- Indexed links shown: **1259**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed links shown: **1273**
 
 ## Direct-source reading
 
@@ -2274,6 +2274,51 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [RocketSim 17: Faster CLI, Blindness app testing](https://www.rocketsim.app/blog/rocketsim-17-flows-capture-editor-iphone-duo) — SwiftLee Weekly · Issue 353 — Article · Topics: Concurrency · Testing
+  **Published:** `2026-12-08T15:04:58.000Z`
+  **NeKI brief:** Documents browser-shared app flows, a capture editor that can pose iPhone Duo screenshots, and Simulator color-vision testing. The launch article also explains how the command-line workflow captures and edits flows.
+- [swift-service-lifecycle](https://ivantokar.com/posts/swift-service-lifecycle-making-service-lifetime-part-of-swift-structured-concurrency) — Those Who Swift · Issue 295 — Article · Topics: Concurrency · Swift
+  **Published:** `2026-12-02T21:30:41.804Z`
+  **NeKI brief:** Models multiple server components under a shared structured-concurrency lifetime. Explains how swift-service-lifecycle coordinates cancellation, service errors, and graceful shutdown.
+- [My Code, My Rules](https://fatbobman.com/en/weekly/issue-164) — Those Who Swift · Issue 295 — Article · Topics: Concurrency
+  **Published:** `2026-12-02T21:30:41.804Z`
+  **NeKI brief:** Discusses developer ownership when coding agents write much of a codebase. The issue considers how teams can keep their preferred design choices understandable and inspectable as the project grows.
+- [ActorRPC: An Experiment with Swift Distributed Actors over HTTP](https://l.fatbobman.com/w0164-01) — Fatbobman’s Swift Weekly · Issue 164 — Article · Topics: Concurrency · Swift
+  **Published:** `2026-11-30T12:03:47.288Z`
+  **NeKI brief:** Introduces the renamed CovalentRPC experiment with an Embedded Swift browser client and a Swift distributed actor on a server. The discussion covers the limits of the current proof of concept and the design of its HTTP transport.
+- [ActorRPC](https://github.com/elementary-swift/actor-rpc) — Fatbobman’s Swift Weekly · Issue 164 — Source repository · Topics: Concurrency · Developer Tools · Swift
+  **Published:** `2026-11-30T12:03:47.288Z`
+  **NeKI brief:** Documents CovalentRPC, the project previously called ActorRPC. Shows protocol-defined service calls over HTTP and states that its alpha API and wire format require a Swift snapshot and may change.
+- [A ‘Weak’ Too Far: Debugging a Swift Miscompilation](https://l.fatbobman.com/w0164-02) — Fatbobman’s Swift Weekly · Issue 164 — Article · Topics: Concurrency · Developer Tools · Swift
+  **Published:** `2026-11-30T12:03:47.288Z`
+  **NeKI brief:** Investigates a release-only crash involving weak capture in an AppKit closure. Compares optimized and unoptimized compiler output and reports how the author isolated the optimizer behavior.
+- [swift-server/swift-service-lifecycle](https://github.com/swift-server/swift-service-lifecycle) — iOS Dev Weekly · Issue 778 — Source repository · Topics: Concurrency · Developer Tools · Swift
+  **Published:** `27th November 2026`
+  **NeKI brief:** Documents Swift Service Lifecycle support for coordinated asynchronous startup, shutdown and cancellation across application services.
+- [said this myself](https://swiftology.io/articles/swift-concurrency-zero-to-hero) — iOS Dev Weekly · Issue 778 — Article · Topics: Concurrency · Swift
+  **Published:** `27th November 2026`
+  **NeKI brief:** Explores Swift Concurrency from Zero to Hero with concrete Swift concurrency examples. Follow it to reason about isolation, cancellation, and Sendable boundaries, then verify availability and diagnostics against current Swift documentation.
+- [SE-0568: Task Cancellation Scopes](https://forums.swift.org/t/se-0568-task-cancellation-scopes/90920) — Those Who Swift · Issue 294 — Article · Topics: Concurrency · Swift
+  **Published:** `2026-11-25T21:32:46.071Z`
+  **NeKI brief:** Discussion of SE-0568, which proposes task cancellation scopes for cancelling a portion of asynchronous work without cancelling its enclosing task.
+- [Task cancellation scopes](https://forums.swift.org/t/se-0568-task-cancellation-scopes/90920?ref=ioscodereview.com) — iOS Code Review · Issue 94 — Article · Topics: Concurrency · Developer Tools · Security & Privacy
+  **Published:** `2026-11-23T18:47:34.000Z`
+  **NeKI brief:** Discussion of SE-0568, which proposes task cancellation scopes for cancelling a portion of asynchronous work without cancelling its enclosing task.
+- [Xcode Instruments: Profile, Fix, and Verify Performance](https://www.avanderlee.com/debugging/xcode-instruments-time-profiler?ref=createwithswift.com) — Create with Swift · Issue 128 — Article · Topics: Developer Tools · Performance · Xcode
+  **Published:** `2026-11-20T17:00:00.000Z`
+  **NeKI brief:** Uses Instruments Time Profiler to record call stacks, identify hot methods, and verify optimizations against measured samples. The workflow favors profiling representative workloads over guessing.
+- [Hurry Up And Wait](https://benscheirman.com/2026/11/hurry-up-and-wait) — Those Who Swift · Issue 293 — Article · Topics: AI Development · Concurrency · Testing
+  **Published:** `2026-11-18T21:45:32.263Z`
+  **NeKI brief:** Questions productivity claims for AI software factories by following work through scope agreement, validation, deployment and operational feedback. Argues that faster coding can move queues downstream and that delivery improves by addressing the current bottleneck.
+- [GSoC 2026 Showcase](https://www.swift.org/blog/gsoc-2026-showcase) — Those Who Swift · Issue 292 — Article · Topics: Concurrency · Objective-C & Cocoa · Swift
+  **Published:** `2026-11-11T21:30:49.723Z`
+  **NeKI brief:** Summarizes Google Summer of Code work on links from DocC previews into source, a Swift concurrency runtime task registry, and symbol lookup support in SwiftSyntax. Points to the contributors and projects behind each improvement.
+- [How to Use Communication Patterns in Swift](https://go.peterfriese.dev/swift-how-to-use-communication-pattern-in-swift?s=web&t=ext) — Not only Swift · Issue 109 — Article · Topics: Combine & Reactive Programming · Concurrency · Swift
+  **Published:** `2026-11-04`
+  **NeKI brief:** Compares delegate callbacks, closures, notifications, Combine, Observation and asynchronous streams as distinct ways to deliver changes across Swift components.
+- [Orchestrating a One-Person Software Factory](https://go.peterfriese.dev/ai-orchestrating-a-one-person-software-factory?s=web&t=ext) — Not only Swift · Issue 109 — Article · Topics: AI Development · Concurrency
+  **Published:** `2026-11-04`
+  **NeKI brief:** Describes a one-person software operation using agents and examines how simultaneous work streams increase coordination demands for the developer.
 - [macOS/iOS Audio Ducking and Smooth Mixing: AVFoundation Pipelines and Concurrency Pitfalls](https://l.fatbobman.com/w0159-04) — Fatbobman’s Swift Weekly · Issue 159 — Article · Topics: Concurrency · Graphics, Media & Games · Swift
   **Published:** `2026-10-26T12:04:07.007Z`
   **NeKI brief:** Builds speech-aware audio ducking with fast attenuation, slower recovery, and generation-token debounce across utterance gaps. Connects that mixer to iOS audio-session competition and main-actor state handling, with separate macOS lifecycle considerations.
@@ -2565,9 +2610,6 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 - [nanobot](https://github.com/HKUDS/nanobot) — iOS Dev Tools · iOS Dev Tools: FRTMProxy, LLM Checker, PicoClaw — Source repository · Topics: AI Development · Concurrency · Developer Tools
   **Published:** `2026-02-19T20:00:59.741Z`
   **NeKI brief:** nanobot is a compact project for building an AI or automation bot. Follow its source and README to inspect the concrete agent loop, tool integration, and runtime assumptions before relying on it.
-- [Swift Concurrency from Zero to Hero](https://swiftology.io/articles/swift-concurrency-zero-to-hero) — iOS Dev Weekly · Issue 743 — Article · Topics: AI Development · Concurrency · Swift
-  **Published:** `13th February 2026`
-  **NeKI brief:** Explores Swift Concurrency from Zero to Hero with concrete Swift concurrency examples. Follow it to reason about isolation, cancellation, and Sendable boundaries, then verify availability and diagnostics against current Swift documentation.
 - [Core Data](https://github.com/AvdLee/Core-Data-Agent-Skill) — Fatbobman’s Swift Weekly · Issue 121 — Source repository · Topics: Core Data · Persistence & Synchronisation · Swift
   **Published:** `2026-02-02T12:03:11.621Z`
   **NeKI brief:** Provides focused agent guidance for Core Data tasks. Use it to constrain an agent around contexts, threading, migrations, and persistence boundaries before it modifies an existing Core Data stack.

@@ -3,9 +3,17 @@
 Third-party source index. It provides source attribution and routing metadata, not republished article content. Verify article conclusions independently before applying them.
 
 - Archive: [https://nshipster.com/](https://nshipster.com/)
-- Last collected: `2026-07-22T21:58:56Z`
-- Indexed entries: **182**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed entries: **184**
 
+- [Post-Quantum Cryptography on Apple Platforms - NSHipster](https://nshipster.com/post-quantum-cryptography-on-apple-platforms)
+  **Published:** `2026-12-14T08:00:00.000Z`
+  **Topics:** Networking · Security & Privacy · Swift
+  **NeKI brief:** Traces where Apple platforms negotiate post-quantum protection and where app teams still own the migration. Distinguishes TLS key exchange at the termination point, CryptoKit key storage and signatures, and certificate-pinning checks for deployed clients.
+- [cron & Calendar.RecurrenceRule - NSHipster](https://nshipster.com/cron-and-calendar-recurrencerule)
+  **Published:** `2026-11-23T08:00:00.000Z`
+  **Topics:** Foundation & Data Formats · Swift
+  **NeKI brief:** Uses Thanksgiving and Easter rules to compare cron day-field matching with Foundation's Calendar.RecurrenceRule and iCalendar RRULE. Shows why a first-Sunday rule behaves differently from cron step syntax, and where an external calendar calculation is still needed.
 - [Replay - NSHipster](https://nshipster.com/replay)
   **Published:** `2025-12-31T00:00:00-08:00`
   **Topics:** Networking · Swift · Testing

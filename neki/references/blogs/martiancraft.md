@@ -3,9 +3,17 @@
 Third-party source index. It provides source attribution and routing metadata, not republished article content. Verify article conclusions independently before applying them.
 
 - Archive: [https://martiancraft.com/blog/](https://martiancraft.com/blog/)
-- Last collected: `2026-10-02T13:36:35Z`
-- Indexed entries: **118**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed entries: **120**
 
+- [Post-Quantum Cryptography: What It Means for iOS, API, and Server Developers](https://martiancraft.com/blog/2026/12/post-quantum-cryptography-for-ios-api-and-server-developers)
+  **Published:** `2026-12-10`
+  **Topics:** Networking · Security & Privacy
+  **NeKI brief:** Surveys hybrid key exchange on Apple networking stacks, OpenSSL and Go, with separate treatment of signature migration. Gives iOS and API teams an inventory of TLS endpoints, signing keys and long-lived data to check when planning a transition.
+- [Letting Claude Code Drive Xcode: Setting Up the Xcode MCP Server](https://martiancraft.com/blog/2026/11/xcode-mcp-server-setup-guide)
+  **Published:** `2026-11-04`
+  **Topics:** AI Development · Developer Tools · Xcode
+  **NeKI brief:** Walks through connecting Claude Code and Claude Desktop to a running Xcode workspace via mcpbridge. Covers enabling agent access, selecting an IDE instance, and checking the active scheme, build results or SwiftUI preview through the bridge.
 - [Why You Should Care About Green Coding](https://martiancraft.com/blog/2026/09/why-you-should-care-about-green-coding)
   **Topics:** Performance · Product Design
   **NeKI brief:** Connects unnecessary background work and inefficient computation to battery drain, heat, and perceived app quality. Useful when prioritizing performance work by device and user impact rather than treating energy use as an abstract metric.

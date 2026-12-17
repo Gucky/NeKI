@@ -4,11 +4,20 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** Foundation APIs, dates, text, Unicode, serialization, and data formats.
 
-- Last collected: `2026-11-03T16:21:49Z`
-- Indexed links shown: **209**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed links shown: **223**
 
 ## Direct-source reading
 
+- [Making UndoManager observable in SwiftUI](https://tanaschita.com/swiftui-undo-redo-observable-wrapper) — Tanaschita · article catalogue
+  **Published:** `2026-12-14`
+  **NeKI brief:** Wraps a shared UndoManager in a main-actor observable model. Undo-group and undo/redo notifications keep button availability synchronized across controls while the system manager retains responsibility for grouping.
+- [Supporting undo and redo in SwiftUI](https://tanaschita.com/swiftui-undo-redo) — Tanaschita · article catalogue
+  **Published:** `2026-12-07`
+  **NeKI brief:** Makes a color edit reversible with the environment's UndoManager. Calling the same model method during undo registers its inverse as redo, and manager notifications refresh the availability of custom controls.
+- [cron & Calendar.RecurrenceRule - NSHipster](https://nshipster.com/cron-and-calendar-recurrencerule) — NSHipster · article catalogue
+  **Published:** `2026-11-23T08:00:00.000Z`
+  **NeKI brief:** Uses Thanksgiving and Easter rules to compare cron day-field matching with Foundation's Calendar.RecurrenceRule and iCalendar RRULE. Shows why a first-Sunday rule behaves differently from cron step syntax, and where an external calendar calculation is still needed.
 - [Type-safe JSON and JSONB in StructuredQueries](https://www.pointfree.co/blog/posts/220-type-safe-json-and-jsonb-in-structuredqueries) — Point-Free · article catalogue
   **Published:** `2026-08-03T00:00:00Z`
   **NeKI brief:** Introduces StructuredQueries 0.35 support for SQLite JSON and JSONB columns, key-path-based extraction and mutation, and json_each collection queries. The examples show where binary storage improves efficiency while preserving compile-time schema checks.
@@ -83,15 +92,48 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [Supporting undo and redo in SwiftUI](https://tanaschita.com/swiftui-undo-redo?ref=createwithswift.com) — Create with Swift · Issue 131 — Article · Topics: Swift · SwiftUI
+  **Published:** `2026-12-11T17:30:00.000Z`
+  **NeKI brief:** Makes a color edit reversible with the environment's UndoManager. Calling the same model method during undo registers its inverse as redo, and manager notifications refresh the availability of custom controls.
+- [New Codable Now Lives in swift-serialization](https://forums.swift.org/t/new-codable-now-lives-in-swift-serialization/91400) — Those Who Swift · Issue 296 — Article · Topics: Foundation & Data Formats · Macros & Metaprogramming · Swift
+  **Published:** `2026-12-09T21:30:45.736Z`
+  **NeKI brief:** Announces the move of the experimental Codable alternative into swift-serialization. The initial standalone package targets Embedded Swift and offers macro-generated conformances and format-specific APIs.
+- [AcceptedSE-0559Add `bidiClass` to `Unicode.Scalar.Properties`](https://github.com/apple/swift-evolution/blob/main/proposals/0559-unicode-bidi-class.md) — SwiftLee Weekly · Issue 353 — Source repository · Topics: Foundation & Data Formats · Localization · Swift
+  **Published:** `2026-12-08T15:04:58.000Z`
+  **NeKI brief:** Proposes Unicode scalar bidiClass access for bidirectional text handling, including isolate-wrapping decisions. Explains a compact raw-value representation that accommodates future classes, its required default switch case, and why runtime Unicode data prevents back-deployment.
+- [On-Device Text Recognition with OCRTool in iOS 27](https://www.appcoda.com/ocrtool?ref=createwithswift.com) — Create with Swift · Issue 130 — Article · Topics: AI Development · Foundation & Data Formats · Swift
+  **Published:** `2026-12-04T17:00:00.000Z`
+  **NeKI brief:** Builds a book-cover reader that gives a Foundation Models session on-device Vision OCR. Explains how OCRTool contributes recognized text to a follow-up model operation.
+- [My Click Was 12 ms Early, but Only on MP3s](https://en.kou-works.jp/blog/mp3-click-12ms-early) — Those Who Swift · Issue 295 — Article · Topics: Foundation & Data Formats · Graphics, Media & Games
+  **Published:** `2026-12-02T21:30:41.804Z`
+  **NeKI brief:** Traces a beat click arriving early to MP3 encoder-delay metadata interpreted differently by AVAudioFile and Music Understanding. Uses one decoded PCM timeline for playback and analysis.
+- [OhMyShot](https://github.com/MMFoundation/OhMyShot) — Fatbobman’s Swift Weekly · Issue 164 — Source repository · Topics: Developer Tools · Foundation & Data Formats · Performance
+  **Published:** `2026-11-30T12:03:47.288Z`
+  **NeKI brief:** Documents a native macOS capture and OCR tool with local-first data handling, optional model packs, and published measurements for wakeups, memory, and capture performance.
+- [swift-rrule: Parsing and Evaluating iCalendar Recurrence Rules in Swift](https://l.fatbobman.com/w0164-06) — Fatbobman’s Swift Weekly · Issue 164 — Article · Topics: Foundation & Data Formats · Swift
+  **Published:** `2026-11-30T12:03:47.288Z`
+  **NeKI brief:** Provides a Swift library that parses RFC 5545 recurrence rules, enumerates dates, generates localized descriptions, and converts supported cases to Foundation recurrence rules.
+- [Active ReviewSE-0569Move `TopLevelEncoder` and `TopLevelDecoder` to the standard library](https://github.com/apple/swift-evolution/blob/main/proposals/0569-move-toplevelencoder-and-topleveldecoder-to-the-stdlib.md) — SwiftLee Weekly · Issue 351 — Source repository · Topics: Combine & Reactive Programming · Developer Tools · Swift
+  **Published:** `2026-11-24T15:09:34.000Z`
+  **NeKI brief:** Proposes moving TopLevelEncoder and TopLevelDecoder from Combine to the Swift standard library so generic Codable code can use them across platforms.
+- [Image attachments with Vision and Foundation Models in iOS 27](https://www.youtube.com/watch?v=I6c_cig0ugA) — Those Who Swift · Issue 293 — Video · Topics: AI Development · Foundation & Data Formats · Swift
+  **Published:** `2026-11-18T21:45:32.263Z`
+  **NeKI brief:** Builds a wine-label reader that sends Vision OCR and an image attachment to a Foundation Models session, then populates a SwiftData-backed form. The linked sample checks vision support and sanitizes generated vintage and alcohol values.
+- [Apple Intelligence Group Lab 11/5/26 — Q&A](https://antongubarenko.substack.com/p/apple-intelligence-group-lab-11526) — Create with Swift · Issue 127 — Article · Topics: AI Development · Developer Community & Business · Testing
+  **Published:** `2026-11-13T19:00:00.000Z`
+  **NeKI brief:** Community notes from Apple’s group lab summarize tool-intent opt-in, choosing among exposed actions, background execution, and testing. Includes questions on skill composition, privacy, and Foundation Models.
+- [whenwords](https://go.peterfriese.dev/github-issue-110?s=web&t=ext) — Not only Swift · Issue 110 — Article · Topics: AI Development · Foundation & Data Formats · Testing
+  **Published:** `2026-11-10`
+  **NeKI brief:** Specifies relative time formatting and duration parsing with a language-independent behavior spec and YAML test cases. The repository illustrates how an agent can implement a shared interface in a project’s own language.
+- [vapor-sse](https://github.com/kylebrowning/vapor-sse) — Fatbobman’s Swift Weekly · Issue 161 — Source repository · Topics: Developer Tools · Foundation & Data Formats · Swift
+  **Published:** `2026-11-09T12:04:05.430Z`
+  **NeKI brief:** Documents the renamed swift-sse package for Vapor and Hummingbird. Explains the package traits and release-specific framework, Swift toolchain, and platform requirements.
 - [SwiftUI Text Interpolation Beyond Plain Strings](https://l.fatbobman.com/w0160-5) — Fatbobman’s Swift Weekly · Issue 160 — Article · Topics: Foundation & Data Formats · Localization · SwiftUI
   **Published:** `2026-11-02T12:03:05.007Z`
   **NeKI brief:** Uses Text interpolation to keep formatted numbers, live dates, styled text, and symbols inside a single localizable sentence. Explains when String variables bypass those overloads and when runtime styling calls for AttributedString instead.
 - [Michael Tsai - Blog - Getting a File Path From a Swift URLGetting a File Path From a Swift URLMichael J. Tsai](https://mjtsai.com/blog/2026/10/20/getting-a-file-path-from-a-swift-url?ref=ioscodereview.com) — iOS Code Review · Issue 93 — Article · Topics: Code Quality · Foundation & Data Formats · Swift
   **Published:** `2026-10-28T16:42:00.000Z`
   **NeKI brief:** Examines why replacing URL.path with Xcode’s suggested API can change percent encoding or base-URL resolution. Compares absoluteURL and FilePath alternatives and highlights mixed-OS behavior, useful when reviewing file-path migrations rather than accepting a mechanical fix.
-- [Active ReviewSE-0559Add `bidiClass` to `Unicode.Scalar.Properties`](https://github.com/apple/swift-evolution/blob/main/proposals/0559-unicode-bidi-class.md) — SwiftLee Weekly · Issue 347 — Source repository · Topics: Foundation & Data Formats · Localization · Swift
-  **Published:** `2026-10-27T15:03:04.000Z`
-  **NeKI brief:** Proposes Unicode scalar bidiClass access for bidirectional text handling, including isolate-wrapping decisions. Explains a compact raw-value representation that accommodates future classes, its required default switch case, and why runtime Unicode data prevents back-deployment.
 - [enumerated() Gives You an Offset, Not an Index](https://nativefirstapp.com/blog/enumerated-offset-is-not-an-index-swift) — Those Who Swift · Issue 289 — Article · Topics: Code Quality · Foundation & Data Formats · Swift
   **Published:** `2026-10-21T21:27:18.079Z`
   **NeKI brief:** Demonstrates an ArraySlice crash caused by using enumerated offsets as collection indices. Replaces subscripting with collection.indices or zip(indices, collection), while retaining offsets for display numbering.

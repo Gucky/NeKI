@@ -3,8 +3,174 @@
 Third-party source index. It provides source attribution and routing metadata, not republished article content. Verify article conclusions independently before applying them.
 
 - Archive: [https://newsletter.avanderlee.com/posts](https://newsletter.avanderlee.com/posts)
-- Last collected: `2026-11-03T16:26:50Z`
-- Indexed entries: **108**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed entries: **114**
+
+## [Issue 354](https://newsletter.avanderlee.com/posts/swiftlee-weekly-issue-354)
+
+- Published: `2026-12-15T15:05:07.000Z`
+
+**Topics:** AI Development · App Distribution & Store Operations · CI/CD & Automation · Swift · Testing · Xcode
+
+**Sections:** SwiftLee Weekly by Antoine van der Lee · Generate App Store Screenshots with RocketSim and HTML · Fastlane alternative - Codemagic CLI tools
+
+**NeKI brief:** Explains rebuilding localized App Store screenshots with an HTML template. The edition also links to an App Store referral analysis, browser-based Simulator control, animation references, and a Swift proposal on @main entry points.
+
+**Selected links:**
+- [UI animations, website design systems and AI skills](https://dedly.co/) — Article · Topics: AI Development · Swift · SwiftUI
+  **NeKI brief:** Collects credited UI motion examples by interaction type and pairs clips with implementation prompts. Useful when comparing motion patterns before reproducing them in SwiftUI or another UI framework.
+- [Control the iOS Simulator on a Mac Mini Remotely](https://www.rocketsim.app/blog/control-ios-simulator-mac-mini-remotely) — Article · Topics: Developer Tools · Xcode
+  **NeKI brief:** Shows how to run an interactive Simulator preview on a development Mac mini and open it from another Mac. Covers LAN setup, browser input, and when a private network is needed for remote access.
+- [GPT-6.3 Models are now available](https://developers.openai.com/api/docs/guides/latest-model) — Article · Topics: Graphics, Media & Games · Testing
+  **NeKI brief:** Documents persistent reasoning and native audio and video input, including a workflow for inspecting frames at different sampling rates. Routes developers to model configuration and prompting examples.
+- [ImplementedSE-0563Improve Interaction Between `@main` and Top-Level Code](https://github.com/apple/swift-evolution/blob/main/proposals/0563-improve-interaction-between-at-main-and-top-level-code.md) — Source repository · Topics: Developer Tools · Swift
+  **NeKI brief:** Changes when Swift parses a source as top-level executable code, so adopting an @main entry point produces fewer confusing failures. The proposal describes source compatibility and the distinction between scripts and module entry points.
+- [App Store 2026 Wrapped: AI Referrals](https://nicovlr.github.io/app-store-wrapped/which-ai-sends-you-users) — Article · Topics: App Distribution & Store Operations · Developer Tools · Graphics, Media & Games
+  **NeKI brief:** Analyzes App Store Connect web and app referrers after an indie app’s download spike. Shows the limits of small-sample attribution and introduces read-only skills for generating referral summaries or a year-in-review video.
+
+## [Issue 353](https://newsletter.avanderlee.com/posts/swiftlee-weekly-issue-353)
+
+- Published: `2026-12-08T15:04:58.000Z`
+
+**Topics:** App Distribution & Store Operations · Developer Community & Business · Swift · SwiftUI · Testing · Xcode
+
+**Sections:** SwiftLee Weekly by Antoine van der Lee · Share iOS Simulator Flows with Designers and QA Engineers · Pay for build minutes, not idle Macs
+
+**NeKI brief:** Highlights sharing Simulator flows with designers and QA, including RocketSim’s new accessibility checks. Community pieces cover the overlap between subscriptions and lifetime access, scaffolding for coding agents, and why an on-device quiz generator did not ship.
+
+**Selected links:**
+- [Give your Coding Agents better direction with scaffolding](https://azamsharp.com/2026/12/01/give-your-ai-coding-agents-better-direction-with-scaffolding.html) — Article · Topics: AI Development · Code Quality · Cross-Platform & Web
+  **NeKI brief:** Sets up a SwiftUI product-list scaffold with an HTTP client, observable store, and screen before delegating the implementation. Shows how a specification and concrete boundaries complement instructions in AGENTS.md.
+- [AcceptedSE-0559Add `bidiClass` to `Unicode.Scalar.Properties`](https://github.com/apple/swift-evolution/blob/main/proposals/0559-unicode-bidi-class.md) — Source repository · Topics: Foundation & Data Formats · Localization · Swift
+  **NeKI brief:** Proposes Unicode scalar bidiClass access for bidirectional text handling, including isolate-wrapping decisions. Explains a compact raw-value representation that accommodates future classes, its required default switch case, and why runtime Unicode data prevents back-deployment.
+- [RocketSim 17: Faster CLI, Blindness app testing](https://www.rocketsim.app/blog/rocketsim-17-flows-capture-editor-iphone-duo) — Article · Topics: Concurrency · Testing
+  **NeKI brief:** Documents browser-shared app flows, a capture editor that can pose iPhone Duo screenshots, and Simulator color-vision testing. The launch article also explains how the command-line workflow captures and edits flows.
+- [Lifetime purchase while a subscription is active](https://roland.leth.ro/blog/tech/lifetime-purchase-while-a-subscription-is-active) — Article · Topics: App Distribution & Store Operations · Developer Career & Practice
+  **NeKI brief:** Uses StoreKit renewal state and billing-retry information to detect a subscription that may still charge after a lifetime purchase. Shows how to guide people to Apple’s subscription-management sheet and cover purchases made outside the app.
+- [“Unable to type-check in reasonable time” in SwiftUI: what the compiler actually counts and how to fix it](https://quasaryy.medium.com/unable-to-type-check-in-reasonable-time-in-swiftui-what-the-compiler-actually-counts-and-how-to-57bd484163d8) — Article · Topics: Swift · SwiftUI
+  **NeKI brief:** Uses compiler statistics to diagnose why type-checking a chain of SwiftUI destinations exhausted the constraint solver. The example reduces branching with enum scoping and a wrapper that disambiguates the navigationDestination overload.
+- [ImplementedSE-0562Ownership for Subscript Parameters](https://github.com/apple/swift-evolution/blob/main/proposals/0562-subscript-ownership-parameters.md) — Source repository · Topics: Developer Tools · Swift
+  **NeKI brief:** Extends subscript parameters with borrowing, consuming, and inout ownership. Explains why noncopyable indices and mutation need the same parameter capabilities available to functions.
+- [AcceptedSE-0563Improve Interaction Between `@main` and Top-Level Code](https://github.com/apple/swift-evolution/blob/main/proposals/0563-improve-interaction-between-at-main-and-top-level-code.md) — Source repository · Topics: Developer Tools · Swift
+  **NeKI brief:** Changes when Swift parses a source as top-level executable code, so adopting an @main entry point produces fewer confusing failures. The proposal describes source compatibility and the distinction between scripts and module entry points.
+- [AcceptedSE-0566Infer generic arguments of result builder attributes](https://github.com/apple/swift-evolution/blob/main/proposals/0566-infer-result-builder-generics.md) — Source repository · Topics: Developer Tools · Swift
+  **NeKI brief:** Lets Swift infer generic arguments when a result builder is used as an attribute. Examples show how expected value types can supply the element type for an array builder.
+- [Why I didn't ship the on-device quiz generator](https://en.kou-works.jp/blog/on-device-quiz-generator-not-shipped) — Article · Topics: Code Quality
+  **NeKI brief:** Describes an on-device quiz prototype whose questions failed its quality target and whose self-check missed errors. The shipped feature uses NLTagger to generate fill-in-the-blank exercises from transcripts.
+
+## [Issue 352](https://newsletter.avanderlee.com/posts/swiftlee-weekly-issue-352)
+
+- Published: `2026-12-01T15:07:17.000Z`
+
+**Topics:** Developer Community & Business · Performance · Swift · SwiftUI · Testing · Xcode
+
+**Sections:** SwiftLee Weekly by Antoine van der Lee · xctrace: Parse Xcode Instruments Traces with AI Agents · Stop guessing what your app saved in the Simulator
+
+**NeKI brief:** Compares raw Instruments traces with structured findings for coding agents. Also covers SwiftUI custom containers, an indie developer’s experiment results, conference takeaways, and sharing a localized Simulator flow for review.
+
+**Selected links:**
+- [The Best-in-Class iOS Book Series](https://www.bestinclassiosapp.com/) — Article · Topics: Accessibility · Combine & Reactive Programming · Product Design
+  **NeKI brief:** Routes to the freely released five-book series on accessibility, design, user experience, iOS frameworks, and development tools. The publisher page provides PDF, EPUB, and sample Xcode project downloads.
+- [Custom container views in SwiftUI](https://nilcoalescing.com/blog/CustomContainerViewsInSwiftUI) — Article · Topics: Combine & Reactive Programming · Swift · SwiftUI
+  **NeKI brief:** Builds a custom SwiftUI step list from subviews and sections. Compares per-view iteration with collection access for numbering and grouping, then uses ContainerValues to mark notes while explaining which boundaries stop those values.
+- [we're now using 79x fewer tokens than Xcode MCP for Simulator navigation](https://www.rocketsim.app/blog/testing-ai-agents-ios-simulator) — Tutorial · Topics: Accessibility · AI Development · Testing
+  **NeKI brief:** Benchmarks agent-driven Simulator interactions against a deterministic test app. Uses repeated labels, sparse accessibility data, and visually ambiguous screens to separate tool limitations from inconsistent model decisions.
+- [Will AI Replace iOS Developers?](https://www.youtube.com/watch?v=fn2wEFmxPjc&t=2s) — Video · Topics: AI Development · Developer Community & Business · Swift
+  **NeKI brief:** SwiftLeeds talk on how Swift and platform knowledge help developers steer and review coding agents. Chapters cover planning, linting, quality gates, agent hooks, Simulator tooling, and keeping pull requests focused.
+- [Do iOS 2026: What People Said About Do iOS 2026 in Amsterdam](https://appforce1.net/blog/do-ios-2026-positive-vibes) — Article · Topics: Developer Community & Business · Graphics, Media & Games · Product Design
+  **NeKI brief:** Summarizes what developers took away from Do iOS 2026 in Amsterdam, including agent workflows on real devices, SwiftUI rendering internals, and object-oriented UX. This is a retrospective, with attribution to attendee accounts.
+- [a brand new tutorials page](https://www.rocketsim.app/tutorials) — Tutorial · Topics: Localization
+  **NeKI brief:** Provides hands-on RocketSim Simulator tasks such as identifying controls, waiting for state changes, and replaying saved interactions. Includes command examples and guidance for setting up the CLI.
+- [+41%, And Most Of My Tests Lost](https://sebastianroehl.substack.com/p/41-and-most-of-my-tests-lost) — Article · Topics: Testing
+  **NeKI brief:** Reviews unsuccessful price, product-page, and ad experiments alongside rising revenue for HabitKit. Describes what still changed in the app and how a monthly review helps track the experiments separately from overall growth.
+
+## [Issue 351](https://newsletter.avanderlee.com/posts/swiftlee-weekly-issue-351)
+
+- Published: `2026-11-24T15:09:34.000Z`
+
+**Topics:** AI Development · Developer Community & Business · Performance · Swift · Testing · Xcode
+
+**Sections:** SwiftLee Weekly by Antoine van der Lee · Xcode MCP vs xcodebuild: build and test speed compared · Capture, Debug, and Optimize Your HTTP(s) Traffic in One App
+
+**NeKI brief:** Compares Xcode MCP and xcodebuild timings on a large project. The issue also covers reporting failures from shared XCTest and Swift Testing helpers, scroll effects, iPhone Duo accessory designs, and several Swift Evolution proposals.
+
+**Selected links:**
+- [Active ReviewSE-0569Move `TopLevelEncoder` and `TopLevelDecoder` to the standard library](https://github.com/apple/swift-evolution/blob/main/proposals/0569-move-toplevelencoder-and-topleveldecoder-to-the-stdlib.md) — Source repository · Topics: Combine & Reactive Programming · Developer Tools · Swift
+  **NeKI brief:** Proposes moving TopLevelEncoder and TopLevelDecoder from Combine to the Swift standard library so generic Codable code can use them across platforms.
+- [Make Shared Test Helpers Fail In XCTest And Swift Testing](https://www.theswift.dev/posts/make-shared-test-helpers-fail-in-xctest-and-swift-testing) — Article · Topics: Swift · Testing
+  **NeKI brief:** Builds a migration fixture for shared XCTest and Swift Testing assertions. Shows how the Swift 6.4 test interoperation setting changes failure reporting and how to verify that both frameworks point to the caller.
+- [Building a Deterministic Environment… but Not for Computers](https://joshholtz.com/blog/2026/11/20/building-a-deterministic-environment.html) — Article · Topics: Cross-Platform & Web · Swift
+  **NeKI brief:** Reflects on reshaping a developer’s work environment after familiar habits stopped working. The Swift Bharat talk essay describes recognizing personal constraints and adapting routines to fit them.
+- [Scroll-driven effects in SwiftUI: phases, geometry and scroll state](https://nilcoalescing.com/blog/ScrollDrivenEffectsInSwiftUI) — Article · Topics: Swift · SwiftUI
+  **NeKI brief:** Compares scroll transitions and geometry-derived visual effects with state driven by scroll geometry and visibility. Uses carousel examples to show when a view-local effect suffices and when an Equatable value or visibility threshold limits state updates.
+- [What if you dump an Xcode Instruments trace file into an agent?](https://www.youtube.com/watch?v=3IEere1pCdI) — Video · Topics: Performance · Xcode
+  **NeKI brief:** Do iOS talk on extracting stable performance findings from an Instruments trace. Chapters compare three agent prompts with structured parsing and explain the benchmark’s time and context limits.
+- [AcceptedSE-0560Build configuration conditionals for target dependencies](https://github.com/apple/swift-evolution/blob/main/proposals/0560-swiftpm-build-configuration-conditional-target-dependencies.md) — Source repository · Topics: Swift · Swift Package Manager
+  **NeKI brief:** Proposes conditional SwiftPM target dependencies for debug and release configurations. Explains combining configuration, platform, and trait conditions while keeping dependency resolution unchanged and guarding source references separately when a target is omitted.
+- [Returned For RevisionSE-0549Package Manager HTTP Proxy Configuration](https://github.com/apple/swift-evolution/blob/main/proposals/0549-swiftpm-proxy-configuration.md) — Source repository · Topics: Cross-Platform & Web · Developer Tools · Swift
+  **NeKI brief:** Proposes cross-platform HTTP and HTTPS proxy settings for SwiftPM’s built-in HTTP client. The design discusses precedence and bypass rules, with corporate networks and CI among its motivations.
+- [AcceptedSE-0564Split continuations](https://github.com/apple/swift-evolution/blob/main/proposals/0564-split-continuations.md) — Source repository · Topics: Developer Tools · Personal Essays · Swift
+  **NeKI brief:** Separates waiting from resuming in a Swift continuation so cancellation and priority handlers can be scoped to the suspension. Also describes running a resumed task inline when it can stay on the same executor.
+- [Active ReviewSE-0567Relaxed floating-point operators](https://github.com/apple/swift-evolution/blob/main/proposals/0567-relaxed-floating-point-operators.md) — Source repository · Topics: Developer Tools · Performance · Swift
+  **NeKI brief:** Defines opt-in floating-point operators that allow the compiler to reassociate expressions. Examples explain the performance trade-off against bit-for-bit reproducibility.
+- [Active ReviewSE-0568Task cancellation scopes](https://github.com/apple/swift-evolution/blob/main/proposals/0568-task-cancellation-scopes.md) — Source repository · Topics: Developer Tools · Networking · Swift
+  **NeKI brief:** Proposes a cancellation boundary for part of a task, with examples involving timeouts and networking. A scope allows an operation to stop without cancelling the whole task or creating an extra child task.
+- [AcceptedSE-0558Bulk update operations for `MutableSpan` and `MutableRawSpan`](https://github.com/apple/swift-evolution/blob/main/proposals/0558-mutablespan-bulk-updates.md) — Source repository · Topics: Swift · Systems Programming
+  **NeKI brief:** Proposes bulk overwrites for MutableSpan and MutableRawSpan using repeated values, span copies, iterable sources, or moved OutputSpan elements. Explains count-matching requirements and how an inout index preserves partial progress when iteration throws.
+- [AcceptedSE-0562Ownership for Subscript Parameters](https://github.com/apple/swift-evolution/blob/main/proposals/0562-subscript-ownership-parameters.md) — Source repository · Topics: Developer Tools · Swift
+  **NeKI brief:** Extends subscript parameters with borrowing, consuming, and inout ownership. Explains why noncopyable indices and mutation need the same parameter capabilities available to functions.
+- [Improving the Duo with 3D printing](https://christianselig.com/2026/11/3d-print-iphone-duo-accessories) — Article · Topics: Graphics, Media & Games
+  **NeKI brief:** Walks through designs for a drawing stabilizer and charging stands for different iPhone Duo postures. Identifies the camera plateau and the device’s geometry as practical accessory constraints.
+
+## [Issue 350](https://newsletter.avanderlee.com/posts/swiftlee-weekly-issue-350)
+
+- Published: `2026-11-17T15:04:32.000Z`
+
+**Topics:** AI Development · CI/CD & Automation · Developer Community & Business · Performance · Swift · Xcode
+
+**Sections:** SwiftLee Weekly by Antoine van der Lee · Xcode Instruments: Profile, Fix, and Verify Performance · Fastlane alternative - Codemagic CLI tools
+
+**NeKI brief:** Updates the Time Profiler workflow for Xcode 27 and considers how agents can capture Simulator flows for review. Links also cover source attribution, Vision foreground masks, choosing a coding agent, and SwiftPM proposals.
+
+**Selected links:**
+- [Returned For RevisionSE-0542Package Manager Conditional Plugin](https://github.com/apple/swift-evolution/blob/main/proposals/0542-package-manager-conditional-plugin.md) — Source repository · Topics: AI Development · Developer Tools · Swift
+  **NeKI brief:** Proposes SwiftPM build-tool plugin conditions based on host platform, target platform, and package traits. Describes the difference from explicitly invoked command plugins.
+- [Active ReviewSE-0566Infer generic arguments of result builder attributes](https://github.com/apple/swift-evolution/blob/main/proposals/0566-infer-result-builder-generics.md) — Source repository · Topics: AI Development · Developer Tools · Swift
+  **NeKI brief:** Lets Swift infer generic arguments when a result builder is used as an attribute. Examples show how expected value types can supply the element type for an array builder.
+- [Removing Image Backgrounds with the Vision Framework](https://mzeeshan.me/blog/remove-image-background-vision-framework-swift) — Article · Topics: Graphics, Media & Games · Swift
+  **NeKI brief:** Uses Vision foreground instance masks to remove an image background. Shows how to isolate selected subjects and keep the original image bounds when composing the transparent result.
+- [Trust and Authorship](https://www.massicotte.org/blog/trust-and-authorship) — Article · Topics: AI Development · Graphics, Media & Games · Personal Essays
+  **NeKI brief:** Examines how disclosure of AI assistance affects credit and trust in creative work. Uses examples from publishing and indie games to ask what readers expect from an author.
+- [Active ReviewSE-0565SE-0565: Allow Deprecating Package Products](https://github.com/apple/swift-evolution/blob/main/proposals/0565-swiftpm-allow-deprecating-package-products.md) — Source repository · Topics: AI Development · Swift · Swift Package Manager
+  **NeKI brief:** Proposes deprecation metadata for Swift package products so tools can warn consumers before a library or executable is removed and point to alternatives.
+- [Cursor vs Claude Code vs Codex: How I Picked My Agent](https://aifundamentals.dev/articles/cursor-vs-claude-code-vs-codex) — Article · Topics: Developer Tools
+  **NeKI brief:** Compares the author’s use of coding agents across editor, terminal, and cloud workflows. Distills the choice into practical questions about how the developer reviews changes and where the agent runs.
+- [mattt/plonge: Clean up after mise en place: find and safely delete developer caches](https://github.com/mattt/plonge) — Source repository · Topics: Developer Tools · Personal Essays
+  **NeKI brief:** Explains a developer-cache discovery and cleanup tool, including how it uses running-agent information when deciding which paths may still be in use.
+
+## [Issue 349](https://newsletter.avanderlee.com/posts/swiftlee-weekly-issue-349)
+
+- Published: `2026-11-10T15:04:19.000Z`
+
+**Topics:** AI Development · Developer Community & Business · macOS & AppKit · Swift · SwiftUI · UIKit
+
+**Sections:** SwiftLee Weekly by Antoine van der Lee · Agentic engineering: why I built the AI Fundamentals course · Unlimited macOS runners. No more CI queue.
+
+**NeKI brief:** Discusses adopting agent workflows without losing sight of delivery, and links to a community recap of Apple’s App Intents lab. Other reading covers continuous localization, App Store conversion, measured SwiftUI animation behavior, and split continuations.
+
+**Selected links:**
+- [SwiftUI vs. UIKit animations](https://aleahim.com/blog/how-swiftui-animates) — Article · Topics: Swift · SwiftUI · UIKit
+  **NeKI brief:** Compares SwiftUI, UIKit and AppKit animations using thread traces, simulator runs and physical devices. Documents platform differences when the main thread is blocked and identifies conclusions that come from measurements rather than a documented implementation contract.
+- [Apple Intelligence Group Lab 11/5/26 - Q&A](https://antongubarenko.substack.com/p/apple-intelligence-group-lab-11526) — Article · Topics: AI Development · Developer Community & Business · Testing
+  **NeKI brief:** Community notes from Apple’s group lab summarize tool-intent opt-in, choosing among exposed actions, background execution, and testing. Includes questions on skill composition, privacy, and Foundation Models.
+- [Active ReviewSE-0564Split continuations](https://github.com/apple/swift-evolution/blob/main/proposals/0564-split-continuations.md) — Source repository · Topics: Developer Tools · Personal Essays · Swift
+  **NeKI brief:** Separates waiting from resuming in a Swift continuation so cancellation and priority handlers can be scoped to the suspension. Also describes running a resumed task inline when it can stay on the same executor.
+- [Hurry Up And Wait](https://benscheirman.com/2026/11/hurry-up-and-wait) — Article · Topics: AI Development · Concurrency
+  **NeKI brief:** Questions productivity claims for AI software factories by following work through scope agreement, validation, deployment and operational feedback. Argues that faster coding can move queues downstream and that delivery improves by addressing the current bottleneck.
+- [More downloads than ever. Fewer people paying.](https://sebastianroehl.substack.com/p/more-downloads-than-ever-fewer-people) — Article · Topics: App Distribution & Store Operations · Developer Community & Business
+  **NeKI brief:** Reviews HabitKit’s store ranking, ratings, downloads, and first-week purchase conversion after a strong month. The author describes changes to rating prompts and ongoing price and product-page experiments.
+- [Continuous localization with L10N.md](https://tuist.dev/blog/2026/11/06/continuous-localization) — Article · Topics: Localization
+  **NeKI brief:** Describes keeping translation instructions, commands, and generated files together in a repository with L10N.md. A Rust CLI and CI workflow create translation pull requests after source changes for people to review.
 
 ## [Issue 348](https://newsletter.avanderlee.com/posts/swiftlee-weekly-issue-348)
 

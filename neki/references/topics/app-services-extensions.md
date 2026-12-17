@@ -4,8 +4,8 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** System-integrated app capabilities including extensions, notifications, widgets, App Clips, background execution, and shared activities.
 
-- Last collected: `2026-11-03T16:26:50Z`
-- Indexed links shown: **84**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed links shown: **86**
 
 ## Direct-source reading
 
@@ -56,6 +56,12 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [How I Built Baby Tracker](https://kylebrowning.com/posts/how-i-built-baby-tracker) — Those Who Swift · Issue 296 — Article · Topics: App Services & Extensions · Core Data · Persistence & Synchronisation
+  **Published:** `2026-12-09T21:30:45.736Z`
+  **NeKI brief:** Describes how a Swift iOS app for caregivers grew out of the need to log quickly and share the same history among several people. The development account covers the app’s scope and how the implementation evolved.
+- [Push Notification Tester](https://bestlatestapps.com/tools/push-notification-tester) — iOS Dev Tools · iOS Dev Tools: Push Notification Tester, Rejection Decoder, simulator-use — Article · Topics: App Services & Extensions · Testing
+  **Published:** `2026-11-05T19:19:04.493Z`
+  **NeKI brief:** Builds and validates APNs payloads in the browser, including optional notification-extension and background fields. The tool separates inspecting payloads from sending a real notification using a supplied key.
 - [iOS 27: Now Playing Framework](https://l.fatbobman.com/w0160-3) — Fatbobman’s Swift Weekly · Issue 160 — Article · Topics: App Services & Extensions · Graphics, Media & Games
   **Published:** `2026-11-02T12:03:05.007Z`
   **NeKI brief:** Models Now Playing metadata, playback snapshots, and remote commands in the same observable player representation. Explains session activation and teardown, the boundary with legacy Media Player APIs, and separate extensions for playback on external devices.

@@ -4,8 +4,8 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** Core Data models, fetching, migration, concurrency, and persistence behaviour.
 
-- Last collected: `2026-09-20T08:45:09Z`
-- Indexed links shown: **289**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed links shown: **291**
 
 ## Direct-source reading
 
@@ -598,6 +598,12 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [Community Profile](https://developer.apple.com/news/community-profile-yang-xu) — Fatbobman’s Swift Weekly · Issue 166 — Article · Topics: Developer Community & Business · Performance · Swift
+  **Published:** `2026-12-14T12:02:00.956Z`
+  **NeKI brief:** Profiles the independent developer behind Fatbobman’s Blog and Swift Weekly, including how his SwiftUI and Core Data projects grew into bilingual developer education.
+- [How I Built Baby Tracker](https://kylebrowning.com/posts/how-i-built-baby-tracker) — Those Who Swift · Issue 296 — Article · Topics: App Services & Extensions · Core Data · Persistence & Synchronisation
+  **Published:** `2026-12-09T21:30:45.736Z`
+  **NeKI brief:** Describes how a Swift iOS app for caregivers grew out of the need to log quickly and share the same history among several people. The development account covers the app’s scope and how the implementation evolved.
 - [SwiftData: Optimization Starts with Modeling](https://fatbobman.com/en/posts/swiftdata-optimization-starts-with-modeling?ref=ioscodereview.com) — iOS Code Review · Issue 87 — Article · Topics: Objective-C & Cocoa · Swift · SwiftData
   **Published:** `2026-09-15T17:33:22.000Z`
   **NeKI brief:** Explains why large SwiftData rows can stall lists when fetching also materializes their stored values. It advocates separating heavy payloads during modeling so ordinary list queries load only the data they need.

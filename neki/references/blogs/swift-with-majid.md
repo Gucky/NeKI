@@ -3,9 +3,13 @@
 Third-party source index. It provides source attribution and routing metadata, not republished article content. Verify article conclusions independently before applying them.
 
 - Archive: [https://swiftwithmajid.com/archive/](https://swiftwithmajid.com/archive/)
-- Last collected: `2026-10-22T14:54:11Z`
-- Indexed entries: **304**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed entries: **305**
 
+- [The many faces of localizable strings in Swift | Swift with Majid](https://swiftwithmajid.com/2026/11/07/the-many-faces-of-localizable-strings-in-swift)
+  **Published:** `2026-11-07T00:00:00+00:00`
+  **Topics:** Localization · Swift Package Manager · SwiftUI
+  **NeKI brief:** Compares String, LocalizedStringKey, and LocalizedStringResource when Swift packages own their localizations. Shows how resources carry the bundle, while String Catalog symbols provide typed keys and interpolation parameters.
 - [Adapting your app for iPhone Duo | Swift with Majid](https://swiftwithmajid.com/2026/10/14/adapting-your-app-for-iPhone-duo)
   **Published:** `2026-10-14T00:00:00+00:00`
   **Topics:** Hardware & Devices · Navigation & Deep Linking · SwiftUI

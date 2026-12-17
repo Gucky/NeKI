@@ -3,9 +3,17 @@
 Third-party source index. It provides source attribution and routing metadata, not republished article content. Verify article conclusions independently before applying them.
 
 - Archive: [https://fatbobman.com/en/posts/](https://fatbobman.com/en/posts/)
-- Last collected: `2026-10-22T14:54:11Z`
-- Indexed entries: **240**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed entries: **242**
 
+- [When "Full Screen" Is No Longer Under Your Control - Rethinking Modal Management from a Business Perspective](https://fatbobman.com/en/posts/rethinking-modal-management-from-a-business-perspective)
+  **Published:** `2026-12-17T14:00:00.000Z`
+  **Topics:** Architecture · Navigation & Deep Linking · Product Design · SwiftUI · UIKit
+  **NeKI brief:** Derives modal or split-pane presentation from task state and available space, using a matrix and priority slots to govern overlaps. Preserves selection and drafts across resizing, and describes a UIKit coordination layer for interactive transitions and dismissal intent.
+- [A Few Reflections on Learning and Building with AI Agents Over the Past Few Months](https://fatbobman.com/en/posts/learning-and-building-with-ai-agents)
+  **Published:** `2026-12-09T14:00:00.000Z`
+  **Topics:** AI Development · Architecture · Developer Career & Practice · Personal Essays · Testing
+  **NeKI brief:** Describes learning Swift through project-specific agent experiments, using Swift packages to enforce architecture boundaries, and verifying behavior across tests and devices. A folding-screen layout feedback loop illustrates the value of investigating an apparent simulator issue.
 - [AI-Friendly Frameworks - As Abstraction Moves Up, How Can Verification Keep Pace?](https://fatbobman.com/en/posts/ai-friendly-framework)
   **Published:** `2026-10-07T14:00:00.000Z`
   **Topics:** AI Development · Architecture · Code Quality · SwiftUI

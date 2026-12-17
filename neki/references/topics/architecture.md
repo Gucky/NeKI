@@ -4,11 +4,17 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** Application boundaries, modularity, state ownership, dependency direction, and design trade-offs.
 
-- Last collected: `2026-11-03T16:26:50Z`
-- Indexed links shown: **387**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed links shown: **393**
 
 ## Direct-source reading
 
+- [When "Full Screen" Is No Longer Under Your Control - Rethinking Modal Management from a Business Perspective](https://fatbobman.com/en/posts/rethinking-modal-management-from-a-business-perspective) — Fatbobman · article catalogue
+  **Published:** `2026-12-17T14:00:00.000Z`
+  **NeKI brief:** Derives modal or split-pane presentation from task state and available space, using a matrix and priority slots to govern overlaps. Preserves selection and drafts across resizing, and describes a UIKit coordination layer for interactive transitions and dismissal intent.
+- [A Few Reflections on Learning and Building with AI Agents Over the Past Few Months](https://fatbobman.com/en/posts/learning-and-building-with-ai-agents) — Fatbobman · article catalogue
+  **Published:** `2026-12-09T14:00:00.000Z`
+  **NeKI brief:** Describes learning Swift through project-specific agent experiments, using Swift packages to enforce architecture boundaries, and verifying behavior across tests and devices. A folding-screen layout feedback loop illustrates the value of investigating an apparent simulator issue.
 - [The new core skills: agentic engineering at Granola](https://blog.jacobstechtavern.com/p/the-new-core-skills) — Jacob’s Tech Tavern · newsletter edition
   **Published:** `2026-10-28`
   **NeKI brief:** Reflects on parallel agent work at Granola through concrete verification and review routines. Connects stacked changes, screenshots, and system-design ownership with the attention budget needed to avoid accumulating knowledge debt while implementation becomes faster.
@@ -627,6 +633,18 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [Detecting a new day in a SwiftUI app](https://roland.leth.ro/blog/tech/detecting-a-new-day-in-a-swiftui-app) — SwiftUI Weekly · SwiftUI Weekly - Issue #245 — Article · Topics: Architecture · Swift · SwiftUI
+  **Published:** `2026-12-08T15:17:57.312Z`
+  **NeKI brief:** Recomputes the start of the current day on foreground entry and handles significant time changes. Useful when a suspended or background-launched app may miss a midnight notification.
+- [Some Thoughts on Development: Engineering Governance for Medium and Large AI-Driven Projects (Part 1)](https://l.fatbobman.com/w0165-06) — Fatbobman’s Swift Weekly · Issue 165 — Article · Topics: AI Development · Architecture · Developer Career & Practice
+  **Published:** `2026-12-07T12:02:36.683Z`
+  **NeKI brief:** Discusses failure modes observed when coding agents work on larger codebases and ways to constrain decisions during planning. This first part focuses on engineering governance before implementation and calibration.
+- [MVC, MVP, MVVM, VIPER: Which Ones Matter for SwiftUI?](https://www.swiftyplace.com/blog/architecture-comparison-swiftui) — Those Who Swift · Issue 294 — Article · Topics: Architecture · Swift · SwiftUI
+  **Published:** `2026-11-25T21:32:46.071Z`
+  **NeKI brief:** Compares MVC, MVP, MVVM, and VIPER by the responsibilities each separates. The author evaluates where those boundaries help in a SwiftUI project.
+- [Reflex: an architecture for building mobile apps with agents](https://go.peterfriese.dev/ai-shopify-reflex-architecture?s=web&t=ext) — Not only Swift · Issue 110 — Article · Topics: AI Development · Architecture · Objective-C & Cocoa
+  **Published:** `2026-11-10`
+  **NeKI brief:** Describes Shopify’s use of a shared behavior suite to validate native app logic across iOS and Android without requiring an emulator for each test.
 - [Apple App Attest in iOS Development](https://livsycode.com/best-practices/apple-app-attest-in-ios-development?ref=createwithswift.com) — Create with Swift · Issue 125 — Article · Topics: Architecture · Networking · Security & Privacy
   **Published:** `2026-10-31T17:00:00.000Z`
   **NeKI brief:** Separates App Attest’s initial key attestation from later request assertions, with verification kept on the server. Covers one-time challenges, payload hashes, increasing counters, key reuse, unsupported environments, and the distinction from user authentication and TLS.

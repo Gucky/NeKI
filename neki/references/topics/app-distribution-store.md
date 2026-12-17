@@ -4,11 +4,14 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** App Store delivery, TestFlight, StoreKit commerce, signing, review, releases, and monetisation workflows.
 
-- Last collected: `2026-11-03T16:26:50Z`
-- Indexed links shown: **651**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed links shown: **686**
 
 ## Direct-source reading
 
+- [Generate App Store Screenshots with RocketSim and HTML](https://www.avanderlee.com/workflow/generate-app-store-screenshots-rocketsim-html-template) — Antoine van der Lee articles · article catalogue
+  **Published:** `2026-12-14T11:50:00+00:00`
+  **NeKI brief:** Combines transparent RocketSim simulator captures, localized copy and one reusable HTML template to produce App Store screenshots. Renders through Playwright, validates the PNG dimensions, and stages locale and device folders for a Helm CLI upload.
 - [Don’t Launch to an Empty Room](https://swiftjectivec.com/Dont-Launch-to-an-Empty-Room) — Swiftjective-C · article catalogue
   **Published:** `2026-10-27`
   **NeKI brief:** Proposes building an audience before an indie app launches: collect interested emails, find communities matching the intended customers, then invite the list to preorder. Separates an interest list from gating an advertised TestFlight behind email collection.
@@ -151,6 +154,111 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [Appbooks](https://oktaspot.com/appbooks) — iOS Dev Tools · iOS Dev Tools: Appbooks, SwiftUI HIG Skill, iOS App Icon Generator, Git Pushups — Article · Topics: App Distribution & Store Operations
+  **Published:** `2026-12-17T17:30:42.077Z`
+  **NeKI brief:** Converts Apple and Google store statements into a browser-local double-entry ledger, optionally matching payouts to bank deposits. The product documentation distinguishes sample data, reviewable source entries, and exports for accounting tools.
+- [SwiftUI HIG Skill](https://github.com/ozdemirburak/swiftui-hig-skill) — iOS Dev Tools · iOS Dev Tools: Appbooks, SwiftUI HIG Skill, iOS App Icon Generator, Git Pushups — Source repository · Topics: App Distribution & Store Operations · Swift · SwiftUI
+  **Published:** `2026-12-17T17:30:42.077Z`
+  **NeKI brief:** Documents a coding-agent skill that pairs locally available Apple design and review guidance with a Swift and property-list scanner. The README describes project checks and their reporting modes, including CI-friendly output.
+- [App Store 2026 Wrapped: AI Referrals](https://nicovlr.github.io/app-store-wrapped/which-ai-sends-you-users) — SwiftLee Weekly · Issue 354 — Article · Topics: App Distribution & Store Operations · Developer Tools · Graphics, Media & Games
+  **Published:** `2026-12-15T15:05:07.000Z`
+  **NeKI brief:** Analyzes App Store Connect web and app referrers after an indie app’s download spike. Shows the limits of small-sample attribution and introduces read-only skills for generating referral summaries or a year-in-review video.
+- [Shipping one of the first AlarmKit apps: what the docs don’t tell you](https://l.fatbobman.com/w0166-05) — Fatbobman’s Swift Weekly · Issue 166 — Article · Topics: App Distribution & Store Operations · Testing
+  **Published:** `2026-12-14T12:02:00.956Z`
+  **NeKI brief:** Describes AlarmKit integration problems encountered while shipping a calendar-alarm app, from provisioning to stable alarm identity and reconciliation. The author also reports how they tested idempotence and handled the live alarm budget.
+- [December 2026 — Hello Developer](https://developer.apple.com/hello/december26) — iOS Dev Weekly · Issue 780 — Article · Topics: App Distribution & Store Operations · App Intents & System Surfaces · Developer Community & Business
+  **Published:** `11th December 2026`
+  **NeKI brief:** Routes to Apple's December developer news, including the App Store Award winners, Touch on Mac Group Lab replays, and a community profile of Yang Xu.
+- [Shotik](https://shotik.app/) — iOS Dev Tools · iOS Dev Tools: DuoKit, Liquid Glass Design, App Icon Generator , IPA-Decrypt — Article · Topics: App Distribution & Store Operations · Developer Tools
+  **Published:** `2026-12-10T17:30:41.100Z`
+  **NeKI brief:** Starts an app improvement review from a store listing and offers a connected code workflow for deeper findings. Describes its free store-only check and the limited set of project metadata the service receives.
+- [Your CI Runner Is Production](https://appforce1.net/blog/your-ci-runner-is-production) — Those Who Swift · Issue 296 — Article · Topics: App Distribution & Store Operations · Developer Tools · Security & Privacy
+  **Published:** `2026-12-09T21:30:45.736Z`
+  **NeKI brief:** Treats CI as part of the production release path because it holds signing material and App Store credentials. Covers expiring credentials, reducing token permissions, and pinning GitHub Actions to immutable revisions.
+- [How I Built Baby Tracker](https://kylebrowning.com/posts/how-i-built-baby-tracker) — Those Who Swift · Issue 296 — Article · Topics: App Services & Extensions · Core Data · Persistence & Synchronisation
+  **Published:** `2026-12-09T21:30:45.736Z`
+  **NeKI brief:** Describes how a Swift iOS app for caregivers grew out of the need to log quickly and share the same history among several people. The development account covers the app’s scope and how the implementation evolved.
+- [Lifetime purchase while a subscription is active](https://roland.leth.ro/blog/tech/lifetime-purchase-while-a-subscription-is-active) — SwiftLee Weekly · Issue 353 — Article · Topics: App Distribution & Store Operations · Developer Career & Practice
+  **Published:** `2026-12-08T15:04:58.000Z`
+  **NeKI brief:** Uses StoreKit renewal state and billing-retry information to detect a subscription that may still charge after a lifetime purchase. Shows how to guide people to Apple’s subscription-management sheet and cover purchases made outside the app.
+- [🧩 How Blackbox ships updates](https://helm-app.com/changelog/shipped-with-helm-blackbox) — iOS CI Newsletter · Issue 99 — Article · Topics: App Distribution & Store Operations · Testing
+  **Published:** `2026-12-06T00:00:00.000Z`
+  **NeKI brief:** Interviews Blackbox's developer about release routines, team coordination, and using a dedicated App Store workflow to ship updates.
+- [ShotLingo](https://shotlingo.com/) — iOS Dev Tools · iOS Dev Tools: PreviewMD, Drew's Xcode MCP Server, ShotLingo, Echobell — Article · Topics: AI Development · App Distribution & Store Operations
+  **Published:** `2026-12-03T18:01:59.448Z`
+  **NeKI brief:** Builds localized App Store screenshot sets from simulator captures and configurable layouts. Its guide describes mapping images into flat, angled, or handheld frames and exporting device-sized results.
+- [Echobell](https://echobell.one/) — iOS Dev Tools · iOS Dev Tools: PreviewMD, Drew's Xcode MCP Server, ShotLingo, Echobell — Article · Topics: App Distribution & Store Operations · CI/CD & Automation · Cross-Platform & Web
+  **Published:** `2026-12-03T18:01:59.448Z`
+  **NeKI brief:** Routes webhooks or mail to a mobile alert queue. Describes shared channels and escalation methods with examples involving CI failures, outages and App Review updates.
+- [Meet the 2026 App Store Award finalists](https://www.apple.com/newsroom/2026/11/meet-the-2026-app-store-award-finalists) — iOS Dev Weekly · Issue 778 — Article · Topics: App Distribution & Store Operations · Graphics, Media & Games
+  **Published:** `27th November 2026`
+  **NeKI brief:** Lists Apple's 2026 finalists by App Store Award category and platform. Provides dated examples of app and game experiences singled out by App Store editors.
+- [App Store Preview Video Checker](https://launchindieapps.com/tools/app-store-preview-video-checker) — iOS Dev Tools · iOS Dev Tools: App Store Preview Video Checker, PriceCopilot, AppScreen, Codex Desk — Article · Topics: App Distribution & Store Operations · Graphics, Media & Games
+  **Published:** `2026-11-26T17:30:35.647Z`
+  **NeKI brief:** Checks an uploaded preview video's format, duration and device-specific dimensions in the browser. It explains why a raw screen recording's size may differ from Apple's accepted preset.
+- [PriceCopilot](https://pricecopilot.app/en) — iOS Dev Tools · iOS Dev Tools: App Store Preview Video Checker, PriceCopilot, AppScreen, Codex Desk — Article · Topics: AI Development · App Distribution & Store Operations · Combine & Reactive Programming
+  **Published:** `2026-11-26T17:30:35.647Z`
+  **NeKI brief:** Organizes App Store prices by territory and combines that view with tools for managing offers and codes. Treat the market comparisons as inputs for research rather than a record of App Store requirements.
+- [AppScreen](https://appscreen.pro/) — iOS Dev Tools · iOS Dev Tools: App Store Preview Video Checker, PriceCopilot, AppScreen, Codex Desk — Article · Topics: App Distribution & Store Operations · Cross-Platform & Web
+  **Published:** `2026-11-26T17:30:35.647Z`
+  **NeKI brief:** Lays out multiple store slides on a single browser canvas so captions or art can span slides. Exports one image per slide for platform and device-specific slots including iPhone Duo and Apple Watch.
+- [What a Read-Only App Store Connect MCP Server Taught Me](https://blakecrosley.com/blog/appstore-connect-mcp-read-only) — Those Who Swift · Issue 294 — Article · Topics: AI Development · App Distribution & Store Operations
+  **Published:** `2026-11-25T21:32:46.071Z`
+  **NeKI brief:** Explains how a read-only App Store Connect MCP client enforces its request scope in code. The case study distinguishes tool annotations from controls on requests, credentials, and redirects.
+- [EU Trader Status PSA](https://mjtsai.com/blog/2026/11/18/eu-trader-status-psa?ref=ioscodereview.com) — iOS Code Review · Issue 94 — Article · Topics: App Distribution & Store Operations · Developer Community & Business
+  **Published:** `2026-11-23T18:47:34.000Z`
+  **NeKI brief:** Collects developer reports and forum discussion about updates to App Store Connect trader details triggering a pending review. Provides incident context for verifying the current storefront behavior.
+- [I used AI agent skills to make five iOS screenshot sets](https://l.fatbobman.com/w0163-07) — Fatbobman’s Swift Weekly · Issue 163 — Article · Topics: AI Development · App Distribution & Store Operations
+  **Published:** `2026-11-23T12:03:58.692Z`
+  **NeKI brief:** Compares two App Store screenshot authoring workflows across five app editions. Describes how raw simulator captures, per-image control, and strip-wide previews fit together.
+- [App Store Compliance Playbook: A Pre-Submission Checklist for App Review](https://l.fatbobman.com/w0163-08) — Fatbobman’s Swift Weekly · Issue 163 — Article · Topics: App Distribution & Store Operations
+  **Published:** `2026-11-23T12:03:58.692Z`
+  **NeKI brief:** Provides a cross-store pre-submission checklist and scripts with explicit boundaries for automation and human review. Routes to checks for common submission rejection causes.
+- [ScreenGen](https://screengen.appstare.net/) — iOS Dev Tools · iOS Dev Tools: ScreenGen, Appsupa, Kilobat CLI, Storeglow — Article · Topics: AI Development · App Distribution & Store Operations
+  **Published:** `2026-11-19T20:20:47.472Z`
+  **NeKI brief:** Starts store graphics from layouts that keep screenshots, lettering and colors editable across size and language variants. The public workflow distinguishes source composition from device-specific exports.
+- [Appsupa](https://www.appsupa.com/) — iOS Dev Tools · iOS Dev Tools: ScreenGen, Appsupa, Kilobat CLI, Storeglow — Article · Topics: App Distribution & Store Operations · Objective-C & Cocoa
+  **Published:** `2026-11-19T20:20:47.472Z`
+  **NeKI brief:** Presents store keyword, ranking and competitor research across the Apple and Google marketplaces. Treat the displayed revenue estimates and market comparisons as commercial research inputs.
+- [Storeglow](https://storeglow.app/) — iOS Dev Tools · iOS Dev Tools: ScreenGen, Appsupa, Kilobat CLI, Storeglow — Article · Topics: App Distribution & Store Operations · CI/CD & Automation
+  **Published:** `2026-11-19T20:20:47.472Z`
+  **NeKI brief:** Prepares localized screenshot sets using an existing store listing or a sample project. The product documentation distinguishes account-free editing, account-based export and its unwatermarked tier.
+- [Shipping Solo](https://dxn.studio/blog/shipping-solo) — Those Who Swift · Issue 293 — Article · Topics: AI Development · App Distribution & Store Operations · Objective-C & Cocoa
+  **Published:** `2026-11-18T21:45:32.263Z`
+  **NeKI brief:** Describes a one-person Apple app studio’s division of work between implementation agents and human release decisions. Includes separate tasks for research and code, a requirement for verifiable evidence, and limits on what automated drafts publish.
+- [Heimdall: Managing App Store Connect Safely with AI Agents](https://l.fatbobman.com/w0162-08) — Fatbobman’s Swift Weekly · Issue 162 — Article · Topics: AI Development · App Distribution & Store Operations · Developer Career & Practice
+  **Published:** `2026-11-16T12:01:24.364Z`
+  **NeKI brief:** Documents an App Store Connect and App Store Server API integration arranged by functional profiles. Describes read-only operation, write confirmation, and audit history for authorized account administration.
+- [AppDrift](https://appdrift.co/) — iOS Dev Tools · iOS Dev Tools: Poses, AppDrift, App Discovery Radar, Screenshot Size Validator — Article · Topics: App Distribution & Store Operations · Combine & Reactive Programming · Objective-C & Cocoa
+  **Published:** `2026-11-12T17:31:04.286Z`
+  **NeKI brief:** Combines per-country keyword research with editing and localizing store records. Describes keeping keyword popularity and the corresponding listing draft in the same workspace.
+- [App Discovery Radar](https://kamnevapps.com/app-discovery-radar) — iOS Dev Tools · iOS Dev Tools: Poses, AppDrift, App Discovery Radar, Screenshot Size Validator — Article · Topics: App Distribution & Store Operations · Cross-Platform & Web · Objective-C & Cocoa
+  **Published:** `2026-11-12T17:31:04.286Z`
+  **NeKI brief:** Creates HTML and CSV reports for comparing public store data and monitoring changes to competitor listings. Documents the saved comparison baseline and charges per completed report.
+- [Screenshot Size Validator](https://storestudio.app/tools/screenshot-size-validator) — iOS Dev Tools · iOS Dev Tools: Poses, AppDrift, App Discovery Radar, Screenshot Size Validator — Article · Topics: App Distribution & Store Operations
+  **Published:** `2026-11-12T17:31:04.286Z`
+  **NeKI brief:** Checks image dimensions and transparency locally for iPhone, iPad and each iPhone Duo display. Explains which metadata it cannot infer and links to Apple's full screenshot specifications.
+- [More downloads than ever. Fewer people paying.](https://sebastianroehl.substack.com/p/more-downloads-than-ever-fewer-people) — SwiftLee Weekly · Issue 349 — Article · Topics: App Distribution & Store Operations · Developer Community & Business
+  **Published:** `2026-11-10T15:04:19.000Z`
+  **NeKI brief:** Reviews HabitKit’s store ranking, ratings, downloads, and first-week purchase conversion after a strong month. The author describes changes to rating prompts and ongoing price and product-page experiments.
+- [🚀 Helm 2.4 is here!](https://helm-app.com/changelog/helm-2-4) — iOS CI Newsletter · Issue 97 — Article · Topics: App Distribution & Store Operations · Testing
+  **Published:** `2026-11-08T00:00:00.000Z`
+  **NeKI brief:** Summarizes changes to Helm's App Store Connect workflow including variant testing, custom product pages, release controls, and support for team roles.
+- [Retention Messaging in App Store Subscriptions](https://livsycode.com/best-practices/retention-messaging-in-app-store-subscriptions?ref=createwithswift.com) — Create with Swift · Issue 126 — Article · Topics: App Distribution & Store Operations · Swift
+  **Published:** `2026-11-06T17:00:00.000Z`
+  **NeKI brief:** Describes configuring App Store retention messages by language and subscription context. Distinguishes a static message from responding to a real-time retention request.
+- [How a Misread Picture on a Bus Became Puntokus](https://womenlovetech.com/puntokus-puzzle-game-solo-developer?ref=createwithswift.com) — Create with Swift · Issue 126 — Article · Topics: App Distribution & Store Operations · Graphics, Media & Games · Swift
+  **Published:** `2026-11-06T17:00:00.000Z`
+  **NeKI brief:** Interviews the solo developer of Puntokus about turning an observation on public transport into a puzzle mechanic and getting the game to an App Store release.
+- [App Store 2026 in numbers](https://obelisk.club/research/app-store-2026) — iOS Dev Weekly · Issue 775 — Article · Topics: AI Development · App Distribution & Store Operations · Objective-C & Cocoa
+  **Published:** `6th November 2026`
+  **NeKI brief:** Analyzes pricing, AI wording, and update frequency across apps observed in App Store top charts. Its charts describe a top-chart sample rather than a census of every published app.
+- [Rejection Decoder](https://rejectiondecoder.com/) — iOS Dev Tools · iOS Dev Tools: Push Notification Tester, Rejection Decoder, simulator-use — Article · Topics: App Distribution & Store Operations
+  **Published:** `2026-11-05T19:19:04.493Z`
+  **NeKI brief:** Matches App Review messages to guideline references and related public reports. The site identifies developer-reported outcomes and missing outcomes, so it is useful for examples without treating the case list as authoritative policy.
+- [Don’t Launch to an Empty Room](https://www.swiftjectivec.com/dont-launch-to-an-empty-room) — Those Who Swift · Issue 291 — Article · Topics: App Distribution & Store Operations · Developer Community & Business
+  **Published:** `2026-11-04T21:56:06.117Z`
+  **NeKI brief:** Proposes building an audience before an indie app launches: collect interested emails, find communities matching the intended customers, then invite the list to preorder. Separates an interest list from gating an advertised TestFlight behind email collection.
 - [Applying for an ICP Filing Exemption for Apps on China’s App Store](https://l.fatbobman.com/w0160-8) — Fatbobman’s Swift Weekly · Issue 160 — Article · Topics: App Distribution & Store Operations
   **Published:** `2026-11-02T12:03:05.007Z`
   **NeKI brief:** Documents one developer’s ICP filing exception request for a mainly local-data app on China’s App Store. Walks through support contact, app-specific declarations, signed PDF submission, and approval limits without presenting the outcome as a general exemption.
@@ -160,9 +268,6 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 - [Apple forced to change app store rules in a win for roughly 15 million Australian users](https://www.abc.net.au/news/2026-10-23/fortnite-epic-games-back-in-apple-app-store/107302160) — iOS Dev Weekly · Issue 774 — Article · Topics: App Distribution & Store Operations · Developer Community & Business
   **Published:** `30th October 2026`
   **NeKI brief:** Reports Australian court remedies affecting alternative app stores and payment methods, with a stated implementation deadline and Apple’s planned appeal. Use as dated reporting on distribution conditions and stakeholder positions, with legal requirements verified against primary material.
-- [Don’t Launch to an Empty Room](https://www.swiftjectivec.com/dont-launch-to-an-empty-room) — iOS Dev Weekly · Issue 774 — Article · Topics: App Distribution & Store Operations · Developer Community & Business
-  **Published:** `30th October 2026`
-  **NeKI brief:** Proposes building an audience before an indie app launches: collect interested emails, find communities matching the intended customers, then invite the list to preorder. Separates an interest list from gating an advertised TestFlight behind email collection.
 - [Appstead](https://apps.apple.com/us/app/appstead-app-sales-dashboard/id6781631782) — iOS Dev Tools · iOS Dev Tools: Simulator Broker, SwiftPieces, Appstead — Article · Topics: App Distribution & Store Operations · Developer Community & Business · Developer Tools
   **Published:** `2026-10-29T17:30:48.266Z`
   **NeKI brief:** Describes an App Store business dashboard that connects directly with App Store Connect API credentials. Isolated workspaces, review translation, exports and proceeds trends make it a lead for monitoring independent apps or keeping client portfolios separate.

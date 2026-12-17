@@ -3,8 +3,206 @@
 Third-party source index. It provides source attribution and routing metadata, not republished article content. Verify article conclusions independently before applying them.
 
 - Archive: [https://weekly.fatbobman.com/archive](https://weekly.fatbobman.com/archive)
-- Last collected: `2026-11-03T16:26:50Z`
-- Indexed entries: **160**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed entries: **166**
+
+## [Issue 166](https://weekly.fatbobman.com/p/fatbobmans-swift-weekly-166)
+
+- Published: `2026-12-14T12:02:00.956Z`
+
+**Topics:** Developer Tools · Graphics, Media & Games · macOS & AppKit · Performance · Swift · SwiftUI
+
+**Sections:** After the Moat Collapses: The Reverse-Engineering Frenzy and Its Commercial… · This Week’s Sponsor · Original
+
+**NeKI brief:** Questions how AI-assisted reverse engineering changes incentives for compatibility projects and who bears the commercial risk. Reading covers Kotlin-to-Swift APIs, compiler performance, SwiftUI rendering, alarm scheduling, calendar changes, and isolated development environments.
+
+**Selected links:**
+- [A Few Reflections on Learning and Building with AI Agents Over the Past Few Months](https://fatbobman.com/en/posts/learning-and-building-with-ai-agents) — Article · Topics: AI Development · Architecture · Swift
+  **NeKI brief:** Describes learning Swift through project-specific agent experiments, using Swift packages to enforce architecture boundaries, and verifying behavior across tests and devices. A folding-screen layout feedback loop illustrates the value of investigating an apparent simulator issue.
+- [Swift Export Goes Beta: A Swift API for Your Shared Kotlin Code](https://l.fatbobman.com/w0166-01) — Article · Topics: Cross-Platform & Web · Objective-C & Cocoa · Swift
+  **NeKI brief:** Describes the Kotlin 2.5 Swift export beta, including how suspend functions, flows, and sealed classes map into Swift. Useful when assessing migration away from Objective-C interop.
+- [My Swift Package With 200~ Structs, NO Logics (YET) Took More than 5 (sometimes 10) Minutes To Build!](https://l.fatbobman.com/w0166-02) — Article · Topics: Performance · Swift · Swift Package Manager
+  **NeKI brief:** Profiles a slow build in a package with many compiler-synthesized conformances, checks what the compilation batch labels actually identify, and compares one change to the synthesized coding path with the original build.
+- [Why I Am Moving Typetoon from SwiftUI to Core Animation](https://l.fatbobman.com/w0166-04) — Article · Topics: Graphics, Media & Games · Swift · SwiftUI
+  **NeKI brief:** Compares a SwiftUI Canvas renderer with a Core Animation implementation of the same scenes on physical Apple devices. Explains where preparation happens in each implementation and flags differences in the visual workload.
+- [simbox: Run Apple Simulators and Toolchains Near-Natively on Linux](https://l.fatbobman.com/w0166-07) — Article · Topics: Dependency Injection · Developer Tools · Product Design
+  **NeKI brief:** Documents experimental tooling for replaying and comparing an iOS Simulator build between a Mac worker and Linux runtime. Distinguishes paired-Mac builds, fixture tests, and current physical-device coverage.
+- [Community Profile](https://developer.apple.com/news/community-profile-yang-xu) — Article · Topics: Developer Community & Business · Performance · Swift
+  **NeKI brief:** Profiles the independent developer behind Fatbobman’s Blog and Swift Weekly, including how his SwiftUI and Core Data projects grew into bilingual developer education.
+- [terminal-mac: A Standalone macOS Inside Your Terminal, Built as an Isolated Desktop for AI Agents](https://l.fatbobman.com/w0166-08) — Article · Topics: AI Development · Developer Tools · Product Design
+  **NeKI brief:** Documents an early-release macOS guest workflow that streams an isolated desktop into a terminal on Apple silicon, including the boundary between the macOS host, the guest helper, and the viewer.
+- [ViewModifier.Content Is a Placeholder, Not Your View](https://l.fatbobman.com/w0166-03) — Article · Topics: Swift · SwiftUI
+  **NeKI brief:** Uses nested instances of a SwiftUI modifier to show that Content represents a scoped placeholder. Discusses an experimental change in OpenSwiftUI and distinguishes that experiment from the framework behavior observed in the example.
+- [Shipping one of the first AlarmKit apps: what the docs don’t tell you](https://l.fatbobman.com/w0166-05) — Article · Topics: App Distribution & Store Operations · Testing
+  **NeKI brief:** Describes AlarmKit integration problems encountered while shipping a calendar-alarm app, from provisioning to stable alarm identity and reconciliation. The author also reports how they tested idempotence and handled the live alarm budget.
+- [Detecting a new day in a SwiftUI app](https://l.fatbobman.com/w0166-06) — Article · Topics: Swift · SwiftUI
+  **NeKI brief:** Recomputes the start of the current day on foreground entry and handles significant time changes. Useful when a suspended or background-launched app may miss a midnight notification.
+
+## [Issue 165](https://weekly.fatbobman.com/p/fatbobmans-swift-weekly-165)
+
+- Published: `2026-12-07T12:02:36.683Z`
+
+**Topics:** Apple Platform Ecosystem · Navigation & Deep Linking · Objective-C & Cocoa · Performance · Swift · SwiftUI
+
+**Sections:** It Turns Out SwiftUI Was Once Considered for Open Source · 📢 Sponsor Fatbobman’s Swift Weekly · Recent Recommendations
+
+**NeKI brief:** Recounts a Swiftsonic panel discussion about early attempts to open SwiftUI’s implementation. Recommendations cover Swift expression syntax, deterministic iCloud merges, adaptive layout, live-table benchmarks, and value-driven navigation.
+
+**Selected links:**
+- [Gingham Bench: Exploring the Performance Limits of Table Components on Apple Platforms](https://l.fatbobman.com/w0165-05) — Article · Topics: Apple Platform Ecosystem · Performance · Swift
+  **NeKI brief:** Publishes comparative benchmarks for live-updating native and custom table views across Apple platforms. Describes measurement setup and the limits of comparing table implementations under different tuning and configuration.
+- [Some Thoughts on Development: Engineering Governance for Medium and Large AI-Driven Projects (Part 1)](https://l.fatbobman.com/w0165-06) — Article · Topics: AI Development · Architecture · Developer Career & Practice
+  **NeKI brief:** Discusses failure modes observed when coding agents work on larger codebases and ways to constrain decisions during planning. This first part focuses on engineering governance before implementation and calibration.
+- [PopoverRoute: Bringing Value-Based Routing to SwiftUI Popovers](https://l.fatbobman.com/w0165-07) — Article · Topics: Navigation & Deep Linking · Swift · SwiftUI
+  **NeKI brief:** Provides a package that registers and presents value-based routes through SwiftUI’s native popover APIs. The source includes examples, tests, and the supported platform versions.
+- [Safe area and content margins in SwiftUI](https://l.fatbobman.com/w0165-03) — Article · Topics: Hardware & Devices · Swift · SwiftUI
+  **NeKI brief:** Follows safe-area insets from the window through navigation bars, keyboard regions and view modifiers into a scroll view. Compares safeAreaPadding, safeAreaInset and contentMargins by their effects on content, backgrounds and scroll indicators.
+- [Scaffolding: Organizing Navigation into Composable Flows](https://l.fatbobman.com/w0165-08) — Article · Topics: Navigation & Deep Linking · Swift · SwiftUI
+  **NeKI brief:** Provides feature-owned coordinators and typed routes for composing SwiftUI stacks, sheets, tabs, and split views across feature boundaries.
+- [The power and limitations of using Swift statements as expressions](https://l.fatbobman.com/w0165-01) — Article · Topics: Swift
+  **NeKI brief:** Shows how if and switch expressions simplify returns, assignments, and choosing errors to throw. Swift 6.4 examples expose limits on using them as arguments, applying try await, and inferring a common type for a nil branch.
+- [iCloud Key-Value Store Sync: Merge Rules That Keep Data Safe](https://l.fatbobman.com/w0165-02) — Article · Topics: Graphics, Media & Games · Testing
+  **NeKI brief:** Designs deterministic merge rules for game progress stored in NSUbiquitousKeyValueStore. Shows how pure merge functions, tie-breakers, and tests address independent edits and externally delivered updates.
+- [Apple 移动应用孵⁠化⁠基⁠金](https://www.apple.com.cn/newsroom/2025/03/apple-accelerates-support-for-coding-education-in-China-with-new-RMB-30million-donation) — Article · Topics: Apple Platform Ecosystem · Developer Community & Business
+  **NeKI brief:** Announces the Apple Mobile App Incubation Fund and describes its support for developer training and mentorship in China. Supplies the background for the later application announcement.
+- [Still Using UIScreen.main for Layout? Migrating to and Validating Resizable iOS Windows](https://l.fatbobman.com/w0165-04) — Article · Topics: UIKit
+  **NeKI brief:** Explains how a UIKit migration from UIScreen.main can use the current container and traits for geometry and display scale. Covers staged validation in resizable windows and across scene changes.
+- [Apple 应用孵化器二期招募开始啦](https://l.fatbobman.com/w0165-09) — Article · Topics: Testing
+  **NeKI brief:** Publishes the second Apple App Incubator intake, including eligibility for small Apple-platform teams with a published or testable product and the application and selection process.
+
+## [Issue 164](https://weekly.fatbobman.com/p/fatbobmans-swift-weekly-164)
+
+- Published: `2026-11-30T12:03:47.288Z`
+
+**Topics:** Concurrency · Developer Tools · macOS & AppKit · Objective-C & Cocoa · Performance · Swift
+
+**Sections:** My Code, My Rules · 📢 Sponsor Fatbobman’s Swift Weekly · Recent Recommendations
+
+**NeKI brief:** Reflects on using concrete code and writing to convey engineering intent to coding agents. Related reading covers HTTP RPC with distributed actors, a Swift optimizer diagnosis, macOS capture performance, accessible charts, recurring dates, and cross-platform tools.
+
+**Selected links:**
+- [ActorRPC](https://github.com/elementary-swift/actor-rpc) — Source repository · Topics: Concurrency · Developer Tools · Swift
+  **NeKI brief:** Documents CovalentRPC, the project previously called ActorRPC. Shows protocol-defined service calls over HTTP and states that its alpha API and wire format require a Swift snapshot and may change.
+- [A ‘Weak’ Too Far: Debugging a Swift Miscompilation](https://l.fatbobman.com/w0164-02) — Article · Topics: Concurrency · Developer Tools · Swift
+  **NeKI brief:** Investigates a release-only crash involving weak capture in an AppKit closure. Compares optimized and unoptimized compiler output and reports how the author isolated the optimizer behavior.
+- [OhMyShot](https://github.com/MMFoundation/OhMyShot) — Source repository · Topics: Developer Tools · Foundation & Data Formats · Performance
+  **NeKI brief:** Documents a native macOS capture and OCR tool with local-first data handling, optional model packs, and published measurements for wakeups, memory, and capture performance.
+- [Flocon: Giving AI Assistants a Window into Your App at Runtime](https://l.fatbobman.com/w0164-07) — Article · Topics: AI Development · Developer Tools · Objective-C & Cocoa
+  **NeKI brief:** Presents a desktop debugger and app SDKs for observing a development app’s network calls, timeline, database state, and crashes. Covers local app inspection and simulated network conditions.
+- [FloconSwift](https://github.com/openflocon/FloconSwift) — Source repository · Topics: Developer Tools · Swift · Swift Package Manager
+  **NeKI brief:** Documents the Swift SDK that connects a developer’s iOS or macOS app to Flocon’s desktop debugger. Lists supported platforms and diagnostic surfaces for Swift applications.
+- [SAGA: When AI Makes Cross-Language Porting a New Technical Option](https://l.fatbobman.com/w0164-09) — Article · Topics: AI Development · Objective-C & Cocoa · Swift
+  **NeKI brief:** Describes a Swift shader compiler and GPU runtime for targets including Metal, Vulkan, Direct3D, and browser WebGPU. The project lists current shader formats, host support, and benchmark conditions.
+- [Building a zero-wakeup macOS capture app and cutting Core ML OCR memory by 4×](https://l.fatbobman.com/w0164-03) — Article · Topics: macOS & AppKit · Performance
+  **NeKI brief:** Profiles an idle macOS screen-capture utility and an on-device OCR pipeline. Describes independent power and latency gates, lower-memory handling for large images, and which targets the implementation still misses.
+- [Distinctive patterns for categorical data in Swift Charts](https://l.fatbobman.com/w0164-04) — Article · Topics: Swift · SwiftUI
+  **NeKI brief:** Uses repeating fills to distinguish Swift Charts categories for people who cannot rely on color differences. Routes dynamic behavior through SwiftUI’s Differentiate Without Color setting.
+- [Kido: Running macOS Command-Line Tools on ARM64 Linux](https://l.fatbobman.com/w0164-08) — Article · Topics: Objective-C & Cocoa · Personal Essays · Product Design
+  **NeKI brief:** Describes disposable Darwin guests for running macOS command-line binaries on supported Apple silicon and ARM64 Linux hosts. Introduces the runtime model and host constraints.
+- [Kido](https://github.com/kido-sh/kido) — Source repository · Topics: Dependency Injection · Developer Tools · Personal Essays
+  **NeKI brief:** Documents the Kido CLI and source repository, including how container images start Darwin micro-VMs and the platform prerequisites for running them.
+- [ActorRPC: An Experiment with Swift Distributed Actors over HTTP](https://l.fatbobman.com/w0164-01) — Article · Topics: Concurrency · Swift
+  **NeKI brief:** Introduces the renamed CovalentRPC experiment with an Embedded Swift browser client and a Swift distributed actor on a server. The discussion covers the limits of the current proof of concept and the design of its HTTP transport.
+- [swift-rrule: Parsing and Evaluating iCalendar Recurrence Rules in Swift](https://l.fatbobman.com/w0164-06) — Article · Topics: Foundation & Data Formats · Swift
+  **NeKI brief:** Provides a Swift library that parses RFC 5545 recurrence rules, enumerates dates, generates localized descriptions, and converts supported cases to Foundation recurrence rules.
+- [accompanying article](https://nshipster.com/cron-and-calendar-recurrencerule) — Article · Topics: Foundation & Data Formats · Swift
+  **NeKI brief:** Uses Thanksgiving and Easter rules to compare cron day-field matching with Foundation's Calendar.RecurrenceRule and iCalendar RRULE. Shows why a first-Sunday rule behaves differently from cron step syntax, and where an external calendar calculation is still needed.
+
+## [Issue 163](https://weekly.fatbobman.com/p/fatbobmans-swift-weekly-163)
+
+- Published: `2026-11-23T12:03:58.692Z`
+
+**Topics:** App Distribution & Store Operations · Hardware & Devices · Liquid Glass · macOS & AppKit · Swift · SwiftUI
+
+**Sections:** macOS for the Masses, or macOS for Developers? · 📢 Sponsor Fatbobman’s Swift Weekly · Recent Recommendations
+
+**NeKI brief:** Examines friction between macOS permission prompts and agent workflows, including the idea of isolated development guests. The issue also covers animation rendering, iPhone Duo layouts, tvOS frame interpolation, store submissions, and Darwin experiments.
+
+**Selected links:**
+- [How an Animation Gets to the Screen](https://l.fatbobman.com/w0163-02) — Article · Topics: Swift · SwiftUI · Testing
+  **NeKI brief:** Traces animation work from app code through the Apple rendering stack. Compares UIKit, AppKit, and SwiftUI, relating the framework contracts to recordings and measurements from three platforms.
+- [Syncnext: Real-Time Video Frame Interpolation on Apple TV](https://l.fatbobman.com/w0163-03) — Article · Topics: Graphics, Media & Games · Performance · Testing
+  **NeKI brief:** Tests real-time video interpolation approaches on physical Apple TV hardware. Compares format and device constraints, optical-flow quality, and frame-time evidence for representative content.
+- [SwiftUI Liquid Glass: glassEffect, containers and morphing](https://l.fatbobman.com/w0163-05) — Article · Topics: Liquid Glass · Swift · SwiftUI
+  **NeKI brief:** Collects SwiftUI APIs for custom Liquid Glass effects, including grouping, identity-based morphing, and runtime availability. Distinguishes custom surfaces from standard system controls that already apply the material.
+- [GlassIntroKit: Building App Onboarding Animations with Liquid Glass and Metal](https://l.fatbobman.com/w0163-10) — Article · Topics: Graphics, Media & Games · Liquid Glass · Swift
+  **NeKI brief:** Provides a SwiftUI first-launch introduction implemented with Liquid Glass and Metal across macOS and iOS. The README covers sequencing, accessibility, localization, and example app behavior.
+- [earlier open-source repository](https://github.com/twoyi/twoyi) — Source repository · Topics: Cross-Platform & Web · Developer Tools · Objective-C & Cocoa
+  **NeKI brief:** Documents the older, discontinued Twoyi Android-container project. Useful as historical context for the distinction between that open-source codebase and the current product.
+- [SwiftUI ArrangementView for iPhone Duo Layouts](https://l.fatbobman.com/w0163-04) — Article · Topics: Swift · SwiftUI
+  **NeKI brief:** Shows how an iPhone Duo recipe layout can use ArrangementView for split and overlay presentations. Explains the required OS version and why the primary and secondary views get different roles.
+- [Twoyi: Running Android on iPhone and iPad](https://l.fatbobman.com/w0163-11) — Article · Topics: Cross-Platform & Web · Objective-C & Cocoa · Personal Essays
+  **NeKI brief:** Describes a current commercial runtime that hosts a separate Android environment in an app. The product page differentiates its mobile and browser offerings and reports its own demonstration conditions.
+- [I gave Claude a Mac mini…](https://l.fatbobman.com/w0163-06) — Article · Topics: Testing
+  **NeKI brief:** Describes separating local iOS coding from remote simulator work on another Mac. Discusses how queueing, selective test runs, and headless tool access affected the author’s workflow.
+- [App Store Compliance Playbook: A Pre-Submission Checklist for App Review](https://l.fatbobman.com/w0163-08) — Article · Topics: App Distribution & Store Operations
+  **NeKI brief:** Provides a cross-store pre-submission checklist and scripts with explicit boundaries for automation and human review. Routes to checks for common submission rejection causes.
+- [I used AI agent skills to make five iOS screenshot sets](https://l.fatbobman.com/w0163-07) — Article · Topics: AI Development · App Distribution & Store Operations
+  **NeKI brief:** Compares two App Store screenshot authoring workflows across five app editions. Describes how raw simulator captures, per-image control, and strip-wide previews fit together.
+- [SiliconForest: Running Open-Source Darwin on Apple Silicon](https://l.fatbobman.com/w0163-09) — Article · Topics: Personal Essays · Product Design
+  **NeKI brief:** Documents an early Darwin-based operating-system project running on one Apple silicon Mac. Describes the supporting components and limits of its initial unmodified-app demonstrations.
+
+## [Issue 162](https://weekly.fatbobman.com/p/fatbobmans-swift-weekly-162)
+
+- Published: `2026-11-16T12:01:24.364Z`
+
+**Topics:** App Distribution & Store Operations · Developer Community & Business · Objective-C & Cocoa · Swift · SwiftUI · Xcode
+
+**Sections:** Putting “Better” Before “Faster” · 📢 Sponsor Fatbobman’s Swift Weekly · Recent Recommendations
+
+**NeKI brief:** Argues for using coding agents to raise the quality of a product through small, verified steps. Selections cover the Shopify migration, debugging compilation caches, the Swift project digest, SwiftUI inspectors and glass effects, authorship, and developer tools.
+
+**Selected links:**
+- [How we rebuilt the Shopify app in 12 weeks](https://l.fatbobman.com/w0162-01) — Article · Topics: Cross-Platform & Web · Swift · Testing
+  **NeKI brief:** Describes Shopify’s migration from React Native to Swift and Kotlin and the review, simulator, and test workflows used to validate agent-generated code across a large app.
+- [What’s new in Swift: November 2026 Edition](https://l.fatbobman.com/w0162-03) — Article · Topics: Developer Community & Business · Objective-C & Cocoa · Swift
+  **NeKI brief:** Reports the CocoaPods cutoff for new submissions and updates, then surveys Swift package migrations, build performance diagnostics and work on compilation caching. Includes links to the relevant proposals and ecosystem announcements.
+- [What is GlassEffectContainer in SwiftUI and how to use it](https://l.fatbobman.com/w0162-04) — Article · Topics: Liquid Glass · Swift · SwiftUI
+  **NeKI brief:** Demonstrates grouping custom Liquid Glass shapes with GlassEffectContainer. Compares proximity blending, explicit glassEffectUnion grouping, and matched-geometry or materialize transitions, with tested spacing observations scoped to iOS 27.
+- [Yardlet: A Native Multi-Agent Workspace Built with Swift](https://l.fatbobman.com/w0162-07) — Article · Topics: Personal Essays · Swift · SwiftUI
+  **NeKI brief:** Documents a native Mac workspace for running multiple coding-agent CLIs side by side while leaving the underlying agent loops and settings in place. The project publishes its own test conditions for memory consumption.
+- [Heimdall: Managing App Store Connect Safely with AI Agents](https://l.fatbobman.com/w0162-08) — Article · Topics: AI Development · App Distribution & Store Operations · Developer Career & Practice
+  **NeKI brief:** Documents an App Store Connect and App Store Server API integration arranged by functional profiles. Describes read-only operation, write confirmation, and audit history for authorized account administration.
+- [Presenting contextual controls with SwiftUI’s inspector](https://l.fatbobman.com/w0162-05) — Article · Topics: Swift · SwiftUI
+  **NeKI brief:** Builds a contextual inspector that adapts between a trailing column and a sheet. The author reports iOS 27.2 issues with reopening after swipe dismissal, column width, and programmatic detent changes.
+- [technical comparison of nine desktop coding agent tools](https://yardlet.app/blog/what-agent-apps-add.html) — Article · Topics: Cross-Platform & Web · Objective-C & Cocoa · Swift
+  **NeKI brief:** Compares how desktop agent apps report status, collect output, and persist after setup. Links observations to dated source commits or documentation and discloses the author’s involvement in one product.
+- [Breakpoints Go Grey When You Turn On the Xcode Compile Cache](https://l.fatbobman.com/w0162-02) — Article · Topics: Xcode
+  **NeKI brief:** Traces unresolved debug breakpoints in a Tuist and Xcode 27 setup to missing source-path mappings when compilation caching changes paths in debug information. Shows how to verify the diagnosis in LLDB.
+- [Trust and Authorship](https://l.fatbobman.com/w0162-06) — Article · Topics: AI Development · Graphics, Media & Games
+  **NeKI brief:** Examines how disclosure of AI assistance affects credit and trust in creative work. Uses examples from publishing and indie games to ask what readers expect from an author.
+
+## [Issue 161](https://weekly.fatbobman.com/p/fatbobmans-swift-weekly-161)
+
+- Published: `2026-11-09T12:04:05.430Z`
+
+**Topics:** Developer Tools · Persistence & Synchronisation · Swift · SwiftUI · Testing · UIKit
+
+**Sections:** Reflections on Judging a Student Mobile App Competition · 📢 Sponsor Fatbobman’s Swift Weekly · Recent Recommendations
+
+**NeKI brief:** Reflects on the expanding range of student app builders and the importance of first-hand user research. Technical selections cover SwiftPM version resolution, server-sent events, SwiftData rollback, image decoding, animation and layout, and choice of cross-platform stack.
+
+**Selected links:**
+- [vapor-sse](https://github.com/kylebrowning/vapor-sse) — Source repository · Topics: Developer Tools · Foundation & Data Formats · Swift
+  **NeKI brief:** Documents the renamed swift-sse package for Vapor and Hummingbird. Explains the package traits and release-specific framework, Swift toolchain, and platform requirements.
+- [How SwiftUI Animates, and Where It Is Not Like UIKit](https://l.fatbobman.com/w0161-05) — Article · Topics: Swift · SwiftUI · UIKit
+  **NeKI brief:** Compares SwiftUI, UIKit and AppKit animations using thread traces, simulator runs and physical devices. Documents platform differences when the main thread is blocked and identifies conclusions that come from measurements rather than a documented implementation contract.
+- [Skip, Day, and Rust: Why I’d Still Choose Swift and Kotlin](https://l.fatbobman.com/w0161-07) — Article · Topics: AI Development · Cross-Platform & Web · Swift
+  **NeKI brief:** Evaluates Swift, Kotlin, and Rust for mobile projects as AI changes porting costs. Weighs portability against integration, verification, and the long-term burden of maintaining a lower-level stack.
+- [The AI Assistant Paradox: Apple Can Build the Platform, but Can It Convince Developers?](https://l.fatbobman.com/w0161-08) — Article · Topics: AI Development · App Intents & System Surfaces · Combine & Reactive Programming
+  **NeKI brief:** Compares operating-system-integrated and independent AI assistants through permissions, user trust, and third-party platform incentives. Examines whether developer adoption follows naturally from platform access.
+- [MockMini: A Minimalist Network Proxy Core Built with C and Swift](https://l.fatbobman.com/w0161-09) — Article · Topics: Developer Tools · Swift · Testing
+  **NeKI brief:** Documents a small C and Swift network-proxy core and the boundary of its supported transports. The project describes its packet processing, sanitizer checks, and fuzz testing.
+- [Allowing Multiple Major Versions of a Package](https://l.fatbobman.com/w0161-01) — Article · Topics: Swift · Swift Package Manager
+  **NeKI brief:** Proposes resolving more than one major version of a Swift package when disjoint requirements meet in a dependency graph. Discusses module aliasing, Swift-only scope for the initial design, and an opt-in implementation.
+- [Server-Sent Events in Vapor](https://l.fatbobman.com/w0161-02) — Article · Topics: Networking · Swift
+  **NeKI brief:** Implements an event stream in Vapor with HTTP responses that remain open for one-way progress updates. Covers the Server-Sent Events wire format and the client’s reconnect behavior.
+- [SwiftData rollback after a failed save](https://l.fatbobman.com/w0161-03) — Article · Topics: Dependency Injection · Swift · SwiftData
+  **NeKI brief:** Centralizes SwiftData failed-save rollback so pending edits cannot leak into a later save. Explains the shared-context trade-off, processPendingChanges before rollback in injected failures, and task-local failure flags that isolate parallel tests.
+- [Why I stopped letting Apple’s ImageIO open huge PSDs: a fast native PSB reader in Swift 6](https://l.fatbobman.com/w0161-04) — Article · Topics: Swift
+  **NeKI brief:** Builds a specialized Swift reader for very large RGB Photoshop documents and measures it against ImageIO. It limits work to the flattened pixels and reads or downsamples rows without holding a full-resolution image in memory.
+- [The role of layout priority in SwiftUI containers](https://l.fatbobman.com/w0161-06) — Article · Topics: Swift · SwiftUI
+  **NeKI brief:** Distinguishes how stacks allocate space by priority from how ZStack derives its own size. Shows custom Layout access to subview priorities and explains why lazy containers, list rows, and ViewThatFits follow different sizing or selection policies.
 
 ## [Issue 160](https://weekly.fatbobman.com/p/fatbobmans-swift-weekly-160)
 

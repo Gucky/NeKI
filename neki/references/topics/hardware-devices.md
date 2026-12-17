@@ -4,11 +4,20 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** Apple hardware, peripherals, device setup, and physical-computing context.
 
-- Last collected: `2026-11-03T16:26:50Z`
-- Indexed links shown: **148**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed links shown: **162**
 
 ## Direct-source reading
 
+- [Managing scroll position in SwiftUI](https://tanaschita.com/swiftui-scroll-position) — Tanaschita · article catalogue
+  **Published:** `2026-11-16`
+  **NeKI brief:** Binds a photo grid to an ID-based ScrollPosition for reading the visible item and jumping to an item or edge. Stable photo IDs also give SwiftUI a way to retain context across grid reflow.
+- [How to move a navigation title to the leading edge in SwiftUI | Sarunw](https://sarunw.com/posts/swiftui-toolbar-title-alignment) — Sarunw · article catalogue
+  **Published:** `2026-11-12`
+  **NeKI brief:** Uses toolbarTitleAlignment to position a real navigation title per screen while preserving its subtitle and VoiceOver heading. Simulator comparisons cover colliding toolbar items, collapsed large titles, and iPhone Duo's vertical bar.
+- [Presenting contextual controls with SwiftUI's inspector](https://tanaschita.com/swiftui-inspector) — Tanaschita · article catalogue
+  **Published:** `2026-11-09`
+  **NeKI brief:** Builds a contextual inspector that adapts between a trailing column and a sheet. The author reports iOS 27.2 issues with reopening after swipe dismissal, column width, and programmatic detent changes.
 - [Adapting SwiftUI layouts for iPhone Duo](https://tanaschita.com/iphone-duo-adaptive-swiftui-layouts) — Tanaschita · article catalogue
   **Published:** `2026-11-02`
   **NeKI brief:** Adapts list-detail navigation and table content to changing window space using NavigationSplitView and horizontalSizeClass. Keeps selection intact during presentation changes and distinguishes content-fitting decisions from device checks and decorative safe-area overrides.
@@ -142,6 +151,39 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [DualMac](https://dualmac.app/) — iOS Dev Tools · iOS Dev Tools: Appbooks, SwiftUI HIG Skill, iOS App Icon Generator, Git Pushups — Article · Topics: Developer Tools · Hardware & Devices
+  **Published:** `2026-12-17T17:30:42.077Z`
+  **NeKI brief:** Documents an iPhone and iPad client for macOS Screen Sharing over the user's network. It offers keyboard and trackpad input, including a split screen for controlling a Mac from an iPhone in portrait.
+- [Quite Handy](https://quitehandy.app/) — iOS Dev Tools · iOS Dev Tools: Appbooks, SwiftUI HIG Skill, iOS App Icon Generator, Git Pushups — Article · Topics: App Intents & System Surfaces · Combine & Reactive Programming · Developer Tools
+  **Published:** `2026-12-17T17:30:42.077Z`
+  **NeKI brief:** Combines local screen markup with color sampling, contrast checks, OCR and captures on macOS. Its public guide explains keyboard triggers for drawing and spotlighting interface details during a review.
+- [28 Claude Code Sessions on One Mac: What Stalled](https://blakecrosley.com/blog/parallel-coding-agents-one-mac-what-stalled) — Those Who Swift · Issue 296 — Article · Topics: Objective-C & Cocoa · Personal Essays
+  **Published:** `2026-12-09T21:30:45.736Z`
+  **NeKI brief:** Measures foreground and background workloads while 28 coding sessions share one Mac. The benchmark shows why background-priority health checks can stall under load while a foreground task still runs.
+- [Safe area and content margins in SwiftUI](https://l.fatbobman.com/w0165-03) — Fatbobman’s Swift Weekly · Issue 165 — Article · Topics: Hardware & Devices · Swift · SwiftUI
+  **Published:** `2026-12-07T12:02:36.683Z`
+  **NeKI brief:** Follows safe-area insets from the window through navigation bars, keyboard regions and view modifiers into a scroll view. Compares safeAreaPadding, safeAreaInset and contentMargins by their effects on content, backgrounds and scroll indicators.
+- [PopoverRoute: Bringing Value-Based Routing to SwiftUI Popovers](https://l.fatbobman.com/w0165-07) — Fatbobman’s Swift Weekly · Issue 165 — Article · Topics: Navigation & Deep Linking · Swift · SwiftUI
+  **Published:** `2026-12-07T12:02:36.683Z`
+  **NeKI brief:** Provides a package that registers and presents value-based routes through SwiftUI’s native popover APIs. The source includes examples, tests, and the supported platform versions.
+- [Keyclash](https://keyclash.app/) — iOS Dev Tools · iOS Dev Tools: PreviewMD, Drew's Xcode MCP Server, ShotLingo, Echobell — Article · Topics: Developer Tools · Hardware & Devices · Maps & Location
+  **Published:** `2026-12-03T18:01:59.448Z`
+  **NeKI brief:** Maps keyboard shortcuts used by installed Mac apps and highlights assignments shared by more than one app. The examples expose conflicts between terminal, window-manager and productivity shortcuts.
+- [Some Thoughts Following a Crazy Custom Keyboards Weekend](https://danielsaidi.com/blog/2026/11/24/some-thoughts-following-the-last-crazy-weekend-of-custom-keyboards) — Those Who Swift · Issue 295 — Article · Topics: Hardware & Devices · Product Design
+  **Published:** `2026-12-02T21:30:41.804Z`
+  **NeKI brief:** Discusses custom iOS keyboards and the user experience of starting dictation directly in the keyboard. The maintainer reflects on platform constraints and implications for KeyboardKit.
+- [KeepMacAwake](https://keepmacawake.com/) — iOS Dev Tools · iOS Dev Tools: App Store Preview Video Checker, PriceCopilot, AppScreen, Codex Desk — Article · Topics: AI Development · macOS & AppKit · Testing
+  **Published:** `2026-11-26T17:30:35.647Z`
+  **NeKI brief:** Controls a timed MacBook wake session for tasks such as builds and exports. The public FAQ explains the supported conditions and distinguishes keeping the computer awake from remote control of the coding agent.
+- [Bring Touch to your Mac app](https://developer.apple.com/videos/play/tech-talks/111468) — iOS Dev Weekly · Issue 775 — Apple developer video · Topics: Graphics, Media & Games
+  **Published:** `6th November 2026`
+  **NeKI brief:** Demonstrates control tracking events and touch-specific gesture recognizers for native Mac apps. Covers touch hit targets, multi-touch interaction and scrolling, gesture exclusivity, and the touch-native app declaration.
+- [Glasshand](https://glasshand.com/) — iOS Dev Tools · iOS Dev Tools: Push Notification Tester, Rejection Decoder, simulator-use — Article · Topics: AI Development · Developer Tools · Hardware & Devices
+  **Published:** `2026-11-05T19:19:04.493Z`
+  **NeKI brief:** Describes remotely accessing rented Apple devices from coding agents. The public page distinguishes physical iPhone interaction from hosted Mac workflows.
+- [I Returned My Duo](https://go.peterfriese.dev/fun-i-returned-my-duo?s=web&t=ext) — Not only Swift · Issue 109 — Article · Topics: Hardware & Devices · Personal Essays
+  **Published:** `2026-11-04`
+  **NeKI brief:** Reports a personal comparison of iPhone Duo and iPhone 18 Pro Max after six days of use, with the device trade-offs that led the author to return the Duo.
 - [Positioning SwiftUI Views Around the Fold on iPhone Duo](https://l.fatbobman.com/w0160-4) — Fatbobman’s Swift Weekly · Issue 160 — Article · Topics: Hardware & Devices · SwiftUI
   **Published:** `2026-11-02T12:03:05.007Z`
   **NeKI brief:** Reworks an adaptive book grid around reserved division regions instead of letting columns cross the fold. Reading inactive regions keeps an even column count while flat, reducing item movement when fold avoidance becomes active.

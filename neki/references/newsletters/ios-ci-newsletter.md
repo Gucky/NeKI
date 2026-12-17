@@ -3,8 +3,70 @@
 Third-party source index. It provides source attribution and routing metadata, not republished article content. Verify article conclusions independently before applying them.
 
 - Archive: [https://www.ioscinewsletter.com/](https://www.ioscinewsletter.com/)
-- Last collected: `2026-11-03T16:21:49Z`
-- Indexed entries: **93**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed entries: **96**
+
+## [Issue 99](https://ioscinewsletter.com/issues/99)
+
+- Published: `2026-12-06T00:00:00.000Z`
+
+**Topics:** CI/CD & Automation · Developer Tools · macOS & AppKit · Performance · Testing · Xcode
+
+**Sections:** Stay up to date with the latest iOS CI/CD news · Get Grok Ultra for free and fix your PR checks
+
+**NeKI brief:** Covers public-repository Actions policy and Bitrise's incident response, then links to dSYM matching, profiling evidence for coding agents, and Blackbox's release workflow.
+
+**Selected links:**
+- [⏱️ Let agents fix your app’s performance](https://www.avanderlee.com/ai-development/xctrace-parse-xcode-instruments-traces-with-ai-agents) — Article · Topics: AI Development · Performance · Xcode
+  **NeKI brief:** Compares three agent analyses of the same Instruments trace and finds recurring export overhead and inconsistent secondary findings. Extracts and ranks the measurements with reusable code, then gives the agent a compact result to investigate.
+- [🔍 Find the right dSYM for an iOS crash](https://www.theswift.dev/posts/match-an-ios-crash-frame-to-the-right-dsym) — Article · Topics: Objective-C & Cocoa · Swift
+  **NeKI brief:** Uses the binary image UUID from an iOS crash report to find the matching dSYM before symbolication. Demonstrates how a symbol file from the wrong build can still yield a plausible but incorrect function name.
+- [🔑 Check your Bitrise credentials after the November incident](https://bitrise.io/artex-incident-report) — Article · Topics: Security & Privacy
+  **NeKI brief:** Presents Bitrise's timeline and defensive response to its October–November incident. Identifies the affected credentials and the checks Bitrise asked customers to make.
+- [🔒 Check your public repo’s GitHub Actions triggers](https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo) — Source repository · Topics: Developer Tools · Personal Essays
+  **NeKI brief:** Records the default restriction on pull_request_target in affected public repositories and points to the applicable workflow policy. Useful for investigating why a previously running fork check stopped.
+- [🧩 How Blackbox ships updates](https://helm-app.com/changelog/shipped-with-helm-blackbox) — Article · Topics: App Distribution & Store Operations · Testing
+  **NeKI brief:** Interviews Blackbox's developer about release routines, team coordination, and using a dedicated App Store workflow to ship updates.
+
+## [Issue 98](https://ioscinewsletter.com/issues/98)
+
+- Published: `2026-11-25T00:00:00.000Z`
+
+**Topics:** Developer Community & Business · Graphics, Media & Games · Objective-C & Cocoa · Personal Essays · Swift · Testing
+
+**Sections:** Stay up to date with the latest iOS CI/CD news
+
+**NeKI brief:** Highlights the CocoaPods submission deadline, developer cache cleanup, self-hosted Mac CI, and two service closures. Includes Depop's Swift Testing migration.
+
+**Selected links:**
+- [🧹 Reclaim disk space with Plonge](https://github.com/mattt/plonge) — Source repository · Topics: AI Development · Developer Tools · Personal Essays
+  **NeKI brief:** Explains a developer-cache discovery and cleanup tool, including how it uses running-agent information when deciding which paths may still be in use.
+- [🏗️ Tuist takes CI down to the metal](https://tuist.dev/blog/2026/11/04/runners) — Article · Topics: Graphics, Media & Games · Networking · Personal Essays
+  **NeKI brief:** Explains Tuist's choice to manage a colocated Mac runner fleet and cache, with separate CI integrations and trade-offs against rented infrastructure.
+- [Migrating 10,000 tests from XCTest to Swift Testing](https://engineering.depop.com/from-xctest-to-swift-testing-migrating-10-000-unit-tests-at-depop-4bc0b438eb12) — Article · Topics: AI Development · Swift · Testing
+  **NeKI brief:** Describes Depop's migration of roughly 10,000 unit tests using a syntax-based converter and portable assertions. Covers in-process parallelism, data races, and the CI failures the team saw during rollout.
+- [⏰ Reminder: CocoaPods trunk goes read-only on December 2](https://blog.cocoapods.org/CocoaPods-Specs-Repo) — Article · Topics: Objective-C & Cocoa
+  **NeKI brief:** Announces the CocoaPods Specs repository move toward read-only operation. Useful for assessing dependency-resolution and supply-chain implications in projects that still rely on CocoaPods.
+- [🍋 Lemon Squeezy is winding down](https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy) — Article · Topics: Objective-C & Cocoa
+  **NeKI brief:** Describes the wind-down and migration paths for stores, including the geographic limitations of Stripe Managed Payments and the need for another provider in unsupported markets.
+
+## [Issue 97](https://ioscinewsletter.com/issues/97)
+
+- Published: `2026-11-08T00:00:00.000Z`
+
+**Topics:** App Distribution & Store Operations · App Intents & System Surfaces · CI/CD & Automation · Combine & Reactive Programming · Developer Community & Business · Testing
+
+**Sections:** Stay up to date with the latest iOS CI/CD news
+
+**NeKI brief:** Covers Siri preview testing, configurable App Store retention messages, two age-rating fields, and using event hooks in coding-agent workflows.
+
+**Selected links:**
+- [🪝 Make recurring agent tasks automatic with hooks](https://www.avanderlee.com/ai-development/agent-hooks-claude-code-cursor-codex) — Article · Topics: AI Development · Developer Tools · Xcode
+  **NeKI brief:** Explains event-driven agent hooks through a build-output filtering example and compares configuration across three coding tools. Discusses when scripts can block actions, how failure behavior and timeouts matter, and why recurring stop hooks need limits.
+- [💬 Turn Slack and Teams conversations into pull requests](https://github.blog/changelog/2026-11-06-github-copilot-in-slack-and-teams-is-generally-available) — Article · Topics: AI Development · Developer Tools
+  **NeKI brief:** Records how the generally available GitHub integration turns a Slack or Teams thread into an issue, change, or pull request. Identifies the collaboration surface where requests begin.
+- [🚀 Helm 2.4 is here!](https://helm-app.com/changelog/helm-2-4) — Article · Topics: App Distribution & Store Operations · Testing
+  **NeKI brief:** Summarizes changes to Helm's App Store Connect workflow including variant testing, custom product pages, release controls, and support for team roles.
 
 ## [Issue 96](https://ioscinewsletter.com/issues/96)
 

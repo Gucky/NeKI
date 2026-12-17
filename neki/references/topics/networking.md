@@ -4,11 +4,17 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** URLSession, HTTP, GraphQL, WebSockets, API clients, and network reliability.
 
-- Last collected: `2026-11-03T16:26:50Z`
-- Indexed links shown: **292**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed links shown: **300**
 
 ## Direct-source reading
 
+- [Post-Quantum Cryptography on Apple Platforms - NSHipster](https://nshipster.com/post-quantum-cryptography-on-apple-platforms) — NSHipster · article catalogue
+  **Published:** `2026-12-14T08:00:00.000Z`
+  **NeKI brief:** Traces where Apple platforms negotiate post-quantum protection and where app teams still own the migration. Distinguishes TLS key exchange at the termination point, CryptoKit key storage and signatures, and certificate-pinning checks for deployed clients.
+- [Post-Quantum Cryptography: What It Means for iOS, API, and Server Developers](https://martiancraft.com/blog/2026/12/post-quantum-cryptography-for-ios-api-and-server-developers) — MartianCraft · article catalogue
+  **Published:** `2026-12-10`
+  **NeKI brief:** Surveys hybrid key exchange on Apple networking stacks, OpenSSL and Go, with separate treatment of signature migration. Gives iOS and API teams an inventory of TLS endpoints, signing keys and long-lived data to check when planning a transition.
 - [Elasticsearch in Vapor: Getting Started | Kodeco](https://www.kodeco.com/9813028-elasticsearch-in-vapor-getting-started) — Kodeco / Ray Wenderlich archive · article catalogue
   **Published:** `2026-07-17`
   **NeKI brief:** This Vapor example connects a server to a locally Dockerized Elasticsearch instance and indexes recipe documents, useful for understanding the boundary between request handling and search storage.
@@ -523,6 +529,27 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [Give your Coding Agents better direction with scaffolding](https://azamsharp.com/2026/12/01/give-your-ai-coding-agents-better-direction-with-scaffolding.html) — SwiftLee Weekly · Issue 353 — Article · Topics: AI Development · Code Quality · Cross-Platform & Web
+  **Published:** `2026-12-08T15:04:58.000Z`
+  **NeKI brief:** Sets up a SwiftUI product-list scaffold with an HTTP client, observable store, and screen before delegating the implementation. Shows how a specification and concrete boundaries complement instructions in AGENTS.md.
+- [Introducing the Server Side Cloud Swift SDK](https://cloud.google.com/blog/topics/developers-practitioners/introducing-the-server-side-cloud-swift-sdk) — Those Who Swift · Issue 295 — Article · Topics: Networking · Swift
+  **Published:** `2026-12-02T21:30:41.804Z`
+  **NeKI brief:** Introduces Google's server-side Swift client libraries through SwiftPM setup, Application Default Credentials, async requests, and paginated sequences. Explains the shared authentication and retry packages, and why administrative Cloud credentials belong on servers rather than inside iOS apps.
+- [FloconSwift](https://github.com/openflocon/FloconSwift) — Fatbobman’s Swift Weekly · Issue 164 — Source repository · Topics: Developer Tools · Swift · Swift Package Manager
+  **Published:** `2026-11-30T12:03:47.288Z`
+  **NeKI brief:** Documents the Swift SDK that connects a developer’s iOS or macOS app to Flocon’s desktop debugger. Lists supported platforms and diagnostic surfaces for Swift applications.
+- [🏗️ Tuist takes CI down to the metal](https://tuist.dev/blog/2026/11/04/runners) — iOS CI Newsletter · Issue 98 — Article · Topics: Graphics, Media & Games · Networking · Personal Essays
+  **Published:** `2026-11-25T00:00:00.000Z`
+  **NeKI brief:** Explains Tuist's choice to manage a colocated Mac runner fleet and cache, with separate CI integrations and trade-offs against rented infrastructure.
+- [Returned For RevisionSE-0549Package Manager HTTP Proxy Configuration](https://github.com/apple/swift-evolution/blob/main/proposals/0549-swiftpm-proxy-configuration.md) — SwiftLee Weekly · Issue 351 — Source repository · Topics: Cross-Platform & Web · Developer Tools · Swift
+  **Published:** `2026-11-24T15:09:34.000Z`
+  **NeKI brief:** Proposes cross-platform HTTP and HTTPS proxy settings for SwiftPM’s built-in HTTP client. The design discusses precedence and bypass rules, with corporate networks and CI among its motivations.
+- [Active ReviewSE-0568Task cancellation scopes](https://github.com/apple/swift-evolution/blob/main/proposals/0568-task-cancellation-scopes.md) — SwiftLee Weekly · Issue 351 — Source repository · Topics: Developer Tools · Networking · Swift
+  **Published:** `2026-11-24T15:09:34.000Z`
+  **NeKI brief:** Proposes a cancellation boundary for part of a task, with examples involving timeouts and networking. A scope allows an operation to stop without cancelling the whole task or creating an extra child task.
+- [Server-Sent Events in Vapor](https://l.fatbobman.com/w0161-02) — Fatbobman’s Swift Weekly · Issue 161 — Article · Topics: Networking · Swift
+  **Published:** `2026-11-09T12:04:05.430Z`
+  **NeKI brief:** Implements an event stream in Vapor with HTTP responses that remain open for one-way progress updates. Covers the Server-Sent Events wire format and the client’s reconnect behavior.
 - [Apple App Attest in iOS Development](https://livsycode.com/best-practices/apple-app-attest-in-ios-development?ref=createwithswift.com) — Create with Swift · Issue 125 — Article · Topics: Architecture · Networking · Security & Privacy
   **Published:** `2026-10-31T17:00:00.000Z`
   **NeKI brief:** Separates App Attest’s initial key attestation from later request assertions, with verification kept on the server. Covers one-time challenges, payload hashes, increasing counters, key reuse, unsupported environments, and the distinction from user authentication and TLS.
@@ -543,9 +570,6 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
   **NeKI brief:** Streams a Mac window or desktop to iPhone and iPad using ScreenCaptureKit, HEVC, and direct encrypted connections. Documents pairing, remote input, optional virtual displays, and limits including no audio and a Mac that must remain awake.
 - [server-side Swift SDK for Google Cloud](https://cloud.google.com/blog/topics/developers-practitioners/introducing-the-server-side-cloud-swift-sdk?ref=ioscodereview.com) — iOS Code Review · Issue 90 — Article · Topics: Networking · Swift
   **Published:** `2026-10-06T19:11:26.000Z`
-  **NeKI brief:** Introduces Google's server-side Swift client libraries through SwiftPM setup, Application Default Credentials, async requests, and paginated sequences. Explains the shared authentication and retry packages, and why administrative Cloud credentials belong on servers rather than inside iOS apps.
-- [Swift SDK](https://cloud.google.com/blog/topics/developers-practitioners/introducing-the-server-side-cloud-swift-sdk) — Fatbobman’s Swift Weekly · Issue 156 — Article · Topics: Networking · Swift
-  **Published:** `2026-10-05T12:03:46.706Z`
   **NeKI brief:** Introduces Google's server-side Swift client libraries through SwiftPM setup, Application Default Credentials, async requests, and paginated sequences. Explains the shared authentication and retry packages, and why administrative Cloud credentials belong on servers rather than inside iOS apps.
 - [SwiftUI: Debounced Search Without Stale Results (iOS 15+)](https://tanaschita.com/swiftui-responsive-race-free-debounce-search?ref=ioscodereview.com) — iOS Code Review · Issue 87 — Article · Topics: Objective-C & Cocoa · Swift · SwiftUI
   **Published:** `2026-09-15T17:33:22.000Z`

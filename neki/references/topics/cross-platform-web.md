@@ -4,8 +4,8 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** Cross-platform, Android, Flutter, web, and interoperability work adjacent to Apple-platform development.
 
-- Last collected: `2026-11-03T16:26:50Z`
-- Indexed links shown: **697**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed links shown: **728**
 
 ## Direct-source reading
 
@@ -111,6 +111,102 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [Swift Export Goes Beta: A Swift API for Your Shared Kotlin Code](https://l.fatbobman.com/w0166-01) — Fatbobman’s Swift Weekly · Issue 166 — Article · Topics: Cross-Platform & Web · Objective-C & Cocoa · Swift
+  **Published:** `2026-12-14T12:02:00.956Z`
+  **NeKI brief:** Describes the Kotlin 2.5 Swift export beta, including how suspend functions, flows, and sealed classes map into Swift. Useful when assessing migration away from Objective-C interop.
+- [App Icon Generator](https://bestlatestapps.com/tools/app-icon-generator) — iOS Dev Tools · iOS Dev Tools: DuoKit, Liquid Glass Design, App Icon Generator , IPA-Decrypt — Article · Topics: Cross-Platform & Web · Testing · Xcode
+  **Published:** `2026-12-10T17:30:41.100Z`
+  **NeKI brief:** Builds app icons from artwork, drawn backgrounds, or system-style glyphs, with separate previews for default, dark and tinted appearances.
+- [Past and Future of macOS Privacy & Security System Settings](https://lapcatsoftware.com/articles/2026/12/2.html) — Those Who Swift · Issue 296 — Article · Topics: Accessibility · Cross-Platform & Web · Security & Privacy
+  **Published:** `2026-12-09T21:30:45.736Z`
+  **NeKI brief:** Compares macOS privacy settings before and after the planned split of Device Control and Data Access. Follow it when checking where authorization for accessibility or protected data is configured.
+- [One design system in React Native, SwiftUI, Compose and Flutter, from one token file](https://www.appetiteui.com/blog/design-system-react-native-swiftui-compose-flutter) — SwiftUI Weekly · SwiftUI Weekly - Issue #245 — Article · Topics: Cross-Platform & Web · Swift · SwiftUI
+  **Published:** `2026-12-08T15:17:57.312Z`
+  **NeKI brief:** Implements the same segmented control in React Native, SwiftUI, Jetpack Compose, and Flutter using a shared token file. Connects Figma names to platform-specific style and component code.
+- [Give your Coding Agents better direction with scaffolding](https://azamsharp.com/2026/12/01/give-your-ai-coding-agents-better-direction-with-scaffolding.html) — SwiftLee Weekly · Issue 353 — Article · Topics: AI Development · Code Quality · Cross-Platform & Web
+  **Published:** `2026-12-08T15:04:58.000Z`
+  **NeKI brief:** Sets up a SwiftUI product-list scaffold with an HTTP client, observable store, and screen before delegating the implementation. Shows how a specification and concrete boundaries complement instructions in AGENTS.md.
+- [Echobell](https://echobell.one/) — iOS Dev Tools · iOS Dev Tools: PreviewMD, Drew's Xcode MCP Server, ShotLingo, Echobell — Article · Topics: App Distribution & Store Operations · CI/CD & Automation · Cross-Platform & Web
+  **Published:** `2026-12-03T18:01:59.448Z`
+  **NeKI brief:** Routes webhooks or mail to a mobile alert queue. Describes shared channels and escalation methods with examples involving CI failures, outages and App Review updates.
+- [Mobile Agent Testers](https://github.com/pierridotite/mobile-agent-testers) — iOS Dev Tools · iOS Dev Tools: PreviewMD, Drew's Xcode MCP Server, ShotLingo, Echobell — Source repository · Topics: AI Development · Developer Tools · Testing
+  **Published:** `2026-12-03T18:01:59.448Z`
+  **NeKI brief:** Runs parallel mobile UX test scenarios on hosted runners and documents how results become reproducible testing leads. Treat the runner coverage and test-persona results as repository-provided examples.
+- [Bazel 10: Automatic Output Base Cleanup](https://adincebic.com/2026/11/22/bazel-automatic-output-base-cleanup.html) — Those Who Swift · Issue 295 — Article · Topics: Cross-Platform & Web · Developer Tools
+  **Published:** `2026-12-02T21:30:41.804Z`
+  **NeKI brief:** Explains a Bazel 10 flag that removes a workspace’s output base on server shutdown. Useful for checking cleanup trade-offs when many short-lived Git worktrees create separate build directories.
+- [Flocon: Giving AI Assistants a Window into Your App at Runtime](https://l.fatbobman.com/w0164-07) — Fatbobman’s Swift Weekly · Issue 164 — Article · Topics: AI Development · Developer Tools · Objective-C & Cocoa
+  **Published:** `2026-11-30T12:03:47.288Z`
+  **NeKI brief:** Presents a desktop debugger and app SDKs for observing a development app’s network calls, timeline, database state, and crashes. Covers local app inspection and simulated network conditions.
+- [SAGA: When AI Makes Cross-Language Porting a New Technical Option](https://l.fatbobman.com/w0164-09) — Fatbobman’s Swift Weekly · Issue 164 — Article · Topics: AI Development · Objective-C & Cocoa · Swift
+  **Published:** `2026-11-30T12:03:47.288Z`
+  **NeKI brief:** Describes a Swift shader compiler and GPU runtime for targets including Metal, Vulkan, Direct3D, and browser WebGPU. The project lists current shader formats, host support, and benchmark conditions.
+- [AppScreen](https://appscreen.pro/) — iOS Dev Tools · iOS Dev Tools: App Store Preview Video Checker, PriceCopilot, AppScreen, Codex Desk — Article · Topics: App Distribution & Store Operations · Cross-Platform & Web
+  **Published:** `2026-11-26T17:30:35.647Z`
+  **NeKI brief:** Lays out multiple store slides on a single browser canvas so captions or art can span slides. Exports one image per slide for platform and device-specific slots including iPhone Duo and Apple Watch.
+- [Working With AGENTS.md: What I Learned](https://azamsharp.com/2026/11/12/working-with-agents-md-what-i-learned.html) — Those Who Swift · Issue 294 — Article · Topics: Cross-Platform & Web · Testing · Xcode
+  **Published:** `2026-11-25T21:32:46.071Z`
+  **NeKI brief:** Experiments with repository instructions for Codex in Xcode. Observes how the agent applies conventions when AGENTS.md changes during a conversation.
+- [How We Rebuilt the Shopify App in 12 Weeks](https://shopify.engineering/shopify-app-rebuild) — Those Who Swift · Issue 294 — Article · Topics: Cross-Platform & Web · Swift · Testing
+  **Published:** `2026-11-25T21:32:46.071Z`
+  **NeKI brief:** Describes Shopify’s migration from React Native to Swift and Kotlin and the review, simulator, and test workflows used to validate agent-generated code across a large app.
+- [Building a Deterministic Environment… but Not for Computers](https://joshholtz.com/blog/2026/11/20/building-a-deterministic-environment.html) — SwiftLee Weekly · Issue 351 — Article · Topics: Cross-Platform & Web · Swift
+  **Published:** `2026-11-24T15:09:34.000Z`
+  **NeKI brief:** Reflects on reshaping a developer’s work environment after familiar habits stopped working. The Swift Bharat talk essay describes recognizing personal constraints and adapting routines to fit them.
+- [Returned For RevisionSE-0549Package Manager HTTP Proxy Configuration](https://github.com/apple/swift-evolution/blob/main/proposals/0549-swiftpm-proxy-configuration.md) — SwiftLee Weekly · Issue 351 — Source repository · Topics: Cross-Platform & Web · Developer Tools · Swift
+  **Published:** `2026-11-24T15:09:34.000Z`
+  **NeKI brief:** Proposes cross-platform HTTP and HTTPS proxy settings for SwiftPM’s built-in HTTP client. The design discusses precedence and bypass rules, with corporate networks and CI among its motivations.
+- [Twoyi: Running Android on iPhone and iPad](https://l.fatbobman.com/w0163-11) — Fatbobman’s Swift Weekly · Issue 163 — Article · Topics: Cross-Platform & Web · Objective-C & Cocoa · Personal Essays
+  **Published:** `2026-11-23T12:03:58.692Z`
+  **NeKI brief:** Describes a current commercial runtime that hosts a separate Android environment in an app. The product page differentiates its mobile and browser offerings and reports its own demonstration conditions.
+- [earlier open-source repository](https://github.com/twoyi/twoyi) — Fatbobman’s Swift Weekly · Issue 163 — Source repository · Topics: Cross-Platform & Web · Developer Tools · Objective-C & Cocoa
+  **Published:** `2026-11-23T12:03:58.692Z`
+  **NeKI brief:** Documents the older, discontinued Twoyi Android-container project. Useful as historical context for the distinction between that open-source codebase and the current product.
+- [This Website Is Now Made in Swift](https://sindresorhus.com/blog/swift-website) — iOS Dev Weekly · Issue 777 — Article · Topics: Cross-Platform & Web · Swift
+  **Published:** `20th November 2026`
+  **NeKI brief:** Rebuilds an Astro site as static HTML generated in Swift using Elementary. Models routes as checked Swift members, validates generated links and element IDs, and emits CSS for the components each page uses.
+- [Elementary](https://github.com/elementary-swift/elementary) — iOS Dev Weekly · Issue 777 — Source repository · Topics: Cross-Platform & Web · Developer Tools · Swift
+  **Published:** `20th November 2026`
+  **NeKI brief:** Provides Swift-native HTML templates and reusable components with a SwiftUI-inspired syntax.
+- [Wave Is Now Native on iPhone and Android](https://wave.co/updates/wave-goes-native) — Those Who Swift · Issue 293 — Article · Topics: AI Development · Cross-Platform & Web · Swift
+  **Published:** `2026-11-18T21:45:32.263Z`
+  **NeKI brief:** Describes Wave’s React Native replacement with Swift and Kotlin apps, with recordings and account state preserved through a normal update. Explains why the team found two native codebases practical and gives the company’s own launch and scrolling results.
+- [What Am I Going to Do With Deep Dish Swift?](https://joshholtz.com/blog/2026/11/11/what-am-i-going-to-do-with-deep-dish-swift.html) — Those Who Swift · Issue 293 — Article · Topics: Cross-Platform & Web · Developer Community & Business · Swift
+  **Published:** `2026-11-18T21:45:32.263Z`
+  **NeKI brief:** Reflects on running Deep Dish Swift for five years, including the personal cost, sponsor support and community relationships behind the event. Confirms plans for the 2027 edition while leaving the longer-term decision open.
+- [How we rebuilt the Shopify app in 12 weeks](https://l.fatbobman.com/w0162-01) — Fatbobman’s Swift Weekly · Issue 162 — Article · Topics: Cross-Platform & Web · Swift · Testing
+  **Published:** `2026-11-16T12:01:24.364Z`
+  **NeKI brief:** Describes Shopify’s migration from React Native to Swift and Kotlin and the review, simulator, and test workflows used to validate agent-generated code across a large app.
+- [technical comparison of nine desktop coding agent tools](https://yardlet.app/blog/what-agent-apps-add.html) — Fatbobman’s Swift Weekly · Issue 162 — Article · Topics: Cross-Platform & Web · Objective-C & Cocoa · Swift
+  **Published:** `2026-11-16T12:01:24.364Z`
+  **NeKI brief:** Compares how desktop agent apps report status, collect output, and persist after setup. Links observations to dated source commits or documentation and discloses the author’s involvement in one product.
+- [announcing a similar move](https://shopify.engineering/back-to-native) — iOS Dev Weekly · Issue 776 — Article · Topics: AI Development · Cross-Platform & Web · Swift
+  **Published:** `13th November 2026`
+  **NeKI brief:** Explains why Shopify is moving its mobile apps from React Native back to Swift and Kotlin: coding agents changed native-development economics while platform-specific UI and capabilities increased the value of direct SDK access.
+- [App Discovery Radar](https://kamnevapps.com/app-discovery-radar) — iOS Dev Tools · iOS Dev Tools: Poses, AppDrift, App Discovery Radar, Screenshot Size Validator — Article · Topics: App Distribution & Store Operations · Cross-Platform & Web · Objective-C & Cocoa
+  **Published:** `2026-11-12T17:31:04.286Z`
+  **NeKI brief:** Creates HTML and CSV reports for comparing public store data and monitoring changes to competitor listings. Documents the saved comparison baseline and charges per completed report.
+- [Release Testing with Agents](https://kean.blog/post/release-testing-with-agents) — Those Who Swift · Issue 292 — Article · Topics: Accessibility · AI Development · Testing
+  **Published:** `2026-11-11T21:30:49.723Z`
+  **NeKI brief:** Turns a Pocket Casts release checklist into Simulator scenarios that agents run across accessibility, locale and appearance settings. Compares visual investigation with conventional regression tests and describes human triage before filing issues.
+- [Showing a Bundled Help Guide in Your SwiftUI App](https://swiftdevjournal.com/posts/show-help-guide-swiftui) — Those Who Swift · Issue 292 — Article · Topics: Cross-Platform & Web · Swift · SwiftUI
+  **Published:** `2026-11-11T21:30:49.723Z`
+  **NeKI brief:** Bundles a static HTML help guide with a SwiftUI app and resolves its start page from the app resources. Explains folder inclusion in Xcode and loading the local content in a web view on iOS or macOS.
+- [A2UI](https://go.peterfriese.dev/a2ui-org?s=web&t=ext) — Not only Swift · Issue 110 — Article · Topics: AI Development · Cross-Platform & Web · Graphics, Media & Games
+  **Published:** `2026-11-10`
+  **NeKI brief:** Describes a protocol for rendering agent-selected components through a host application’s native UI and styling.
+- [SwiftUI version of A2UI](https://go.peterfriese.dev/a2ui-swiftui?s=web&t=ext) — Not only Swift · Issue 110 — Article · Topics: Cross-Platform & Web · Swift · SwiftUI
+  **Published:** `2026-11-10`
+  **NeKI brief:** Documents the A2UI Swift renderer and gives a source-level starting point for examining how generated components are represented and displayed in SwiftUI.
+- [Reflex: an architecture for building mobile apps with agents](https://go.peterfriese.dev/ai-shopify-reflex-architecture?s=web&t=ext) — Not only Swift · Issue 110 — Article · Topics: AI Development · Architecture · Objective-C & Cocoa
+  **Published:** `2026-11-10`
+  **NeKI brief:** Describes Shopify’s use of a shared behavior suite to validate native app logic across iOS and Android without requiring an emulator for each test.
+- [Skip, Day, and Rust: Why I’d Still Choose Swift and Kotlin](https://l.fatbobman.com/w0161-07) — Fatbobman’s Swift Weekly · Issue 161 — Article · Topics: AI Development · Cross-Platform & Web · Swift
+  **Published:** `2026-11-09T12:04:05.430Z`
+  **NeKI brief:** Evaluates Swift, Kotlin, and Rust for mobile projects as AI changes porting costs. Weighs portability against integration, verification, and the long-term burden of maintaining a lower-level stack.
+- [Introducing Adaptive Dark Mode](https://webkit.org/blog/18541/introducing-adaptive-dark-mode) — iOS Dev Weekly · Issue 775 — Article · Topics: Cross-Platform & Web · Graphics, Media & Games
+  **Published:** `6th November 2026`
+  **NeKI brief:** Introduces Safari’s Adaptive Dark Mode beta and explains which light content it can transform, how it interprets colors and how opting into a native dark color scheme changes the rendering path.
 - [When Apps Are No Longer Tied to a Specific Operating System](https://fatbobman.com/en/weekly/issue-159) — Those Who Swift · Issue 290 — Article · Topics: AI Development · Apple Platform Ecosystem · Cross-Platform & Web · Developer Tools
   **Published:** `2026-10-28T21:31:01.553Z`
   **NeKI brief:** Examines compatibility layers, simulator apps in independent Mac windows, and virtualized Android integration as different routes across platform boundaries. Curated reading also covers audio concurrency, hosting-view lifecycle investigations, and measuring agent context overhead.
@@ -135,9 +231,6 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 - [Mac Android Subsystem: Bringing Android Apps to the Mac Desktop](https://l.fatbobman.com/w0159-10) — Fatbobman’s Swift Weekly · Issue 159 — Article · Topics: Cross-Platform & Web · macOS & AppKit · Systems Programming
   **Published:** `2026-10-26T12:04:07.007Z`
   **NeKI brief:** Integrates Android apps into individual macOS windows by combining LineageOS, QEMU, and Apple’s Hypervisor framework. The repository explains app launchers, notification and clipboard bridges, virtual displays, build layout, and the absence of Google services.
-- [Shopify’s move back to native](https://shopify.engineering/back-to-native) — iOS Dev Weekly · Issue 772 — Article · Topics: AI Development · Cross-Platform & Web · Swift
-  **Published:** `16th October 2026`
-  **NeKI brief:** Explains why Shopify is moving its mobile apps from React Native back to Swift and Kotlin: coding agents changed native-development economics while platform-specific UI and capabilities increased the value of direct SDK access.
 - [ResortPass](https://www.resortpass.com/engineering/articles/why-resortpass-chose-a-native-ios-app) — iOS Dev Weekly · Issue 772 — Article · Topics: AI Development · Architecture · Cross-Platform & Web · SwiftUI
   **Published:** `16th October 2026`
   **NeKI brief:** Explains ResortPass’s Flutter-to-SwiftUI migration through platform behavior, SDK access, and hiring trade-offs. Describes a functionality-preserving rebuild, small modules, and automated architectural checks around coding agents while Android remains on Flutter.

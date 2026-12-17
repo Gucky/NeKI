@@ -4,8 +4,8 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** C/C++, assembly, linking, allocators, memory layout, and systems tooling relevant to Apple platforms.
 
-- Last collected: `2026-11-03T16:26:50Z`
-- Indexed links shown: **83**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed links shown: **86**
 
 ## Direct-source reading
 
@@ -49,6 +49,18 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [Inside swiftc: How Swift Turns Source Into SIL, LLVM IR and Machine Code](https://dev.to/dhee161286/inside-swiftc-how-swift-turns-source-into-sil-llvm-ir-and-machine-code-556a) — Those Who Swift · Issue 294 — Article · Topics: Swift · Systems Programming
+  **Published:** `2026-11-25T21:32:46.071Z`
+  **NeKI brief:** Runs one Swift example through SIL, LLVM IR, and assembly. Use it to connect a compiler pipeline stage with what you see while investigating build time or optimization.
+- [AcceptedSE-0558Bulk update operations for `MutableSpan` and `MutableRawSpan`](https://github.com/apple/swift-evolution/blob/main/proposals/0558-mutablespan-bulk-updates.md) — SwiftLee Weekly · Issue 351 — Source repository · Topics: Swift · Systems Programming
+  **Published:** `2026-11-24T15:09:34.000Z`
+  **NeKI brief:** Proposes bulk overwrites for MutableSpan and MutableRawSpan using repeated values, span copies, iterable sources, or moved OutputSpan elements. Explains count-matching requirements and how an inout index preserves partial progress when iteration throws.
+- [GSoC 2026 Showcase](https://www.swift.org/blog/gsoc-2026-showcase) — Those Who Swift · Issue 292 — Article · Topics: Concurrency · Objective-C & Cocoa · Swift
+  **Published:** `2026-11-11T21:30:49.723Z`
+  **NeKI brief:** Summarizes Google Summer of Code work on links from DocC previews into source, a Swift concurrency runtime task registry, and symbol lookup support in SwiftSyntax. Points to the contributors and projects behind each improvement.
+- [Caliper: Evals for Agent Skills and MCPs](https://go.peterfriese.dev/tools-caliper-evals-for-agent-skills?s=web&t=ext) — Not only Swift · Issue 109 — Article · Topics: AI Development · Personal Essays · Systems Programming
+  **Published:** `2026-11-04`
+  **NeKI brief:** Documents a harness for evaluating agent skills and MCP tools by running repeatable scenarios, gathering evidence, and comparing agent outcomes.
 - [AcceptedSE-0555`inout` overload of `BorrowingIteratorProtocol.skip(by:)`](https://github.com/apple/swift-evolution/blob/main/proposals/0555-iterable-inout-skip.md) — SwiftLee Weekly · Issue 348 — Source repository · Topics: Swift · Systems Programming
   **Published:** `2026-11-03T15:05:23.000Z`
   **NeKI brief:** Proposes an inout overload of BorrowingIteratorProtocol.skip(by:) that reports elements still to skip even after throwing. Explains default forwarding and continuation algorithms while warning that iterator resumability depends on each concrete type's post-error contract.
@@ -70,9 +82,6 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 - [Why my Swift debouncer got 50× faster](https://ivanmagda.dev/posts/swift-debounce-runtime-investigation) — SwiftLee Weekly · Issue 346 — Article · Topics: Concurrency · Performance · Systems Programming
   **Published:** `2026-10-20T14:04:07.000Z`
   **NeKI brief:** Investigates debounce costs through task reuse, locks, clock representation, generic specialization, and inlinable helpers. Provides benchmark conditions and generated-code observations while separating aggregate implementation gains from experiments that cannot isolate individual causes.
-- [Active ReviewSE-0558Bulk update operations for `MutableSpan` and `MutableRawSpan`](https://github.com/apple/swift-evolution/blob/main/proposals/0558-mutablespan-bulk-updates.md) — SwiftLee Weekly · Issue 346 — Source repository · Topics: Swift · Systems Programming
-  **Published:** `2026-10-20T14:04:07.000Z`
-  **NeKI brief:** Proposes bulk overwrites for MutableSpan and MutableRawSpan using repeated values, span copies, iterable sources, or moved OutputSpan elements. Explains count-matching requirements and how an inout index preserves partial progress when iteration throws.
 - [Active ReviewSE-0556Cell, ConstCell, and Volatile](https://github.com/apple/swift-evolution/blob/main/proposals/0556-cell.md) — SwiftLee Weekly · Issue 345 — Source repository · Topics: Concurrency · Swift · Systems Programming
   **Published:** `2026-10-13T13:21:18.000Z`
   **NeKI brief:** Proposes Cell and ConstCell wrappers for memory that cannot satisfy Swift's exclusivity guarantees, plus Volatile for explicit hardware-facing loads and stores. Explains composition with spans, lifetime preservation, and why synchronization remains a separate responsibility.

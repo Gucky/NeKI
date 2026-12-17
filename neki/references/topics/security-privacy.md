@@ -4,11 +4,17 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** Privacy, credentials, secure configuration, encryption, sandboxing, and application security.
 
-- Last collected: `2026-11-03T16:26:50Z`
-- Indexed links shown: **235**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed links shown: **251**
 
 ## Direct-source reading
 
+- [Post-Quantum Cryptography on Apple Platforms - NSHipster](https://nshipster.com/post-quantum-cryptography-on-apple-platforms) — NSHipster · article catalogue
+  **Published:** `2026-12-14T08:00:00.000Z`
+  **NeKI brief:** Traces where Apple platforms negotiate post-quantum protection and where app teams still own the migration. Distinguishes TLS key exchange at the termination point, CryptoKit key storage and signatures, and certificate-pinning checks for deployed clients.
+- [Post-Quantum Cryptography: What It Means for iOS, API, and Server Developers](https://martiancraft.com/blog/2026/12/post-quantum-cryptography-for-ios-api-and-server-developers) — MartianCraft · article catalogue
+  **Published:** `2026-12-10`
+  **NeKI brief:** Surveys hybrid key exchange on Apple networking stacks, OpenSSL and Go, with separate treatment of signature migration. Gives iOS and API teams an inventory of TLS endpoints, signing keys and long-lived data to check when planning a transition.
 - [Vapor 4 Authentication: Getting Started | Kodeco](https://www.kodeco.com/9191035-vapor-4-authentication-getting-started) — Kodeco / Ray Wenderlich archive · article catalogue
   **Published:** `2026-07-17`
   **NeKI brief:** This Vapor 4 starter implements both bearer-token and basic-header authentication, making the API boundary and credential transport choices concrete.
@@ -74,6 +80,48 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [Your CI Runner Is Production](https://appforce1.net/blog/your-ci-runner-is-production) — Those Who Swift · Issue 296 — Article · Topics: App Distribution & Store Operations · Developer Tools · Security & Privacy
+  **Published:** `2026-12-09T21:30:45.736Z`
+  **NeKI brief:** Treats CI as part of the production release path because it holds signing material and App Store credentials. Covers expiring credentials, reducing token permissions, and pinning GitHub Actions to immutable revisions.
+- [Past and Future of macOS Privacy & Security System Settings](https://lapcatsoftware.com/articles/2026/12/2.html) — Those Who Swift · Issue 296 — Article · Topics: Accessibility · Cross-Platform & Web · Security & Privacy
+  **Published:** `2026-12-09T21:30:45.736Z`
+  **NeKI brief:** Compares macOS privacy settings before and after the planned split of Device Control and Data Access. Follow it when checking where authorization for accessibility or protected data is configured.
+- [I’m the Author of a Mac Cleaner. Here’s What I Had to Fix About How It Deletes Files](https://dev.to/alextkdev/im-the-author-of-a-mac-cleaner-heres-what-i-had-to-fix-about-how-it-deletes-files-pin) — Those Who Swift · Issue 296 — Article · Topics: macOS & AppKit · Security & Privacy
+  **Published:** `2026-12-09T21:30:45.736Z`
+  **NeKI brief:** Describes replacing permanent deletion paths with Trash where appropriate and correcting how the app communicates its behavior. The case study brings attention to the promises an app makes when it requests Full Disk Access.
+- [🔑 Check your Bitrise credentials after the November incident](https://bitrise.io/artex-incident-report) — iOS CI Newsletter · Issue 99 — Article · Topics: Security & Privacy
+  **Published:** `2026-12-06T00:00:00.000Z`
+  **NeKI brief:** Presents Bitrise's timeline and defensive response to its October–November incident. Identifies the affected credentials and the checks Bitrise asked customers to make.
+- [PreviewMD](https://github.com/ychani/PreviewMD) — iOS Dev Tools · iOS Dev Tools: PreviewMD, Drew's Xcode MCP Server, ShotLingo, Echobell — Source repository · Topics: Developer Tools · Security & Privacy
+  **Published:** `2026-12-03T18:01:59.448Z`
+  **NeKI brief:** Provides Finder Quick Look for Markdown and a separate reader for browsing files and folders. The README distinguishes the preview extension from the standalone application and documents its installation and privacy behavior.
+- [FloconSwift](https://github.com/openflocon/FloconSwift) — Fatbobman’s Swift Weekly · Issue 164 — Source repository · Topics: Developer Tools · Swift · Swift Package Manager
+  **Published:** `2026-11-30T12:03:47.288Z`
+  **NeKI brief:** Documents the Swift SDK that connects a developer’s iOS or macOS app to Flocon’s desktop debugger. Lists supported platforms and diagnostic surfaces for Swift applications.
+- [eMudhra Intermediate CA Compromise](https://mjtsai.com/blog/2026/10/29/emudhra-intermediate-ca-compromise?ref=ioscodereview.com) — iOS Code Review · Issue 94 — Article · Topics: Developer Tools · Security & Privacy
+  **Published:** `2026-11-23T18:47:34.000Z`
+  **NeKI brief:** Rounds up reporting on weak intermediate CA keys and compares how major trust stores responded. Useful background for tracking platform certificate-trust changes.
+- [Missing Logger Symbol on macOS 15](https://mjtsai.com/blog/2026/11/02/missing-logger-symbol-on-macos-15?ref=ioscodereview.com) — iOS Code Review · Issue 94 — Article · Topics: Developer Tools · macOS & AppKit · Security & Privacy
+  **Published:** `2026-11-23T18:47:34.000Z`
+  **NeKI brief:** Reports a missing Logger.isEnabled(type:) symbol on a specific macOS 15 point release despite the SDK availability declaration. Records the crash symptoms and the narrower compatibility check developers discussed.
+- [Developing Mac Apps for Touch](https://mjtsai.com/blog/2026/10/28/developing-macos-apps-for-touch?ref=ioscodereview.com) — iOS Code Review · Issue 94 — Article · Topics: Developer Tools · macOS & AppKit · Security & Privacy
+  **Published:** `2026-11-23T18:47:34.000Z`
+  **NeKI brief:** Collects Apple design guidance and commentary on touch in macOS, with attention to which interaction assumptions need review when adding touch support to existing Mac apps.
+- [Apple and Other Outages](https://mjtsai.com/blog/2026/11/18/apple-and-other-outages?ref=ioscodereview.com) — iOS Code Review · Issue 94 — Article · Topics: Developer Tools · Security & Privacy
+  **Published:** `2026-11-23T18:47:34.000Z`
+  **NeKI brief:** Collects reporting and public status observations for a period of Apple service and other outages. Records questions about the cause as commentary rather than an established diagnosis.
+- [Split Continuations](https://forums.swift.org/t/se-0564-split-continuations/90467?ref=ioscodereview.com) — iOS Code Review · Issue 94 — Article · Topics: Developer Tools · Security & Privacy · Swift
+  **Published:** `2026-11-23T18:47:34.000Z`
+  **NeKI brief:** Discusses the Swift Evolution design for splitting the resumption and waiting sides of a continuation, including API naming, checked usage, and how the design helps cancellation setup.
+- [Task cancellation scopes](https://forums.swift.org/t/se-0568-task-cancellation-scopes/90920?ref=ioscodereview.com) — iOS Code Review · Issue 94 — Article · Topics: Concurrency · Developer Tools · Security & Privacy
+  **Published:** `2026-11-23T18:47:34.000Z`
+  **NeKI brief:** Discussion of SE-0568, which proposes task cancellation scopes for cancelling a portion of asynchronous work without cancelling its enclosing task.
+- [Apple Intelligence Group Lab 11/5/26 — Q&A](https://antongubarenko.substack.com/p/apple-intelligence-group-lab-11526) — Create with Swift · Issue 127 — Article · Topics: AI Development · Developer Community & Business · Testing
+  **Published:** `2026-11-13T19:00:00.000Z`
+  **NeKI brief:** Community notes from Apple’s group lab summarize tool-intent opt-in, choosing among exposed actions, background execution, and testing. Includes questions on skill composition, privacy, and Foundation Models.
+- [Offstage Cloud](https://offstage.cloud/) — iOS Dev Tools · iOS Dev Tools: Poses, AppDrift, App Discovery Radar, Screenshot Size Validator — Article · Topics: AI Development · Security & Privacy · Testing
+  **Published:** `2026-11-12T17:31:04.286Z`
+  **NeKI brief:** Describes agent-initiated builds and simulator interactions on hosted Macs. Its examples include replaying a remote test run to see what happened in the simulated app.
 - [Apple App Attest in iOS Development](https://livsycode.com/best-practices/apple-app-attest-in-ios-development?ref=createwithswift.com) — Create with Swift · Issue 125 — Article · Topics: Architecture · Networking · Security & Privacy
   **Published:** `2026-10-31T17:00:00.000Z`
   **NeKI brief:** Separates App Attest’s initial key attestation from later request assertions, with verification kept on the server. Covers one-time challenges, payload hashes, increasing counters, key reuse, unsupported environments, and the distinction from user authentication and TLS.

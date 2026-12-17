@@ -4,11 +4,20 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** String Catalogs, pluralization, translation resources, and localizable app content.
 
-- Last collected: `2026-11-03T16:21:49Z`
-- Indexed links shown: **38**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed links shown: **47**
 
 ## Direct-source reading
 
+- [Generate App Store Screenshots with RocketSim and HTML](https://www.avanderlee.com/workflow/generate-app-store-screenshots-rocketsim-html-template) — Antoine van der Lee articles · article catalogue
+  **Published:** `2026-12-14T11:50:00+00:00`
+  **NeKI brief:** Combines transparent RocketSim simulator captures, localized copy and one reusable HTML template to produce App Store screenshots. Renders through Playwright, validates the PNG dimensions, and stages locale and device folders for a Helm CLI upload.
+- [Text + Text is deprecated in SwiftUI | Sarunw](https://sarunw.com/posts/swiftui-text-plus-deprecated) — Sarunw · article catalogue
+  **Published:** `2026-12-02`
+  **NeKI brief:** Replaces concatenated SwiftUI Text views with interpolation while retaining inline styling. An English and Thai example shows how a single string-catalog entry lets translators reorder text and placeholders.
+- [The many faces of localizable strings in Swift | Swift with Majid](https://swiftwithmajid.com/2026/11/07/the-many-faces-of-localizable-strings-in-swift) — Swift with Majid · article catalogue
+  **Published:** `2026-11-07T00:00:00+00:00`
+  **NeKI brief:** Compares String, LocalizedStringKey, and LocalizedStringResource when Swift packages own their localizations. Shows how resources carry the bundle, while String Catalog symbols provide typed keys and interpolation parameters.
 - [ScanTexter: Scan Text on Screen and Translate It at Once - iOS Dev Tools](https://iosdev.tools/blog/scantexter) — iOS Dev Tools Blog · article catalogue
   **Published:** `2024-02-03T21:43:46+00:00`
   **NeKI brief:** Profiles ScanTexter as scan Text on Screen and Translate It at Once. Use it when evaluating whether this tool or package fits an Apple-platform development, testing, or delivery workflow.
@@ -19,12 +28,30 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [Detecting a new day in a SwiftUI app](https://roland.leth.ro/blog/tech/detecting-a-new-day-in-a-swiftui-app) — SwiftUI Weekly · SwiftUI Weekly - Issue #245 — Article · Topics: Architecture · Swift · SwiftUI
+  **Published:** `2026-12-08T15:17:57.312Z`
+  **NeKI brief:** Recomputes the start of the current day on foreground entry and handles significant time changes. Useful when a suspended or background-launched app may miss a midnight notification.
+- [AcceptedSE-0559Add `bidiClass` to `Unicode.Scalar.Properties`](https://github.com/apple/swift-evolution/blob/main/proposals/0559-unicode-bidi-class.md) — SwiftLee Weekly · Issue 353 — Source repository · Topics: Foundation & Data Formats · Localization · Swift
+  **Published:** `2026-12-08T15:04:58.000Z`
+  **NeKI brief:** Proposes Unicode scalar bidiClass access for bidirectional text handling, including isolate-wrapping decisions. Explains a compact raw-value representation that accommodates future classes, its required default switch case, and why runtime Unicode data prevents back-deployment.
+- [a brand new tutorials page](https://www.rocketsim.app/tutorials) — SwiftLee Weekly · Issue 352 — Tutorial · Topics: Localization
+  **Published:** `2026-12-01T15:07:17.000Z`
+  **NeKI brief:** Provides hands-on RocketSim Simulator tasks such as identifying controls, waiting for state changes, and replaying saved interactions. Includes command examples and guidance for setting up the CLI.
+- [we're now using 79x fewer tokens than Xcode MCP for Simulator navigation](https://www.rocketsim.app/blog/testing-ai-agents-ios-simulator) — SwiftLee Weekly · Issue 352 — Tutorial · Topics: Accessibility · AI Development · Testing
+  **Published:** `2026-12-01T15:07:17.000Z`
+  **NeKI brief:** Benchmarks agent-driven Simulator interactions against a deterministic test app. Uses repeated labels, sparse accessibility data, and visually ambiguous screens to separate tool limitations from inconsistent model decisions.
+- [GlassIntroKit: Building App Onboarding Animations with Liquid Glass and Metal](https://l.fatbobman.com/w0163-10) — Fatbobman’s Swift Weekly · Issue 163 — Article · Topics: Graphics, Media & Games · Liquid Glass · Swift
+  **Published:** `2026-11-23T12:03:58.692Z`
+  **NeKI brief:** Provides a SwiftUI first-launch introduction implemented with Liquid Glass and Metal across macOS and iOS. The README covers sequencing, accessibility, localization, and example app behavior.
+- [Continuous localization with L10N.md](https://tuist.dev/blog/2026/11/06/continuous-localization) — SwiftLee Weekly · Issue 349 — Article · Topics: Localization
+  **Published:** `2026-11-10T15:04:19.000Z`
+  **NeKI brief:** Describes keeping translation instructions, commands, and generated files together in a repository with L10N.md. A Rust CLI and CI workflow create translation pull requests after source changes for people to review.
+- [timestamped Q&A summary](https://antongubarenko.substack.com/p/apple-intelligence-group-lab-11426) — iOS Dev Weekly · Issue 775 — Article · Topics: AI Development · App Intents & System Surfaces · Testing
+  **Published:** `6th November 2026`
+  **NeKI brief:** Summarizes developer questions from the November Apple Intelligence Group Lab with time references for App Intents, tool availability, error handling, testing, and localization.
 - [SwiftUI Text Interpolation Beyond Plain Strings](https://l.fatbobman.com/w0160-5) — Fatbobman’s Swift Weekly · Issue 160 — Article · Topics: Foundation & Data Formats · Localization · SwiftUI
   **Published:** `2026-11-02T12:03:05.007Z`
   **NeKI brief:** Uses Text interpolation to keep formatted numbers, live dates, styled text, and symbols inside a single localizable sentence. Explains when String variables bypass those overloads and when runtime styling calls for AttributedString instead.
-- [Active ReviewSE-0559Add `bidiClass` to `Unicode.Scalar.Properties`](https://github.com/apple/swift-evolution/blob/main/proposals/0559-unicode-bidi-class.md) — SwiftLee Weekly · Issue 347 — Source repository · Topics: Foundation & Data Formats · Localization · Swift
-  **Published:** `2026-10-27T15:03:04.000Z`
-  **NeKI brief:** Proposes Unicode scalar bidiClass access for bidirectional text handling, including isolate-wrapping decisions. Explains a compact raw-value representation that accommodates future classes, its required default switch case, and why runtime Unicode data prevents back-deployment.
 - [Sukuji](https://sukuji.com/en) — iOS Dev Tools · iOS Dev Tools: PaletteWright, Applore, Sukuji — Article · Topics: AI Development · App Distribution & Store Operations · Developer Tools · Localization
   **Published:** `2026-10-22T16:30:46.744Z`
   **NeKI brief:** Turns uploaded app captures into framed store screenshots with generated headlines and downloadable size packs. Describes multilingual variants and separate iPhone, iPad and Duo outputs, useful for comparing listing-production workflows and their free-generation limits.

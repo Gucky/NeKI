@@ -4,8 +4,8 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** Local storage, CloudKit, databases, caching, keychain use, and synchronisation.
 
-- Last collected: `2026-11-03T16:21:49Z`
-- Indexed links shown: **652**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed links shown: **659**
 
 ## Direct-source reading
 
@@ -1209,6 +1209,27 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [Community Profile](https://developer.apple.com/news/community-profile-yang-xu) — Fatbobman’s Swift Weekly · Issue 166 — Article · Topics: Developer Community & Business · Performance · Swift
+  **Published:** `2026-12-14T12:02:00.956Z`
+  **NeKI brief:** Profiles the independent developer behind Fatbobman’s Blog and Swift Weekly, including how his SwiftUI and Core Data projects grew into bilingual developer education.
+- [How I Built Baby Tracker](https://kylebrowning.com/posts/how-i-built-baby-tracker) — Those Who Swift · Issue 296 — Article · Topics: App Services & Extensions · Core Data · Persistence & Synchronisation
+  **Published:** `2026-12-09T21:30:45.736Z`
+  **NeKI brief:** Describes how a Swift iOS app for caregivers grew out of the need to log quickly and share the same history among several people. The development account covers the app’s scope and how the implementation evolved.
+- [Flocon: Giving AI Assistants a Window into Your App at Runtime](https://l.fatbobman.com/w0164-07) — Fatbobman’s Swift Weekly · Issue 164 — Article · Topics: AI Development · Developer Tools · Objective-C & Cocoa
+  **Published:** `2026-11-30T12:03:47.288Z`
+  **NeKI brief:** Presents a desktop debugger and app SDKs for observing a development app’s network calls, timeline, database state, and crashes. Covers local app inspection and simulated network conditions.
+- [FloconSwift](https://github.com/openflocon/FloconSwift) — Fatbobman’s Swift Weekly · Issue 164 — Source repository · Topics: Developer Tools · Swift · Swift Package Manager
+  **Published:** `2026-11-30T12:03:47.288Z`
+  **NeKI brief:** Documents the Swift SDK that connects a developer’s iOS or macOS app to Flocon’s desktop debugger. Lists supported platforms and diagnostic surfaces for Swift applications.
+- [Image attachments with Vision and Foundation Models in iOS 27](https://www.youtube.com/watch?v=I6c_cig0ugA) — Those Who Swift · Issue 293 — Video · Topics: AI Development · Foundation & Data Formats · Swift
+  **Published:** `2026-11-18T21:45:32.263Z`
+  **NeKI brief:** Builds a wine-label reader that sends Vision OCR and an image attachment to a Foundation Models session, then populates a SwiftData-backed form. The linked sample checks vision support and sanitizes generated vintage and alcohol values.
+- [SwiftData rollback after a failed save](https://l.fatbobman.com/w0161-03) — Fatbobman’s Swift Weekly · Issue 161 — Article · Topics: Dependency Injection · Swift · SwiftData
+  **Published:** `2026-11-09T12:04:05.430Z`
+  **NeKI brief:** Centralizes SwiftData failed-save rollback so pending edits cannot leak into a later save. Explains the shared-context trade-off, processPendingChanges before rollback in injected failures, and task-local failure flags that isolate parallel tests.
+- [Floot](https://floot.com/en) — iOS Dev Tools · iOS Dev Tools: Push Notification Tester, Rejection Decoder, simulator-use — Article · Topics: Persistence & Synchronisation
+  **Published:** `2026-11-05T19:19:04.493Z`
+  **NeKI brief:** Documents a managed path for turning a generated project into packages for web, mobile stores and desktop. The public workflow describes the hosted project and service integrations relevant before choosing the tool.
 - [SwiftData rollback after a failed save](https://roland.leth.ro/blog/tech/swiftdata-rollback-after-a-failed-save) — SwiftLee Weekly · Issue 348 — Article · Topics: Persistence & Synchronisation · SwiftData · Testing
   **Published:** `2026-11-03T15:05:23.000Z`
   **NeKI brief:** Centralizes SwiftData failed-save rollback so pending edits cannot leak into a later save. Explains the shared-context trade-off, processPendingChanges before rollback in injected failures, and task-local failure flags that isolate parallel tests.

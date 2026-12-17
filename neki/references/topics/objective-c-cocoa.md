@@ -4,8 +4,8 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** Objective-C language/runtime, Cocoa and Foundation-era APIs, and historical Mac/iOS implementation techniques.
 
-- Last collected: `2026-11-03T16:21:49Z`
-- Indexed links shown: **1156**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed links shown: **1195**
 
 ## Direct-source reading
 
@@ -471,6 +471,126 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [Issue 1: Accessibility and the iPhone Duo](https://buttondown.com/zerotoaccessible/archive/issue-1-accessibility-and-the-iphone-duo) — Those Who Swift · Issue 297 — Article · Topics: Accessibility · Objective-C & Cocoa · Testing
+  **Published:** `2026-12-16T21:30:49.742Z`
+  **NeKI brief:** Examines whether VoiceOver focus and assistive interactions remain usable when iPhone Duo changes pose or layout. Includes observations from developers who tried accessibility features on the hardware.
+- [Swift Export Goes Beta: A Swift API for Your Shared Kotlin Code](https://blog.jetbrains.com/kotlin/2026/12/swift-export-goes-beta) — Those Who Swift · Issue 297 — Article · Topics: Objective-C & Cocoa · Swift
+  **Published:** `2026-12-16T21:30:49.742Z`
+  **NeKI brief:** Describes the Kotlin 2.5 Swift export beta, including how suspend functions, flows, and sealed classes map into Swift. Useful when assessing migration away from Objective-C interop.
+- [Swift Export Goes Beta: A Swift API for Your Shared Kotlin Code](https://l.fatbobman.com/w0166-01) — Fatbobman’s Swift Weekly · Issue 166 — Article · Topics: Cross-Platform & Web · Objective-C & Cocoa · Swift
+  **Published:** `2026-12-14T12:02:00.956Z`
+  **NeKI brief:** Describes the Kotlin 2.5 Swift export beta, including how suspend functions, flows, and sealed classes map into Swift. Useful when assessing migration away from Objective-C interop.
+- [simbox: Run Apple Simulators and Toolchains Near-Natively on Linux](https://l.fatbobman.com/w0166-07) — Fatbobman’s Swift Weekly · Issue 166 — Article · Topics: Dependency Injection · Developer Tools · Product Design
+  **Published:** `2026-12-14T12:02:00.956Z`
+  **NeKI brief:** Documents experimental tooling for replaying and comparing an iOS Simulator build between a Mac worker and Linux runtime. Distinguishes paired-Mac builds, fixture tests, and current physical-device coverage.
+- [I Work With LLMs. My Codebase Is Learning to Need Them Less](https://aleahim.com/blog/learning-to-need-llms-less) — Those Who Swift · Issue 296 — Article · Topics: AI Development · Developer Tools · Objective-C & Cocoa
+  **Published:** `2026-12-09T21:30:45.736Z`
+  **NeKI brief:** Uses shell guards and commit-specific authorization to enforce rules that concurrent coding agents repeatedly missed. The author describes workflow controls and presents reduced dependence on models as a goal.
+- [28 Claude Code Sessions on One Mac: What Stalled](https://blakecrosley.com/blog/parallel-coding-agents-one-mac-what-stalled) — Those Who Swift · Issue 296 — Article · Topics: Objective-C & Cocoa · Personal Essays
+  **Published:** `2026-12-09T21:30:45.736Z`
+  **NeKI brief:** Measures foreground and background workloads while 28 coding sessions share one Mac. The benchmark shows why background-priority health checks can stall under load while a foreground task still runs.
+- [Safe area and content margins in SwiftUI](https://l.fatbobman.com/w0165-03) — Fatbobman’s Swift Weekly · Issue 165 — Article · Topics: Hardware & Devices · Swift · SwiftUI
+  **Published:** `2026-12-07T12:02:36.683Z`
+  **NeKI brief:** Follows safe-area insets from the window through navigation bars, keyboard regions and view modifiers into a scroll view. Compares safeAreaPadding, safeAreaInset and contentMargins by their effects on content, backgrounds and scroll indicators.
+- [🔍 Find the right dSYM for an iOS crash](https://www.theswift.dev/posts/match-an-ios-crash-frame-to-the-right-dsym) — iOS CI Newsletter · Issue 99 — Article · Topics: Objective-C & Cocoa · Swift
+  **Published:** `2026-12-06T00:00:00.000Z`
+  **NeKI brief:** Uses the binary image UUID from an iOS crash report to find the matching dSYM before symbolication. Demonstrates how a symbol file from the wrong build can still yield a plausible but incorrect function name.
+- [Sets up the read-only switch](https://github.com/CocoaPods/trunk.cocoapods.org/pull/616) — iOS Dev Weekly · Issue 779 — Source repository · Topics: Developer Tools · Objective-C & Cocoa
+  **Published:** `4th December 2026`
+  **NeKI brief:** Records the CocoaPods Trunk change that rejects new submissions when read-only mode is active. Useful alongside the published plan when distinguishing publication changes from availability of existing pods.
+- [CocoaPods Trunk Read-only Plan](https://blog.cocoapods.org/CocoaPods-Specs-Repo) — iOS Dev Weekly · Issue 779 — Article · Topics: Objective-C & Cocoa
+  **Published:** `4th December 2026`
+  **NeKI brief:** Announces the CocoaPods Specs repository move toward read-only operation. Useful for assessing dependency-resolution and supply-chain implications in projects that still rely on CocoaPods.
+- [version 1.0 in 2016](https://blog.cocoapods.org/CocoaPods-1.0) — iOS Dev Weekly · Issue 779 — Article · Topics: Developer Career & Practice · Objective-C & Cocoa · Swift
+  **Published:** `4th December 2026`
+  **NeKI brief:** This release announcement introduces CocoaPods 1.0 and the maturation of dependency management for Apple-platform projects. It provides historical context for the workflows and compatibility expectations that shaped modern Swift and Objective-C package integration.
+- [Agent Companion](https://agentcompanion.app/) — iOS Dev Tools · iOS Dev Tools: PreviewMD, Drew's Xcode MCP Server, ShotLingo, Echobell — Article · Topics: Developer Tools · Objective-C & Cocoa · Performance
+  **Published:** `2026-12-03T18:01:59.448Z`
+  **NeKI brief:** Indexes existing Claude Code sessions locally and links terminal history to the live session for review. The documentation explains full-text search across profiles and the queue for sessions waiting on user input.
+- [Flocon: Giving AI Assistants a Window into Your App at Runtime](https://l.fatbobman.com/w0164-07) — Fatbobman’s Swift Weekly · Issue 164 — Article · Topics: AI Development · Developer Tools · Objective-C & Cocoa
+  **Published:** `2026-11-30T12:03:47.288Z`
+  **NeKI brief:** Presents a desktop debugger and app SDKs for observing a development app’s network calls, timeline, database state, and crashes. Covers local app inspection and simulated network conditions.
+- [FloconSwift](https://github.com/openflocon/FloconSwift) — Fatbobman’s Swift Weekly · Issue 164 — Source repository · Topics: Developer Tools · Swift · Swift Package Manager
+  **Published:** `2026-11-30T12:03:47.288Z`
+  **NeKI brief:** Documents the Swift SDK that connects a developer’s iOS or macOS app to Flocon’s desktop debugger. Lists supported platforms and diagnostic surfaces for Swift applications.
+- [Kido: Running macOS Command-Line Tools on ARM64 Linux](https://l.fatbobman.com/w0164-08) — Fatbobman’s Swift Weekly · Issue 164 — Article · Topics: Objective-C & Cocoa · Personal Essays · Product Design
+  **Published:** `2026-11-30T12:03:47.288Z`
+  **NeKI brief:** Describes disposable Darwin guests for running macOS command-line binaries on supported Apple silicon and ARM64 Linux hosts. Introduces the runtime model and host constraints.
+- [Kido](https://github.com/kido-sh/kido) — Fatbobman’s Swift Weekly · Issue 164 — Source repository · Topics: Dependency Injection · Developer Tools · Personal Essays
+  **Published:** `2026-11-30T12:03:47.288Z`
+  **NeKI brief:** Documents the Kido CLI and source repository, including how container images start Darwin micro-VMs and the platform prerequisites for running them.
+- [SAGA: When AI Makes Cross-Language Porting a New Technical Option](https://l.fatbobman.com/w0164-09) — Fatbobman’s Swift Weekly · Issue 164 — Article · Topics: AI Development · Objective-C & Cocoa · Swift
+  **Published:** `2026-11-30T12:03:47.288Z`
+  **NeKI brief:** Describes a Swift shader compiler and GPU runtime for targets including Metal, Vulkan, Direct3D, and browser WebGPU. The project lists current shader formats, host support, and benchmark conditions.
+- [PriceCopilot](https://pricecopilot.app/en) — iOS Dev Tools · iOS Dev Tools: App Store Preview Video Checker, PriceCopilot, AppScreen, Codex Desk — Article · Topics: AI Development · App Distribution & Store Operations · Combine & Reactive Programming
+  **Published:** `2026-11-26T17:30:35.647Z`
+  **NeKI brief:** Organizes App Store prices by territory and combines that view with tools for managing offers and codes. Treat the market comparisons as inputs for research rather than a record of App Store requirements.
+- [Codex Desk](https://github.com/blucca/codex-desk) — iOS Dev Tools · iOS Dev Tools: App Store Preview Video Checker, PriceCopilot, AppScreen, Codex Desk — Source repository · Topics: Developer Tools · Objective-C & Cocoa
+  **Published:** `2026-11-26T17:30:35.647Z`
+  **NeKI brief:** Searches local Codex history and relates a task's response to its original shell or tool evidence. The repository demonstrates linking back to the exact prior investigation or resuming it in Codex.
+- [MVC, MVP, MVVM, VIPER: Which Ones Matter for SwiftUI?](https://www.swiftyplace.com/blog/architecture-comparison-swiftui) — Those Who Swift · Issue 294 — Article · Topics: Architecture · Swift · SwiftUI
+  **Published:** `2026-11-25T21:32:46.071Z`
+  **NeKI brief:** Compares MVC, MVP, MVVM, and VIPER by the responsibilities each separates. The author evaluates where those boundaries help in a SwiftUI project.
+- [🍋 Lemon Squeezy is winding down](https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy) — iOS CI Newsletter · Issue 98 — Article · Topics: Objective-C & Cocoa
+  **Published:** `2026-11-25T00:00:00.000Z`
+  **NeKI brief:** Describes the wind-down and migration paths for stores, including the geographic limitations of Stripe Managed Payments and the need for another provider in unsupported markets.
+- [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026?ref=ioscodereview.com) — iOS Code Review · Issue 94 — Article · Topics: Objective-C & Cocoa · Performance · Swift
+  **Published:** `2026-11-23T18:47:34.000Z`
+  **NeKI brief:** Reports the CocoaPods cutoff for new submissions and updates, then surveys Swift package migrations, build performance diagnostics and work on compilation caching. Includes links to the relevant proposals and ecosystem announcements.
+- [SwiftUI Liquid Glass: glassEffect, containers and morphing](https://l.fatbobman.com/w0163-05) — Fatbobman’s Swift Weekly · Issue 163 — Article · Topics: Liquid Glass · Swift · SwiftUI
+  **Published:** `2026-11-23T12:03:58.692Z`
+  **NeKI brief:** Collects SwiftUI APIs for custom Liquid Glass effects, including grouping, identity-based morphing, and runtime availability. Distinguishes custom surfaces from standard system controls that already apply the material.
+- [Twoyi: Running Android on iPhone and iPad](https://l.fatbobman.com/w0163-11) — Fatbobman’s Swift Weekly · Issue 163 — Article · Topics: Cross-Platform & Web · Objective-C & Cocoa · Personal Essays
+  **Published:** `2026-11-23T12:03:58.692Z`
+  **NeKI brief:** Describes a current commercial runtime that hosts a separate Android environment in an app. The product page differentiates its mobile and browser offerings and reports its own demonstration conditions.
+- [earlier open-source repository](https://github.com/twoyi/twoyi) — Fatbobman’s Swift Weekly · Issue 163 — Source repository · Topics: Cross-Platform & Web · Developer Tools · Objective-C & Cocoa
+  **Published:** `2026-11-23T12:03:58.692Z`
+  **NeKI brief:** Documents the older, discontinued Twoyi Android-container project. Useful as historical context for the distinction between that open-source codebase and the current product.
+- [Appsupa](https://www.appsupa.com/) — iOS Dev Tools · iOS Dev Tools: ScreenGen, Appsupa, Kilobat CLI, Storeglow — Article · Topics: App Distribution & Store Operations · Objective-C & Cocoa
+  **Published:** `2026-11-19T20:20:47.472Z`
+  **NeKI brief:** Presents store keyword, ranking and competitor research across the Apple and Google marketplaces. Treat the displayed revenue estimates and market comparisons as commercial research inputs.
+- [What’s new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026) — Those Who Swift · Issue 293 — Article · Topics: Objective-C & Cocoa · Performance · Swift
+  **Published:** `2026-11-18T21:45:32.263Z`
+  **NeKI brief:** Reports the CocoaPods cutoff for new submissions and updates, then surveys Swift package migrations, build performance diagnostics and work on compilation caching. Includes links to the relevant proposals and ecosystem announcements.
+- [Shipping Solo](https://dxn.studio/blog/shipping-solo) — Those Who Swift · Issue 293 — Article · Topics: AI Development · App Distribution & Store Operations · Objective-C & Cocoa
+  **Published:** `2026-11-18T21:45:32.263Z`
+  **NeKI brief:** Describes a one-person Apple app studio’s division of work between implementation agents and human release decisions. Includes separate tasks for research and code, a requirement for verifiable evidence, and limits on what automated drafts publish.
+- [What’s new in Swift: November 2026 Edition](https://l.fatbobman.com/w0162-03) — Fatbobman’s Swift Weekly · Issue 162 — Article · Topics: Developer Community & Business · Objective-C & Cocoa · Swift
+  **Published:** `2026-11-16T12:01:24.364Z`
+  **NeKI brief:** Reports the CocoaPods cutoff for new submissions and updates, then surveys Swift package migrations, build performance diagnostics and work on compilation caching. Includes links to the relevant proposals and ecosystem announcements.
+- [technical comparison of nine desktop coding agent tools](https://yardlet.app/blog/what-agent-apps-add.html) — Fatbobman’s Swift Weekly · Issue 162 — Article · Topics: Cross-Platform & Web · Objective-C & Cocoa · Swift
+  **Published:** `2026-11-16T12:01:24.364Z`
+  **NeKI brief:** Compares how desktop agent apps report status, collect output, and persist after setup. Links observations to dated source commits or documentation and discloses the author’s involvement in one product.
+- [Poses](https://github.com/naftaly/poses) — iOS Dev Tools · iOS Dev Tools: Poses, AppDrift, App Discovery Radar, Screenshot Size Validator — Source repository · Topics: Developer Tools · Objective-C & Cocoa · Testing
+  **Published:** `2026-11-12T17:31:04.286Z`
+  **NeKI brief:** Documents a test helper that sets named hinge poses in an iPhone Duo simulator. Includes its Xcode runtime requirements, a simulator self-test and a distinction between the helper and an Apple-supported automation interface.
+- [AppDrift](https://appdrift.co/) — iOS Dev Tools · iOS Dev Tools: Poses, AppDrift, App Discovery Radar, Screenshot Size Validator — Article · Topics: App Distribution & Store Operations · Combine & Reactive Programming · Objective-C & Cocoa
+  **Published:** `2026-11-12T17:31:04.286Z`
+  **NeKI brief:** Combines per-country keyword research with editing and localizing store records. Describes keeping keyword popularity and the corresponding listing draft in the same workspace.
+- [App Discovery Radar](https://kamnevapps.com/app-discovery-radar) — iOS Dev Tools · iOS Dev Tools: Poses, AppDrift, App Discovery Radar, Screenshot Size Validator — Article · Topics: App Distribution & Store Operations · Cross-Platform & Web · Objective-C & Cocoa
+  **Published:** `2026-11-12T17:31:04.286Z`
+  **NeKI brief:** Creates HTML and CSV reports for comparing public store data and monitoring changes to competitor listings. Documents the saved comparison baseline and charges per completed report.
+- [GSoC 2026 Showcase](https://www.swift.org/blog/gsoc-2026-showcase) — Those Who Swift · Issue 292 — Article · Topics: Concurrency · Objective-C & Cocoa · Swift
+  **Published:** `2026-11-11T21:30:49.723Z`
+  **NeKI brief:** Summarizes Google Summer of Code work on links from DocC previews into source, a Swift concurrency runtime task registry, and symbol lookup support in SwiftSyntax. Points to the contributors and projects behind each improvement.
+- [SwiftUI vs. UIKit animations](https://aleahim.com/blog/how-swiftui-animates) — SwiftLee Weekly · Issue 349 — Article · Topics: Swift · SwiftUI · UIKit
+  **Published:** `2026-11-10T15:04:19.000Z`
+  **NeKI brief:** Compares SwiftUI, UIKit and AppKit animations using thread traces, simulator runs and physical devices. Documents platform differences when the main thread is blocked and identifies conclusions that come from measurements rather than a documented implementation contract.
+- [Reflex: an architecture for building mobile apps with agents](https://go.peterfriese.dev/ai-shopify-reflex-architecture?s=web&t=ext) — Not only Swift · Issue 110 — Article · Topics: AI Development · Architecture · Objective-C & Cocoa
+  **Published:** `2026-11-10`
+  **NeKI brief:** Describes Shopify’s use of a shared behavior suite to validate native app logic across iOS and Android without requiring an emulator for each test.
+- [Skip, Day, and Rust: Why I’d Still Choose Swift and Kotlin](https://l.fatbobman.com/w0161-07) — Fatbobman’s Swift Weekly · Issue 161 — Article · Topics: AI Development · Cross-Platform & Web · Swift
+  **Published:** `2026-11-09T12:04:05.430Z`
+  **NeKI brief:** Evaluates Swift, Kotlin, and Rust for mobile projects as AI changes porting costs. Weighs portability against integration, verification, and the long-term burden of maintaining a lower-level stack.
+- [apple-research-skill](https://github.com/BaherTamer/apple-research-skill) — Those Who Swift · Devs for Devs: Research First - Making AI Read Apple's Docs Before It Writes Code — Source repository · Topics: Apple Platform Ecosystem · Developer Tools · Objective-C & Cocoa
+  **Published:** `2026-11-08T21:30:38.671Z`
+  **NeKI brief:** Provides an Apple-platform research skill that assembles primary documentation, release notes and WWDC materials into a report. Checks installed toolchain and deployment settings, records unresolved questions, and stops before planning or implementation.
+- [App Store 2026 in numbers](https://obelisk.club/research/app-store-2026) — iOS Dev Weekly · Issue 775 — Article · Topics: AI Development · App Distribution & Store Operations · Objective-C & Cocoa
+  **Published:** `6th November 2026`
+  **NeKI brief:** Analyzes pricing, AI wording, and update frequency across apps observed in App Store top charts. Its charts describe a top-chart sample rather than a census of every published app.
+- [Xcode 27.3 adds GitHub Copilot to its built-in coding assistant](https://9to5mac.com/2026/11/03/xcode-27-3-adds-github-copilot-to-its-built-in-coding-assistant) — Those Who Swift · Issue 291 — Article · Topics: AI Development · Developer Tools · Xcode
+  **Published:** `2026-11-04T21:56:06.117Z`
+  **NeKI brief:** Reports that the Xcode 27.3 beta adds GitHub Copilot to the built-in assistant and several task-specific skills. Notes the planned switch from XIP to Apple Encrypted Archive for later Xcode distribution.
 - [cold season](https://github.com/saragordic/window-sweaters) — iOS Dev Weekly · Issue 773 — Source repository · Topics: Graphics, Media & Games · macOS & AppKit · Objective-C & Cocoa
   **Published:** `23rd October 2026`
   **NeKI brief:** Documents a macOS menu bar utility that draws patterned borders around focused windows. Source builds, per-app color rules and a private window API dependency make it a concrete desktop customization example with an explicit compatibility limitation.
@@ -813,9 +933,6 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 - [Skip Is Now Free and Open Source](https://skip.dev/blog/skip-is-free) — iOS Dev Weekly · Issue 740 — Article · Topics: Objective-C & Cocoa · Product Design
   **Published:** `23rd January 2026`
   **NeKI brief:** Announces Skip as free and open source, enabling shared Swift and SwiftUI code to target additional platforms through translation. Useful for evaluating cross-platform reach, with platform-specific behavior still requiring verification.
-- [CocoaPods announced a staged move toward read-only mode](https://blog.cocoapods.org/CocoaPods-Specs-Repo) — Those Who Swift · Issue 250 — Article · Topics: AI Development · Objective-C & Cocoa · Swift Package Manager
-  **Published:** `2026-01-21`
-  **NeKI brief:** Announces the CocoaPods Specs repository move toward read-only operation. Useful for assessing dependency-resolution and supply-chain implications in projects that still rely on CocoaPods.
 - [The complete guide to high-converting paywalls](https://www.revenuecat.com/blog/growth/paywalls-study-guide) — iOS Dev Weekly · Issue 739 — Article · Topics: App Distribution & Store Operations · Objective-C & Cocoa
   **Published:** `16th January 2026`
   **NeKI brief:** What actually makes a paywall convert? We analyzed real-world subscription data and design patterns to break down what works, what doesn’t, and why. This study guide pulls together research, examples, and practical takeaways to help you design paywalls that…

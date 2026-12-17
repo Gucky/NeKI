@@ -3,9 +3,25 @@
 Third-party source index. It provides source attribution and routing metadata, not republished article content. Verify article conclusions independently before applying them.
 
 - Archive: [https://www.avanderlee.com/](https://www.avanderlee.com/)
-- Last collected: `2026-11-03T16:21:49Z`
-- Indexed entries: **374**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed entries: **378**
 
+- [Generate App Store Screenshots with RocketSim and HTML](https://www.avanderlee.com/workflow/generate-app-store-screenshots-rocketsim-html-template)
+  **Published:** `2026-12-14T11:50:00+00:00`
+  **Topics:** App Distribution & Store Operations · Developer Tools · Localization
+  **NeKI brief:** Combines transparent RocketSim simulator captures, localized copy and one reusable HTML template to produce App Store screenshots. Renders through Playwright, validates the PNG dimensions, and stages locale and device folders for a Helm CLI upload.
+- [Share iOS Simulator Flows with Designers and QA Engineers](https://www.avanderlee.com/ai-development/share-ios-simulator-flows-with-designers-and-qa-engineers)
+  **Published:** `2026-12-06T18:15:00+00:00`
+  **Topics:** AI Development · Developer Tools · Product Design · Testing
+  **NeKI brief:** Records replayable Simulator paths as read-only screenshot pages for design and QA, with checkpoint comments and explicit approval before external feedback reaches an agent. Shows when to share a visual flow and when reviewers still need TestFlight.
+- [xctrace: Parse Xcode Instruments Traces with AI Agents](https://www.avanderlee.com/ai-development/xctrace-parse-xcode-instruments-traces-with-ai-agents)
+  **Published:** `2026-11-30T11:05:00+00:00`
+  **Topics:** AI Development · Performance · Xcode
+  **NeKI brief:** Compares three agent analyses of the same Instruments trace and finds recurring export overhead and inconsistent secondary findings. Extracts and ranks the measurements with reusable code, then gives the agent a compact result to investigate.
+- [Xcode MCP vs xcodebuild: Build Speed Compared - SwiftLee](https://www.avanderlee.com/ai-development/xcode-mcp-vs-xcodebuild)
+  **Published:** `2026-11-23T14:54:13+00:00`
+  **Topics:** AI Development · Performance · Testing · Xcode
+  **NeKI brief:** Benchmarks Xcode MCP builds and tests against xcodebuild on one project and machine. Separates small repeated runs, full test suites, structured diagnostics and the cache effects of switching tools in the same worktree.
 - [Agent hooks in Claude Code, Cursor, and Codex explained](https://www.avanderlee.com/ai-development/agent-hooks-claude-code-cursor-codex)
   **Published:** `2026-11-02`
   **Topics:** AI Development · Developer Tools · Xcode

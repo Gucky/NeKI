@@ -4,11 +4,14 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** WWDC and platform announcements, Apple ecosystem context, compatibility history, and release-overview reading.
 
-- Last collected: `2026-11-03T16:26:50Z`
-- Indexed links shown: **679**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed links shown: **689**
 
 ## Direct-source reading
 
+- [The evolution of Siri integration on iOS](https://nilcoalescing.com/blog/TheEvolutionOfSiriIntegrationOnIOS) — Nil Coalescing · article catalogue
+  **Published:** `2026-12-17`
+  **NeKI brief:** Traces the path from SiriKit domains and donated shortcuts through App Intents, App Shortcuts and schemas. Explains how the Siri AI developer preview adds tool intents, Spotlight-indexed entities and app skills, with different deployment constraints from existing integrations.
 - [CareKit Tutorial for iOS: Part 1 | Kodeco](https://www.kodeco.com/929-carekit-tutorial-for-ios-part-1) — Kodeco / Ray Wenderlich archive · article catalogue
   **Published:** `2026-07-17`
   **NeKI brief:** Part one builds a CareKit symptom and workout tracker, showing how ORKTask and CareKit's store provide structured health activities instead of ad-hoc view state.
@@ -739,6 +742,33 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [Apple opens first European Developer Center in Berlin](https://www.apple.com/uk/newsroom/2026/12/apple-opens-first-european-developer-center-in-berlin) — iOS Dev Weekly · Issue 780 — Tutorial · Topics: Apple Platform Ecosystem · Developer Community & Business
+  **Published:** `11th December 2026`
+  **NeKI brief:** Announces Apple's first European Developer Center and describes opportunities to work with Apple experts through developer sessions, workshops, and consultations.
+- [Gingham Bench: Exploring the Performance Limits of Table Components on Apple Platforms](https://l.fatbobman.com/w0165-05) — Fatbobman’s Swift Weekly · Issue 165 — Article · Topics: Apple Platform Ecosystem · Performance · Swift
+  **Published:** `2026-12-07T12:02:36.683Z`
+  **NeKI brief:** Publishes comparative benchmarks for live-updating native and custom table views across Apple platforms. Describes measurement setup and the limits of comparing table implementations under different tuning and configuration.
+- [Apple 移动应用孵⁠化⁠基⁠金](https://www.apple.com.cn/newsroom/2025/03/apple-accelerates-support-for-coding-education-in-China-with-new-RMB-30million-donation) — Fatbobman’s Swift Weekly · Issue 165 — Article · Topics: Apple Platform Ecosystem · Developer Community & Business
+  **Published:** `2026-12-07T12:02:36.683Z`
+  **NeKI brief:** Announces the Apple Mobile App Incubation Fund and describes its support for developer training and mentorship in China. Supplies the background for the later application announcement.
+- [Drew's Xcode MCP Server](https://github.com/drewster99/drews-xcode-mcp) — iOS Dev Tools · iOS Dev Tools: PreviewMD, Drew's Xcode MCP Server, ShotLingo, Echobell — Source repository · Topics: AI Development · Apple Platform Ecosystem · Xcode
+  **Published:** `2026-12-03T18:01:59.448Z`
+  **NeKI brief:** Documents an Xcode MCP server under its current name and distinguishes it from the similarly named projects and the MCP integration shipped with Xcode.
+- [list of what broke on iPhone Duo](https://skarol.dev/posts/getting-your-app-ready-for-iphone-duo?ref=ioscodereview.com) — iOS Code Review · Issue 94 — Article · Topics: Apple Platform Ecosystem · SwiftUI · UIKit
+  **Published:** `2026-11-23T18:47:34.000Z`
+  **NeKI brief:** Uses Lake’s UIKit and SwiftUI migration to expose fixed-phone assumptions: side safe areas, vertical controls, idiom checks and stale geometry. Supplies a three-pose audit and explains what simulator and XCUITest workflows can actually exercise.
+- [Swift Student Challenge](https://developer.apple.com/swift-student-challenge) — iOS Dev Weekly · Issue 777 — Article · Topics: Apple Platform Ecosystem · Swift
+  **Published:** `20th November 2026`
+  **NeKI brief:** Provides Apple's submission information and links to eligibility, rules and terms, and developer resources for the 2027 Swift Student Challenge.
+- [Safe Systems Programming with Mutable Value Semantics | Dave Abrahams | Keynote at IWACO 2026](https://www.youtube.com/watch?v=op51SyyPJmw) — iOS Dev Weekly · Issue 777 — Video · Topics: Apple Platform Ecosystem · Graphics, Media & Games · Swift
+  **Published:** `20th November 2026`
+  **NeKI brief:** Dave Abrahams presents Hylo at IWACO 2026 as a case study in using mutable value semantics for systems and generic programming.
+- [Image Attachments](https://github.com/swiftlang/swift-evolution/blob/main/proposals/testing/0014-image-attachments-in-swift-testing-apple-platforms.md) — iOS Dev Weekly · Issue 776 — Source repository · Topics: Apple Platform Ecosystem · Swift · Testing
+  **Published:** `13th November 2026`
+  **NeKI brief:** The implemented Swift Testing proposal describes attaching images to test results on Apple platforms, with report integration and examples of supported attachment inputs.
+- [apple-research-skill](https://github.com/BaherTamer/apple-research-skill) — Those Who Swift · Devs for Devs: Research First - Making AI Read Apple's Docs Before It Writes Code — Source repository · Topics: Apple Platform Ecosystem · Developer Tools · Objective-C & Cocoa
+  **Published:** `2026-11-08T21:30:38.671Z`
+  **NeKI brief:** Provides an Apple-platform research skill that assembles primary documentation, release notes and WWDC materials into a report. Checks installed toolchain and deployment settings, records unresolved questions, and stops before planning or implementation.
 - [Nuke](https://github.com/kean/Nuke) — iOS Dev Weekly · Issue 774 — Source repository · Topics: Apple Platform Ecosystem · Developer Tools · Graphics, Media & Games
   **Published:** `30th October 2026`
   **NeKI brief:** Nuke provides image loading, caching, processing, and prefetching for Apple platforms, with UIKit and SwiftUI integrations. Use it when remote-image behavior needs explicit cache policy, progressive rendering, or processing pipelines beyond a minimal loader.

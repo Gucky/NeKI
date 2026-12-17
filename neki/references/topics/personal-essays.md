@@ -4,11 +4,14 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** Personal and reflective writing from developer authors that does not make a technical claim.
 
-- Last collected: `2026-11-03T16:26:50Z`
-- Indexed links shown: **239**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed links shown: **263**
 
 ## Direct-source reading
 
+- [A Few Reflections on Learning and Building with AI Agents Over the Past Few Months](https://fatbobman.com/en/posts/learning-and-building-with-ai-agents) — Fatbobman · article catalogue
+  **Published:** `2026-12-09T14:00:00.000Z`
+  **NeKI brief:** Describes learning Swift through project-specific agent experiments, using Swift packages to enforce architecture boundaries, and verifying behavior across tests and devices. A folding-screen layout feedback loop illustrates the value of investigating an apparent simulator issue.
 - [It’s Over | Swiftjective-C](https://swiftjectivec.com/Its-Over) — Swiftjective-C · article catalogue
   **Published:** `2026-09-26T00:00:00-05:00`
   **NeKI brief:** Reflects on how agent-assisted code generation changes the daily work and identity of a software engineer. Useful as a dated personal perspective on adaptation, not as evidence that one development workflow has replaced all others.
@@ -89,6 +92,75 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [iPhone Duo: First Impressions and How to Adapt Your App](https://www.thomashanning.com/iphone-duo-apps) — Those Who Swift · Issue 297 — Article · Topics: Personal Essays
+  **Published:** `2026-12-16T21:30:49.742Z`
+  **NeKI brief:** Compares a running app across iPhone Duo displays and uses available width to adapt its card grid. Shows how using system navigation and tab bars lets iOS reposition them across device poses.
+- [Loupe](https://loupemac.app/) — iOS Dev Tools · iOS Dev Tools: DuoKit, Liquid Glass Design, App Icon Generator , IPA-Decrypt — Article · Topics: Personal Essays
+  **Published:** `2026-12-10T17:30:41.100Z`
+  **NeKI brief:** Lets a person point at a control in a running Mac app and attach targeted feedback for their coding agent. The public example distinguishes a simulated browser preview from the native workflow.
+- [28 Claude Code Sessions on One Mac: What Stalled](https://blakecrosley.com/blog/parallel-coding-agents-one-mac-what-stalled) — Those Who Swift · Issue 296 — Article · Topics: Objective-C & Cocoa · Personal Essays
+  **Published:** `2026-12-09T21:30:45.736Z`
+  **NeKI brief:** Measures foreground and background workloads while 28 coding sessions share one Mac. The benchmark shows why background-priority health checks can stall under load while a foreground task still runs.
+- [The Loss and Rebirth of Identity](https://build.ms/2026/11/30/the-loss-and-rebirth-of-identity) — Those Who Swift · Issue 296 — Article · Topics: AI Development · Personal Essays
+  **Published:** `2026-12-09T21:30:45.736Z`
+  **NeKI brief:** A personal essay about how AI-assisted programming changes the way software developers define their work. It argues for keeping expertise and purpose broader than the act of writing code.
+- [🔒 Check your public repo’s GitHub Actions triggers](https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo) — iOS CI Newsletter · Issue 99 — Source repository · Topics: Developer Tools · Personal Essays
+  **Published:** `2026-12-06T00:00:00.000Z`
+  **NeKI brief:** Records the default restriction on pull_request_target in affected public repositories and points to the applicable workflow policy. Useful for investigating why a previously running fork check stopped.
+- [Kido: Running macOS Command-Line Tools on ARM64 Linux](https://l.fatbobman.com/w0164-08) — Fatbobman’s Swift Weekly · Issue 164 — Article · Topics: Objective-C & Cocoa · Personal Essays · Product Design
+  **Published:** `2026-11-30T12:03:47.288Z`
+  **NeKI brief:** Describes disposable Darwin guests for running macOS command-line binaries on supported Apple silicon and ARM64 Linux hosts. Introduces the runtime model and host constraints.
+- [Kido](https://github.com/kido-sh/kido) — Fatbobman’s Swift Weekly · Issue 164 — Source repository · Topics: Dependency Injection · Developer Tools · Personal Essays
+  **Published:** `2026-11-30T12:03:47.288Z`
+  **NeKI brief:** Documents the Kido CLI and source repository, including how container images start Darwin micro-VMs and the platform prerequisites for running them.
+- [How to Be a 10x Engineer in 2027 and Beyond](https://serce.me/posts/2026-11-19-how-to-become-a-10x-engineer-in-2027-and-beyond) — Those Who Swift · Issue 294 — Article · Topics: AI Development · Developer Career & Practice · Personal Essays
+  **Published:** `2026-11-25T21:32:46.071Z`
+  **NeKI brief:** An engineering career essay about improving impact with AI tools. The author argues that understanding constraints and choosing valuable work matter more than running a larger number of agents.
+- [🧹 Reclaim disk space with Plonge](https://github.com/mattt/plonge) — iOS CI Newsletter · Issue 98 — Source repository · Topics: AI Development · Developer Tools · Personal Essays
+  **Published:** `2026-11-25T00:00:00.000Z`
+  **NeKI brief:** Explains a developer-cache discovery and cleanup tool, including how it uses running-agent information when deciding which paths may still be in use.
+- [🏗️ Tuist takes CI down to the metal](https://tuist.dev/blog/2026/11/04/runners) — iOS CI Newsletter · Issue 98 — Article · Topics: Graphics, Media & Games · Networking · Personal Essays
+  **Published:** `2026-11-25T00:00:00.000Z`
+  **NeKI brief:** Explains Tuist's choice to manage a colocated Mac runner fleet and cache, with separate CI integrations and trade-offs against rented infrastructure.
+- [AcceptedSE-0564Split continuations](https://github.com/apple/swift-evolution/blob/main/proposals/0564-split-continuations.md) — SwiftLee Weekly · Issue 351 — Source repository · Topics: Developer Tools · Personal Essays · Swift
+  **Published:** `2026-11-24T15:09:34.000Z`
+  **NeKI brief:** Separates waiting from resuming in a Swift continuation so cancellation and priority handlers can be scoped to the suspension. Also describes running a resumed task inline when it can stay on the same executor.
+- [SiliconForest: Running Open-Source Darwin on Apple Silicon](https://l.fatbobman.com/w0163-09) — Fatbobman’s Swift Weekly · Issue 163 — Article · Topics: Personal Essays · Product Design
+  **Published:** `2026-11-23T12:03:58.692Z`
+  **NeKI brief:** Documents an early Darwin-based operating-system project running on one Apple silicon Mac. Describes the supporting components and limits of its initial unmodified-app demonstrations.
+- [Twoyi: Running Android on iPhone and iPad](https://l.fatbobman.com/w0163-11) — Fatbobman’s Swift Weekly · Issue 163 — Article · Topics: Cross-Platform & Web · Objective-C & Cocoa · Personal Essays
+  **Published:** `2026-11-23T12:03:58.692Z`
+  **NeKI brief:** Describes a current commercial runtime that hosts a separate Android environment in an app. The product page differentiates its mobile and browser offerings and reports its own demonstration conditions.
+- [earlier open-source repository](https://github.com/twoyi/twoyi) — Fatbobman’s Swift Weekly · Issue 163 — Source repository · Topics: Cross-Platform & Web · Developer Tools · Objective-C & Cocoa
+  **Published:** `2026-11-23T12:03:58.692Z`
+  **NeKI brief:** Documents the older, discontinued Twoyi Android-container project. Useful as historical context for the distinction between that open-source codebase and the current product.
+- [iOS 27.1: ReservedRegion](https://antongubarenko.substack.com/p/ios-271-reservedregion) — SwiftUI Weekly · SwiftUI Weekly - Issue #244 — Article · Topics: Graphics, Media & Games · Swift · SwiftUI
+  **Published:** `2026-11-23T08:57:42.886Z`
+  **NeKI brief:** Uses reserved-region geometry to keep custom SwiftUI and UIKit content away from the fold and camera cutouts. Demonstrates when the reserved-region API provides information beyond safe-area insets.
+- [What Am I Going to Do With Deep Dish Swift?](https://joshholtz.com/blog/2026/11/11/what-am-i-going-to-do-with-deep-dish-swift.html) — Those Who Swift · Issue 293 — Article · Topics: Cross-Platform & Web · Developer Community & Business · Swift
+  **Published:** `2026-11-18T21:45:32.263Z`
+  **NeKI brief:** Reflects on running Deep Dish Swift for five years, including the personal cost, sponsor support and community relationships behind the event. Confirms plans for the 2027 edition while leaving the longer-term decision open.
+- [Preview: Embedded Swift support in Swift Testing](https://forums.swift.org/t/preview-embedded-swift-support-in-swift-testing/90281) — Those Who Swift · Issue 293 — Article · Topics: Graphics, Media & Games · Swift · Testing
+  **Published:** `2026-11-18T21:45:32.263Z`
+  **NeKI brief:** Demonstrates experimental Embedded Swift support in Swift Testing on WASI and several hardware targets. The preview describes limitations around parallel tests, tests in type extensions and the values that failure messages can display.
+- [Trust and Authorship](https://www.massicotte.org/blog/trust-and-authorship) — SwiftLee Weekly · Issue 350 — Article · Topics: AI Development · Graphics, Media & Games · Personal Essays
+  **Published:** `2026-11-17T15:04:32.000Z`
+  **NeKI brief:** Examines how disclosure of AI assistance affects credit and trust in creative work. Uses examples from publishing and indie games to ask what readers expect from an author.
+- [Yardlet: A Native Multi-Agent Workspace Built with Swift](https://l.fatbobman.com/w0162-07) — Fatbobman’s Swift Weekly · Issue 162 — Article · Topics: Personal Essays · Swift · SwiftUI
+  **Published:** `2026-11-16T12:01:24.364Z`
+  **NeKI brief:** Documents a native Mac workspace for running multiple coding-agent CLIs side by side while leaving the underlying agent loops and settings in place. The project publishes its own test conditions for memory consumption.
+- [Why Your App Looks Right but Feels Wrong](https://livsycode.com/best-practices/why-your-app-looks-right-but-feels-wrong) — Those Who Swift · Issue 291 — Article · Topics: Personal Essays · Testing
+  **Published:** `2026-11-04T21:56:06.117Z`
+  **NeKI brief:** Explains why visual agreement with a mockup leaves questions about transitions, navigation and changing content unanswered. Shows how conventional platform behavior and testing the running interface can guide reusable components across layouts.
+- [Bring Receipts: PR Reviews Are for Humans](https://go.peterfriese.dev/ai-bring-receipts-pr-reviews-are-for-humans?s=web&t=ext) — Not only Swift · Issue 109 — Article · Topics: AI Development · Code Quality · Personal Essays
+  **Published:** `2026-11-04`
+  **NeKI brief:** Moves agent code review and evidence gathering before opening a pull request. Describes reproduced failures, before-and-after artifacts, independent integration review, and risk tiers that increase human scrutiny for critical areas while preserving merge responsibility.
+- [Caliper: Evals for Agent Skills and MCPs](https://go.peterfriese.dev/tools-caliper-evals-for-agent-skills?s=web&t=ext) — Not only Swift · Issue 109 — Article · Topics: AI Development · Personal Essays · Systems Programming
+  **Published:** `2026-11-04`
+  **NeKI brief:** Documents a harness for evaluating agent skills and MCP tools by running repeatable scenarios, gathering evidence, and comparing agent outcomes.
+- [I Returned My Duo](https://go.peterfriese.dev/fun-i-returned-my-duo?s=web&t=ext) — Not only Swift · Issue 109 — Article · Topics: Hardware & Devices · Personal Essays
+  **Published:** `2026-11-04`
+  **NeKI brief:** Reports a personal comparison of iPhone Duo and iPhone 18 Pro Max after six days of use, with the device trade-offs that led the author to return the Duo.
 - [Rosettes and Other Hidden Traces of Hamburg's Tram](https://go.peterfriese.dev/fun-rosettes-and-hidden-traces-of-hamburgs-tram?s=web&t=ext) — Not only Swift · Issue 108 — Article · Topics: Personal Essays
   **Published:** `2026-10-28`
   **NeKI brief:** Reconstructs Hamburg’s former tram network from historical maps and surviving street details. Connects rosettes, reused masts, buried rails, bus lanes, and depots to walking observations; broader personal and local-history reading rather than implementation guidance.

@@ -4,8 +4,8 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** Dependency injection, test seams, service composition, and dependency management.
 
-- Last collected: `2026-11-03T16:26:50Z`
-- Indexed links shown: **201**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed links shown: **206**
 
 ## Direct-source reading
 
@@ -309,6 +309,21 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [simbox: Run Apple Simulators and Toolchains Near-Natively on Linux](https://l.fatbobman.com/w0166-07) — Fatbobman’s Swift Weekly · Issue 166 — Article · Topics: Dependency Injection · Developer Tools · Product Design
+  **Published:** `2026-12-14T12:02:00.956Z`
+  **NeKI brief:** Documents experimental tooling for replaying and comparing an iOS Simulator build between a Mac worker and Linux runtime. Distinguishes paired-Mac builds, fixture tests, and current physical-device coverage.
+- [Kido: Running macOS Command-Line Tools on ARM64 Linux](https://l.fatbobman.com/w0164-08) — Fatbobman’s Swift Weekly · Issue 164 — Article · Topics: Objective-C & Cocoa · Personal Essays · Product Design
+  **Published:** `2026-11-30T12:03:47.288Z`
+  **NeKI brief:** Describes disposable Darwin guests for running macOS command-line binaries on supported Apple silicon and ARM64 Linux hosts. Introduces the runtime model and host constraints.
+- [Kido](https://github.com/kido-sh/kido) — Fatbobman’s Swift Weekly · Issue 164 — Source repository · Topics: Dependency Injection · Developer Tools · Personal Essays
+  **Published:** `2026-11-30T12:03:47.288Z`
+  **NeKI brief:** Documents the Kido CLI and source repository, including how container images start Darwin micro-VMs and the platform prerequisites for running them.
+- [Blacksmith Testbox for iOS development](https://rizwan.dev/blog/2026-11-14_blacksmith-testbox-for-ios) — Those Who Swift · Issue 293 — Article · Topics: Dependency Injection · Developer Tools · Testing
+  **Published:** `2026-11-18T21:45:32.263Z`
+  **NeKI brief:** Exercises an iOS build and localized Simulator screenshot sweep on a persistent cloud GitHub Actions runner. Explains the use of repository setup and dependencies, a failed initial macOS configuration, and the trade-offs of shell access without Xcode’s visual tools.
+- [SwiftData rollback after a failed save](https://l.fatbobman.com/w0161-03) — Fatbobman’s Swift Weekly · Issue 161 — Article · Topics: Dependency Injection · Swift · SwiftData
+  **Published:** `2026-11-09T12:04:05.430Z`
+  **NeKI brief:** Centralizes SwiftData failed-save rollback so pending edits cannot leak into a later save. Explains the shared-context trade-off, processPendingChanges before rollback in injected failures, and task-local failure flags that isolate parallel tests.
 - [Factory](https://go.peterfriese.dev/factory-issue-107?s=web&t=ext) — Not only Swift · Issue 107 — Article · Topics: Dependency Injection · Swift · SwiftUI
   **Published:** `2026-10-22`
   **NeKI brief:** Factory is a Swift dependency-injection container using property wrappers and scoped registrations for SwiftUI and UIKit. Use it when dependency overrides must be concise in previews and tests, while keeping registration ownership visible.

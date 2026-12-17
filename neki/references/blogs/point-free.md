@@ -3,9 +3,17 @@
 Third-party source index. It provides source attribution and routing metadata, not republished article content. Verify article conclusions independently before applying them.
 
 - Archive: [https://www.pointfree.co/blog](https://www.pointfree.co/blog)
-- Last collected: `2026-11-03T16:21:49Z`
-- Indexed entries: **165**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed entries: **167**
 
+- [CompilationTesting Case Studies](https://www.pointfree.co/blog/posts/242-compilationtesting-case-studies)
+  **Published:** `2026-12-09T00:00:00Z`
+  **Topics:** Macros & Metaprogramming · Swift · Testing
+  **NeKI brief:** Uses CompilationTesting to pin down an unavailable overload's diagnostic, preserve a known compilation issue, and snapshot macro errors and fix-its after type checking. The StructuredQueries examples cover behavior a syntax-only macro test cannot observe.
+- [CompilationTesting 0.1: Now available to everyone](https://www.pointfree.co/blog/posts/241-compilationtesting-0-1-now-available-to-everyone)
+  **Published:** `2026-12-07T00:00:00Z`
+  **Topics:** Macros & Metaprogramming · Swift · Testing
+  **NeKI brief:** Introduces the public CompilationTesting release with inline snapshots of compiler diagnostics from Swift snippets. Examples exercise unavailable operators, loaded macro plugins, and compiler settings such as Swift language mode and default actor isolation.
 - [Beta preview: CompilationTesting](https://www.pointfree.co/blog/posts/234-beta-preview-compilationtesting)
   **Published:** `2026-10-26`
   **Topics:** Macros & Metaprogramming · Swift · Testing

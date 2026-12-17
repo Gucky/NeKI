@@ -4,11 +4,14 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** UIKit view controllers, controls, lifecycle, and interoperability with SwiftUI.
 
-- Last collected: `2026-11-03T16:26:50Z`
-- Indexed links shown: **757**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed links shown: **771**
 
 ## Direct-source reading
 
+- [When "Full Screen" Is No Longer Under Your Control - Rethinking Modal Management from a Business Perspective](https://fatbobman.com/en/posts/rethinking-modal-management-from-a-business-perspective) — Fatbobman · article catalogue
+  **Published:** `2026-12-17T14:00:00.000Z`
+  **NeKI brief:** Derives modal or split-pane presentation from task state and available space, using a matrix and priority slots to govern overlaps. Preserves selection and drafts across resizing, and describes a UIKit coordination layer for interactive transitions and dismissal intent.
 - [Size classes inside ArrangementView](https://sarunw.com/posts/arrangementview-inner-size-classes) — Sarunw · article catalogue
   **Published:** `2026-10-26`
   **NeKI brief:** Compares window and pane size classes inside ArrangementView across iOS 27.1 and 27.2. Documents a top-view inconsistency, a nested-container workaround, and matching SwiftUI/UIKit measurements across Duo poses and iPad orientations.
@@ -1687,6 +1690,48 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [My Atomic Design System Journey in a Legacy UIKit App and How a Simple Blue Button Can Fool an AI Agent](https://emredegirmenci.substack.com/p/the-ai-passed-the-snapshot-test-then) — Those Who Swift · Issue 297 — Article · Topics: AI Development · Testing · UIKit
+  **Published:** `2026-12-16T21:30:49.742Z`
+  **NeKI brief:** Demonstrates a UIKit design-token mistake where a snapshot can pass while a price label and button use the same semantic color. Explains how checking the result after a token change exposes the coupling.
+- [iOS 27.1: DeviceHinge](https://antongubarenko.substack.com/p/ios-271-devicehinge) — Those Who Swift · Issue 296 — Article · Topics: Graphics, Media & Games · Swift · SwiftUI
+  **Published:** `2026-12-09T21:30:45.736Z`
+  **NeKI brief:** Uses SwiftUI’s DeviceHinge environment data to respond to the physical hinge angle. Contrasts hinge-aware interaction, such as a game control, with keeping layout clear of the fold.
+- [Still Using UIScreen.main for Layout? Migrating to and Validating Resizable iOS Windows](https://l.fatbobman.com/w0165-04) — Fatbobman’s Swift Weekly · Issue 165 — Article · Topics: UIKit
+  **Published:** `2026-12-07T12:02:36.683Z`
+  **NeKI brief:** Explains how a UIKit migration from UIScreen.main can use the current container and traits for geometry and display scale. Covers staged validation in resizable windows and across scene changes.
+- [Gingham Bench: Exploring the Performance Limits of Table Components on Apple Platforms](https://l.fatbobman.com/w0165-05) — Fatbobman’s Swift Weekly · Issue 165 — Article · Topics: Apple Platform Ecosystem · Performance · Swift
+  **Published:** `2026-12-07T12:02:36.683Z`
+  **NeKI brief:** Publishes comparative benchmarks for live-updating native and custom table views across Apple platforms. Describes measurement setup and the limits of comparing table implementations under different tuning and configuration.
+- [list of what broke on iPhone Duo](https://skarol.dev/posts/getting-your-app-ready-for-iphone-duo?ref=ioscodereview.com) — iOS Code Review · Issue 94 — Article · Topics: Apple Platform Ecosystem · SwiftUI · UIKit
+  **Published:** `2026-11-23T18:47:34.000Z`
+  **NeKI brief:** Uses Lake’s UIKit and SwiftUI migration to expose fixed-phone assumptions: side safe areas, vertical controls, idiom checks and stale geometry. Supplies a three-pose audit and explains what simulator and XCUITest workflows can actually exercise.
+- [How an Animation Gets to the Screen](https://l.fatbobman.com/w0163-02) — Fatbobman’s Swift Weekly · Issue 163 — Article · Topics: Swift · SwiftUI · Testing
+  **Published:** `2026-11-23T12:03:58.692Z`
+  **NeKI brief:** Traces animation work from app code through the Apple rendering stack. Compares UIKit, AppKit, and SwiftUI, relating the framework contracts to recordings and measurements from three platforms.
+- [iOS 27.1: ReservedRegion](https://antongubarenko.substack.com/p/ios-271-reservedregion) — SwiftUI Weekly · SwiftUI Weekly - Issue #244 — Article · Topics: Graphics, Media & Games · Swift · SwiftUI
+  **Published:** `2026-11-23T08:57:42.886Z`
+  **NeKI brief:** Uses reserved-region geometry to keep custom SwiftUI and UIKit content away from the fold and camera cutouts. Demonstrates when the reserved-region API provides information beyond safe-area insets.
+- [iOS 27.1: ReservedRegion](https://antongubarenko.substack.com/p/ios-271-reservedregion?r=21t43r) — Create with Swift · Issue 128 — Article · Topics: Graphics, Media & Games · Swift · SwiftUI
+  **Published:** `2026-11-20T17:00:00.000Z`
+  **NeKI brief:** Uses reserved-region geometry to keep custom SwiftUI and UIKit content away from the fold and camera cutouts. Demonstrates when the reserved-region API provides information beyond safe-area insets.
+- [How SwiftUI Animates, and Where It Is Not Like UIKit](https://aleahim.com/blog/how-swiftui-animates?ref=createwithswift.com) — Create with Swift · Issue 127 — Article · Topics: Swift · SwiftUI · UIKit
+  **Published:** `2026-11-13T19:00:00.000Z`
+  **NeKI brief:** Compares SwiftUI, UIKit and AppKit animations using thread traces, simulator runs and physical devices. Documents platform differences when the main thread is blocked and identifies conclusions that come from measurements rather than a documented implementation contract.
+- [How SwiftUI Animates, and Where It Is Not Like UIKit](https://aleahim.com/blog/how-swiftui-animates) — iOS Dev Weekly · Issue 776 — Article · Topics: Swift · SwiftUI · UIKit
+  **Published:** `13th November 2026`
+  **NeKI brief:** Compares SwiftUI, UIKit and AppKit animations using thread traces, simulator runs and physical devices. Documents platform differences when the main thread is blocked and identifies conclusions that come from measurements rather than a documented implementation contract.
+- [Active ReviewSE-0564Split continuations](https://github.com/apple/swift-evolution/blob/main/proposals/0564-split-continuations.md) — SwiftLee Weekly · Issue 349 — Source repository · Topics: Developer Tools · Personal Essays · Swift
+  **Published:** `2026-11-10T15:04:19.000Z`
+  **NeKI brief:** Separates waiting from resuming in a Swift continuation so cancellation and priority handlers can be scoped to the suspension. Also describes running a resumed task inline when it can stay on the same executor.
+- [How SwiftUI Animates, and Where It Is Not Like UIKit](https://l.fatbobman.com/w0161-05) — Fatbobman’s Swift Weekly · Issue 161 — Article · Topics: Swift · SwiftUI · UIKit
+  **Published:** `2026-11-09T12:04:05.430Z`
+  **NeKI brief:** Compares SwiftUI, UIKit and AppKit animations using thread traces, simulator runs and physical devices. Documents platform differences when the main thread is blocked and identifies conclusions that come from measurements rather than a documented implementation contract.
+- [Assistive Access — iOS Easy Mode, Revisited](https://www.basbroek.nl/assistive-access-revisited?ref=createwithswift.com) — Create with Swift · Issue 126 — Article · Topics: Accessibility · SwiftUI · UIKit
+  **Published:** `2026-11-06T17:00:00.000Z`
+  **NeKI brief:** Shows how UISupportsAssistiveAccess and a dedicated AssistiveAccess scene enable simplified app flows, including UIKit scene routing and previews. Highlights navigation icons and the limitation that third-party setup settings must remain inside the ordinary app.
+- [UIKit from SwiftUI on the iPhone Duo](https://furbo.org/2026/11/03/uikit-from-swiftui-on-the-iphone-duo) — Those Who Swift · Issue 291 — Article · Topics: Swift · SwiftUI · UIKit
+  **Published:** `2026-11-04T21:56:06.117Z`
+  **NeKI brief:** Diagnoses displaced UIKit bar and scroll indicators in a table presented from SwiftUI on iPhone Duo. Follows the inherited SwiftUI safe area across the representable boundary and lets the UIKit controller handle the insets.
 - [Pocket Casts on iPhone Duo](https://kean.blog/post/pocket-casts-iphone-duo) — iOS Dev Weekly · Issue 774 — Article · Topics: AI Development · Product Design · SwiftUI · Testing · UIKit
   **Published:** `30th October 2026`
   **NeKI brief:** Explains Pocket Casts’ adaptation to horizontal safe areas and wider player layouts. Describes agent-driven screenshot sweeps, independent finding review, and acceptance-scenario regression runs, including simulator coverage gaps and nondeterministic testing costs.
@@ -1711,9 +1756,6 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 - [How We Got Duo Support in NetNewsWire](https://netnewswire.blog/2026/10/16/how-we-got-duo-support.html?ref=ioscodereview.com) — iOS Code Review · Issue 92 — Article · Topics: Hardware & Devices · UIKit
   **Published:** `2026-10-20T17:12:00.000Z`
   **NeKI brief:** Attributes NetNewsWire's iPhone Duo support to rebuilding with Xcode 27.1 while already using standard UIKit containers and size classes. Useful evidence for the maintenance benefits of native adaptive controls, with untested edge cases acknowledged.
-- [Assistive Access — iOS Easy Mode, Revisited](https://www.basbroek.nl/assistive-access-revisited?ref=createwithswift.com) — Create with Swift · Issue 124 — Article · Topics: Accessibility · SwiftUI · UIKit
-  **Published:** `2026-10-17T16:00:00.000Z`
-  **NeKI brief:** Shows how UISupportsAssistiveAccess and a dedicated AssistiveAccess scene enable simplified app flows, including UIKit scene routing and previews. Highlights navigation icons and the limitation that third-party setup settings must remain inside the ordinary app.
 - [Exploring _UILiquidLensView](https://livsycode.com/swiftui/exploring-_uiliquidlensview) — iOS Dev Weekly · Issue 772 — Article · Topics: Liquid Glass · UIKit
   **Published:** `16th October 2026`
   **NeKI brief:** Reconstructs the private UIKit lens through Objective-C runtime lookup, lifted-state selectors, and separate content views. A circular-menu experiment clarifies its interaction model while explicitly limiting the technique to research and prototypes.

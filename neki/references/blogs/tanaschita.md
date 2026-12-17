@@ -3,9 +3,33 @@
 Third-party source index. It provides source attribution and routing metadata, not republished article content. Verify article conclusions independently before applying them.
 
 - Archive: [https://tanaschita.com/](https://tanaschita.com/)
-- Last collected: `2026-11-03T16:21:49Z`
-- Indexed entries: **200**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed entries: **206**
 
+- [Making UndoManager observable in SwiftUI](https://tanaschita.com/swiftui-undo-redo-observable-wrapper)
+  **Published:** `2026-12-14`
+  **Topics:** Foundation & Data Formats · Observation & State Management · SwiftUI
+  **NeKI brief:** Wraps a shared UndoManager in a main-actor observable model. Undo-group and undo/redo notifications keep button availability synchronized across controls while the system manager retains responsibility for grouping.
+- [Supporting undo and redo in SwiftUI](https://tanaschita.com/swiftui-undo-redo)
+  **Published:** `2026-12-07`
+  **Topics:** Foundation & Data Formats · Observation & State Management · SwiftUI
+  **NeKI brief:** Makes a color edit reversible with the environment's UndoManager. Calling the same model method during undo registers its inverse as redo, and manager notifications refresh the availability of custom controls.
+- [Restoring UI state with SceneStorage in SwiftUI](https://tanaschita.com/swiftui-scene-storage)
+  **Published:** `2026-11-30`
+  **Topics:** Navigation & Deep Linking · Observation & State Management · SwiftUI
+  **NeKI brief:** Compares @SceneStorage with view-local @State and shared @AppStorage using a document search query and sort choice. Shows why a restored scene can maintain its own values independently of other windows.
+- [Drag and drop reordering in SwiftUI grids](https://tanaschita.com/swiftui-drag-to-reorder)
+  **Published:** `2026-11-23`
+  **Topics:** Observation & State Management · SwiftUI
+  **NeKI brief:** Adds iOS 27 drag reordering to a LazyVGrid with reorderable and reorderContainer. Applies the ReorderDifference to a stable-ID array by removing moved items before finding their destination.
+- [Managing scroll position in SwiftUI](https://tanaschita.com/swiftui-scroll-position)
+  **Published:** `2026-11-16`
+  **Topics:** Hardware & Devices · SwiftUI
+  **NeKI brief:** Binds a photo grid to an ID-based ScrollPosition for reading the visible item and jumping to an item or edge. Stable photo IDs also give SwiftUI a way to retain context across grid reflow.
+- [Presenting contextual controls with SwiftUI's inspector](https://tanaschita.com/swiftui-inspector)
+  **Published:** `2026-11-09`
+  **Topics:** Hardware & Devices · SwiftUI
+  **NeKI brief:** Builds a contextual inspector that adapts between a trailing column and a sheet. The author reports iOS 27.2 issues with reopening after swipe dismissal, column width, and programmatic detent changes.
 - [Adapting SwiftUI layouts for iPhone Duo](https://tanaschita.com/iphone-duo-adaptive-swiftui-layouts)
   **Published:** `2026-11-02`
   **Topics:** Hardware & Devices · Navigation & Deep Linking · SwiftUI

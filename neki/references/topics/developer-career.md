@@ -4,11 +4,14 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** Career development, workplace practice, communication, learning, leadership, and sustainable engineering habits.
 
-- Last collected: `2026-11-03T16:26:50Z`
-- Indexed links shown: **267**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed links shown: **277**
 
 ## Direct-source reading
 
+- [A Few Reflections on Learning and Building with AI Agents Over the Past Few Months](https://fatbobman.com/en/posts/learning-and-building-with-ai-agents) — Fatbobman · article catalogue
+  **Published:** `2026-12-09T14:00:00.000Z`
+  **NeKI brief:** Describes learning Swift through project-specific agent experiments, using Swift packages to enforce architecture boundaries, and verifying behavior across tests and devices. A folding-screen layout feedback loop illustrates the value of investigating an apparent simulator issue.
 - [The new core skills: agentic engineering at Granola](https://blog.jacobstechtavern.com/p/the-new-core-skills) — Jacob’s Tech Tavern · newsletter edition
   **Published:** `2026-10-28`
   **NeKI brief:** Reflects on parallel agent work at Granola through concrete verification and review routines. Connects stacked changes, screenshots, and system-design ownership with the attention budget needed to avoid accumulating knowledge debt while implementation becomes faster.
@@ -242,15 +245,42 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
-- [Guidelines and Guardrails Belong in Git](https://allenpike.com/2026/in-repo-agent-instructions) — SwiftLee Weekly · Issue 348 — Article · Topics: AI Development · Code Quality · Developer Career & Practice
-  **Published:** `2026-11-03T15:05:23.000Z`
+- [Lifetime purchase while a subscription is active](https://roland.leth.ro/blog/tech/lifetime-purchase-while-a-subscription-is-active) — SwiftLee Weekly · Issue 353 — Article · Topics: App Distribution & Store Operations · Developer Career & Practice
+  **Published:** `2026-12-08T15:04:58.000Z`
+  **NeKI brief:** Uses StoreKit renewal state and billing-retry information to detect a subscription that may still charge after a lifetime purchase. Shows how to guide people to Apple’s subscription-management sheet and cover purchases made outside the app.
+- [Some Thoughts on Development: Engineering Governance for Medium and Large AI-Driven Projects (Part 1)](https://l.fatbobman.com/w0165-06) — Fatbobman’s Swift Weekly · Issue 165 — Article · Topics: AI Development · Architecture · Developer Career & Practice
+  **Published:** `2026-12-07T12:02:36.683Z`
+  **NeKI brief:** Discusses failure modes observed when coding agents work on larger codebases and ways to constrain decisions during planning. This first part focuses on engineering governance before implementation and calibration.
+- [version 1.0 in 2016](https://blog.cocoapods.org/CocoaPods-1.0) — iOS Dev Weekly · Issue 779 — Article · Topics: Developer Career & Practice · Objective-C & Cocoa · Swift
+  **Published:** `4th December 2026`
+  **NeKI brief:** This release announcement introduces CocoaPods 1.0 and the maturation of dependency management for Apple-platform projects. It provides historical context for the workflows and compatibility expectations that shaped modern Swift and Objective-C package integration.
+- [Localhero](https://localhero.ai/) — iOS Dev Tools · iOS Dev Tools: PreviewMD, Drew's Xcode MCP Server, ShotLingo, Echobell — Article · Topics: AI Development · Developer Career & Practice
+  **Published:** `2026-12-03T18:01:59.448Z`
+  **NeKI brief:** Puts machine-generated translation changes into pull requests and exposes a separate web review workflow. Explains how teams can edit strings in context before accepting the changes.
+- [How to Be a 10x Engineer in 2027 and Beyond](https://serce.me/posts/2026-11-19-how-to-become-a-10x-engineer-in-2027-and-beyond) — Those Who Swift · Issue 294 — Article · Topics: AI Development · Developer Career & Practice · Personal Essays
+  **Published:** `2026-11-25T21:32:46.071Z`
+  **NeKI brief:** An engineering career essay about improving impact with AI tools. The author argues that understanding constraints and choosing valuable work matter more than running a larger number of agents.
+- [Heimdall: Managing App Store Connect Safely with AI Agents](https://l.fatbobman.com/w0162-08) — Fatbobman’s Swift Weekly · Issue 162 — Article · Topics: AI Development · App Distribution & Store Operations · Developer Career & Practice
+  **Published:** `2026-11-16T12:01:24.364Z`
+  **NeKI brief:** Documents an App Store Connect and App Store Server API integration arranged by functional profiles. Describes read-only operation, write confirmation, and audit history for authorized account administration.
+- [Hunger Beats Tenure: Advice for Junior Engineers](https://go.peterfriese.dev/code-hunger-beats-tenure?s=web&t=ext) — Not only Swift · Issue 110 — Article · Topics: Developer Career & Practice
+  **Published:** `2026-11-10`
+  **NeKI brief:** Describes an engineering hiring manager’s move away from traditional coding interviews and emphasizes curiosity, initiative, and learning speed for junior applicants.
+- [Reflex: an architecture for building mobile apps with agents](https://go.peterfriese.dev/ai-shopify-reflex-architecture?s=web&t=ext) — Not only Swift · Issue 110 — Article · Topics: AI Development · Architecture · Objective-C & Cocoa
+  **Published:** `2026-11-10`
+  **NeKI brief:** Describes Shopify’s use of a shared behavior suite to validate native app logic across iOS and Android without requiring an emulator for each test.
+- [Cognitive Forces](https://massicotte.org/blog/cognitve-forces) — Those Who Swift · Issue 291 — Article · Topics: AI Development · Developer Career & Practice
+  **Published:** `2026-11-04T21:56:06.117Z`
+  **NeKI brief:** Reflects on the way human limits shape the complexity of systems engineers build. Examines what changes when agents can produce software faster than their operators can understand it, and why technical judgment remains difficult to substitute.
+- [Guidelines and Guardrails Belong in Git](https://allenpike.com/2026/in-repo-agent-instructions) — Those Who Swift · Issue 291 — Article · Topics: AI Development · Code Quality · Developer Career & Practice
+  **Published:** `2026-11-04T21:56:06.117Z`
   **NeKI brief:** Argues for versioning team agent guidance alongside deterministic checks, reproducible environments, and review ownership. Explains graduated lint feedback, ratchets, and session observability as ways to improve shared behavior without bloating global instructions.
+- [Closing Up: Why I’m making some of my projects closed-source](https://danielsaidi.com/blog/2026/10/29/closing-up-why-i-m-making-some-of-my-projects-closed-source) — Those Who Swift · Issue 291 — Article · Topics: AI Development · Developer Career & Practice · Developer Community & Business
+  **Published:** `2026-11-04T21:56:06.117Z`
+  **NeKI brief:** Explains a maintainer’s move from permissive open-source libraries to licensed commercial versions amid maintenance fatigue and AI reuse. Clarifies that archived MIT releases remain available, while future maintenance and feature access follow a different model.
 - [Bring Receipts](https://kean.blog/post/pr-reviews-are-for-humans) — SwiftLee Weekly · Issue 348 — Article · Topics: AI Development · Code Quality · Developer Career & Practice · Testing
   **Published:** `2026-11-03T15:05:23.000Z`
   **NeKI brief:** Moves agent code review and evidence gathering before opening a pull request. Describes reproduced failures, before-and-after artifacts, independent integration review, and risk tiers that increase human scrutiny for critical areas while preserving merge responsibility.
-- [Closing Up: Why I’m making some of my projects closed-source](https://danielsaidi.com/blog/2026/10/29/closing-up-why-i-m-making-some-of-my-projects-closed-source) — SwiftLee Weekly · Issue 348 — Article · Topics: AI Development · Developer Career & Practice · Developer Community & Business
-  **Published:** `2026-11-03T15:05:23.000Z`
-  **NeKI brief:** Explains a maintainer’s move from permissive open-source libraries to licensed commercial versions amid maintenance fatigue and AI reuse. Clarifies that archived MIT releases remain available, while future maintenance and feature access follow a different model.
 - [vibecodetown](https://sixcolors.com/post/2026/10/sorry-new-developers-its-vibecodetown) — iOS Dev Weekly · Issue 774 — Article · Topics: AI Development · Developer Career & Practice · Developer Community & Business
   **Published:** `30th October 2026`
   **NeKI brief:** Examines how AI-written outreach and a flood of quickly built apps affect discovery for independent developers. Separates code generation from sustained debugging and support, and argues that credible differentiation becomes harder as promotional volume rises.

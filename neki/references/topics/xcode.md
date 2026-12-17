@@ -4,11 +4,20 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** Xcode, builds, signing, debugging, tooling, CI, and developer workflows.
 
-- Last collected: `2026-11-03T16:26:50Z`
-- Indexed links shown: **1489**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed links shown: **1519**
 
 ## Direct-source reading
 
+- [xctrace: Parse Xcode Instruments Traces with AI Agents](https://www.avanderlee.com/ai-development/xctrace-parse-xcode-instruments-traces-with-ai-agents) — Antoine van der Lee articles · article catalogue
+  **Published:** `2026-11-30T11:05:00+00:00`
+  **NeKI brief:** Compares three agent analyses of the same Instruments trace and finds recurring export overhead and inconsistent secondary findings. Extracts and ranks the measurements with reusable code, then gives the agent a compact result to investigate.
+- [Xcode MCP vs xcodebuild: Build Speed Compared - SwiftLee](https://www.avanderlee.com/ai-development/xcode-mcp-vs-xcodebuild) — Antoine van der Lee articles · article catalogue
+  **Published:** `2026-11-23T14:54:13+00:00`
+  **NeKI brief:** Benchmarks Xcode MCP builds and tests against xcodebuild on one project and machine. Separates small repeated runs, full test suites, structured diagnostics and the cache effects of switching tools in the same worktree.
+- [Letting Claude Code Drive Xcode: Setting Up the Xcode MCP Server](https://martiancraft.com/blog/2026/11/xcode-mcp-server-setup-guide) — MartianCraft · article catalogue
+  **Published:** `2026-11-04`
+  **NeKI brief:** Walks through connecting Claude Code and Claude Desktop to a running Xcode workspace via mcpbridge. Covers enabling agent access, selecting an IDE instance, and checking the active scheme, build results or SwiftUI preview through the bridge.
 - [Agent hooks in Claude Code, Cursor, and Codex explained](https://www.avanderlee.com/ai-development/agent-hooks-claude-code-cursor-codex) — Antoine van der Lee articles · article catalogue
   **Published:** `2026-11-02`
   **NeKI brief:** Explains event-driven agent hooks through a build-output filtering example and compares configuration across three coding tools. Discusses when scripts can block actions, how failure behavior and timeouts matter, and why recurring stop hooks need limits.
@@ -2013,6 +2022,87 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [iOS App Icon Generator](https://appicons.co/app-icon-generator) — iOS Dev Tools · iOS Dev Tools: Appbooks, SwiftUI HIG Skill, iOS App Icon Generator, Git Pushups — Article · Topics: Liquid Glass · Xcode
+  **Published:** `2026-12-17T17:30:42.077Z`
+  **NeKI brief:** Creates a classic Xcode AppIcon asset set from pasted or uploaded artwork in the browser. The output includes an asset manifest, while layered Liquid Glass icons require a separate Icon Composer workflow.
+- [Don’t Miss These Must-Have Verification Tools for Agentic iOS App Development](https://www.natashatherobot.com/p/verification-tools-for-agentic-ios-app-development) — Those Who Swift · Issue 297 — Article · Topics: AI Development · Swift · Xcode
+  **Published:** `2026-12-16T21:30:49.742Z`
+  **NeKI brief:** Surveys iOS verification tools for coding agents, including Xcode’s MCP tools, simulator checks, accessibility review skills, and SwiftLint.
+- [Control the iOS Simulator on a Mac Mini Remotely](https://www.rocketsim.app/blog/control-ios-simulator-mac-mini-remotely) — SwiftLee Weekly · Issue 354 — Article · Topics: Developer Tools · Xcode
+  **Published:** `2026-12-15T15:05:07.000Z`
+  **NeKI brief:** Shows how to run an interactive Simulator preview on a development Mac mini and open it from another Mac. Covers LAN setup, browser input, and when a private network is needed for remote access.
+- [App Icon Generator](https://bestlatestapps.com/tools/app-icon-generator) — iOS Dev Tools · iOS Dev Tools: DuoKit, Liquid Glass Design, App Icon Generator , IPA-Decrypt — Article · Topics: Cross-Platform & Web · Testing · Xcode
+  **Published:** `2026-12-10T17:30:41.100Z`
+  **NeKI brief:** Builds app icons from artwork, drawn backgrounds, or system-style glyphs, with separate previews for default, dark and tinted appearances.
+- [MacOS Cleaner](https://github.com/AlexTkDev/MacOSCleaner) — iOS Dev Tools · iOS Dev Tools: DuoKit, Liquid Glass Design, App Icon Generator , IPA-Decrypt — Source repository · Topics: Developer Tools · Swift · SwiftUI
+  **Published:** `2026-12-10T17:30:41.100Z`
+  **NeKI brief:** Documents an open-source SwiftUI utility for macOS storage cleanup and application removal. Its README states Apple silicon and macOS requirements, preview-before-delete behavior, and use of Trash by default.
+- [version 1.0 in 2016](https://blog.cocoapods.org/CocoaPods-1.0) — iOS Dev Weekly · Issue 779 — Article · Topics: Developer Career & Practice · Objective-C & Cocoa · Swift
+  **Published:** `4th December 2026`
+  **NeKI brief:** This release announcement introduces CocoaPods 1.0 and the maturation of dependency management for Apple-platform projects. It provides historical context for the workflows and compatibility expectations that shaped modern Swift and Objective-C package integration.
+- [Drew's Xcode MCP Server](https://github.com/drewster99/drews-xcode-mcp) — iOS Dev Tools · iOS Dev Tools: PreviewMD, Drew's Xcode MCP Server, ShotLingo, Echobell — Source repository · Topics: AI Development · Apple Platform Ecosystem · Xcode
+  **Published:** `2026-12-03T18:01:59.448Z`
+  **NeKI brief:** Documents an Xcode MCP server under its current name and distinguishes it from the similarly named projects and the MCP integration shipped with Xcode.
+- [The Best-in-Class iOS Book Series](https://www.bestinclassiosapp.com/) — SwiftLee Weekly · Issue 352 — Article · Topics: Accessibility · Combine & Reactive Programming · Product Design
+  **Published:** `2026-12-01T15:07:17.000Z`
+  **NeKI brief:** Routes to the freely released five-book series on accessibility, design, user experience, iOS frameworks, and development tools. The publisher page provides PDF, EPUB, and sample Xcode project downloads.
+- [we're now using 79x fewer tokens than Xcode MCP for Simulator navigation](https://www.rocketsim.app/blog/testing-ai-agents-ios-simulator) — SwiftLee Weekly · Issue 352 — Tutorial · Topics: Accessibility · AI Development · Testing
+  **Published:** `2026-12-01T15:07:17.000Z`
+  **NeKI brief:** Benchmarks agent-driven Simulator interactions against a deterministic test app. Uses repeated labels, sparse accessibility data, and visually ambiguous screens to separate tool limitations from inconsistent model decisions.
+- [SwiftUI @State Is Now a Macro in Xcode 27 - Lazy Initialization and Migration](https://www.sagarunagar.com/blog/swiftui-state-macro-xcode-27?ref=createwithswift.com) — Create with Swift · Issue 129 — Article · Topics: Macros & Metaprogramming · Swift · Xcode
+  **Published:** `2026-11-27T18:00:00.000Z`
+  **NeKI brief:** Explains the move from a property wrapper to an Xcode 27 SwiftUI macro for State. Examines observable reference initialization and initializer forms affected by the change.
+- [Working With AGENTS.md: What I Learned](https://azamsharp.com/2026/11/12/working-with-agents-md-what-i-learned.html) — Those Who Swift · Issue 294 — Article · Topics: Cross-Platform & Web · Testing · Xcode
+  **Published:** `2026-11-25T21:32:46.071Z`
+  **NeKI brief:** Experiments with repository instructions for Codex in Xcode. Observes how the agent applies conventions when AGENTS.md changes during a conversation.
+- [xcmutate: Mutation Testing for Swift](https://forums.swift.org/t/i-built-a-mutation-testing-tool-for-swift-to-check-whether-ai-written-tests-actually-test-anything/91043) — Those Who Swift · Issue 294 — Article · Topics: AI Development · Swift · Testing
+  **Published:** `2026-11-25T21:32:46.071Z`
+  **NeKI brief:** Introduces xcmutate, which changes source expressions and reruns tests to see whether they detect the behavioral change. The discussion covers screening changed code and sharing work across CI jobs.
+- [SwiftUI @State Is Now a Macro in Xcode 27](https://www.sagarunagar.com/blog/swiftui-state-macro-xcode-27) — Those Who Swift · Issue 294 — Article · Topics: Macros & Metaprogramming · Swift · Xcode
+  **Published:** `2026-11-25T21:32:46.071Z`
+  **NeKI brief:** Explains the move from a property wrapper to an Xcode 27 SwiftUI macro for State. Examines observable reference initialization and initializer forms affected by the change.
+- [What if you dump an Xcode Instruments trace file into an agent?](https://www.youtube.com/watch?v=3IEere1pCdI) — SwiftLee Weekly · Issue 351 — Video · Topics: Performance · Xcode
+  **Published:** `2026-11-24T15:09:34.000Z`
+  **NeKI brief:** Do iOS talk on extracting stable performance findings from an Instruments trace. Chapters compare three agent prompts with structured parsing and explain the benchmark’s time and context limits.
+- [Xcode Instruments: Profile, Fix, and Verify Performance](https://www.avanderlee.com/debugging/xcode-instruments-time-profiler?ref=createwithswift.com) — Create with Swift · Issue 128 — Article · Topics: Developer Tools · Performance · Xcode
+  **Published:** `2026-11-20T17:00:00.000Z`
+  **NeKI brief:** Uses Instruments Time Profiler to record call stacks, identify hot methods, and verify optimizations against measured samples. The workflow favors profiling representative workloads over guessing.
+- [Blacksmith Testbox for iOS development](https://rizwan.dev/blog/2026-11-14_blacksmith-testbox-for-ios) — Those Who Swift · Issue 293 — Article · Topics: Dependency Injection · Developer Tools · Testing
+  **Published:** `2026-11-18T21:45:32.263Z`
+  **NeKI brief:** Exercises an iOS build and localized Simulator screenshot sweep on a persistent cloud GitHub Actions runner. Explains the use of repository setup and dependencies, a failed initial macOS configuration, and the trade-offs of shell access without Xcode’s visual tools.
+- [Breakpoints Go Grey When You Turn On the Xcode Compile Cache](https://l.fatbobman.com/w0162-02) — Fatbobman’s Swift Weekly · Issue 162 — Article · Topics: Xcode
+  **Published:** `2026-11-16T12:01:24.364Z`
+  **NeKI brief:** Traces unresolved debug breakpoints in a Tuist and Xcode 27 setup to missing source-path mappings when compilation caching changes paths in debug information. Shows how to verify the diagnosis in LLDB.
+- [Image Attachments](https://github.com/swiftlang/swift-evolution/blob/main/proposals/testing/0014-image-attachments-in-swift-testing-apple-platforms.md) — iOS Dev Weekly · Issue 776 — Source repository · Topics: Apple Platform Ecosystem · Swift · Testing
+  **Published:** `13th November 2026`
+  **NeKI brief:** The implemented Swift Testing proposal describes attaching images to test results on Apple platforms, with report integration and examples of supported attachment inputs.
+- [Poses](https://github.com/naftaly/poses) — iOS Dev Tools · iOS Dev Tools: Poses, AppDrift, App Discovery Radar, Screenshot Size Validator — Source repository · Topics: Developer Tools · Objective-C & Cocoa · Testing
+  **Published:** `2026-11-12T17:31:04.286Z`
+  **NeKI brief:** Documents a test helper that sets named hinge poses in an iPhone Duo simulator. Includes its Xcode runtime requirements, a simulator self-test and a distinction between the helper and an Apple-supported automation interface.
+- [Sluice](https://sluiceapp.com/) — iOS Dev Tools · iOS Dev Tools: Poses, AppDrift, App Discovery Radar, Screenshot Size Validator — Article · Topics: macOS & AppKit · Xcode
+  **Published:** `2026-11-12T17:31:04.286Z`
+  **NeKI brief:** Explains a scheduled Mac cleanup workflow through a case where build data filled a release machine. Use the vendor page to identify the classes of cache and workspace data it targets.
+- [Offstage Cloud](https://offstage.cloud/) — iOS Dev Tools · iOS Dev Tools: Poses, AppDrift, App Discovery Radar, Screenshot Size Validator — Article · Topics: AI Development · Security & Privacy · Testing
+  **Published:** `2026-11-12T17:31:04.286Z`
+  **NeKI brief:** Describes agent-initiated builds and simulator interactions on hosted Macs. Its examples include replaying a remote test run to see what happened in the simulated app.
+- [The simulator is crackling again: what changed with Device Hub and how to fix it](https://skarol.dev/posts/simulator-audio-crackle) — Those Who Swift · Issue 292 — Article · Topics: Navigation & Deep Linking · Xcode
+  **Published:** `2026-11-11T21:30:49.723Z`
+  **NeKI brief:** Traces recurring Simulator audio crackle to per-device routing under Device Hub. Checks what survives reboot, cloning and erasing a Simulator, then presents a workaround for setting a virtual audio output on newly booted devices.
+- [Showing a Bundled Help Guide in Your SwiftUI App](https://swiftdevjournal.com/posts/show-help-guide-swiftui) — Those Who Swift · Issue 292 — Article · Topics: Cross-Platform & Web · Swift · SwiftUI
+  **Published:** `2026-11-11T21:30:49.723Z`
+  **NeKI brief:** Bundles a static HTML help guide with a SwiftUI app and resolves its start page from the app resources. Explains folder inclusion in Xcode and loading the local content in a web view on iOS or macOS.
+- [apple/xcode-project-format](https://go.peterfriese.dev/swift-xcode-project-format?s=web&t=ext) — Not only Swift · Issue 110 — Article · Topics: App Intents & System Surfaces · Swift · Xcode
+  **Published:** `2026-11-10`
+  **NeKI brief:** Provides Apple's Swift library for reading, writing, and manipulating Xcode's JSON-based project.xcproj files. Use it to inspect the format's actual schema and supported transformations rather than reverse-engineering generated JSON.
+- [Xcode Code Snippets - Automate Boilerplate with Placeholders](https://www.sagarunagar.com/blog/xcode-code-snippets-boilerplate?ref=createwithswift.com) — Create with Swift · Issue 126 — Article · Topics: Swift · Testing · Xcode
+  **Published:** `2026-11-06T17:00:00.000Z`
+  **NeKI brief:** Builds reusable Xcode snippets with editable placeholders and completion shortcuts. Explains how to select a scope and track useful snippets with the team.
+- [simulator-use](https://simulator-use.dev/) — iOS Dev Tools · iOS Dev Tools: Push Notification Tester, Rejection Decoder, simulator-use — Article · Topics: Accessibility · AI Development · Xcode
+  **Published:** `2026-11-05T19:19:04.493Z`
+  **NeKI brief:** Documents a simulator-control interface for building an app, reading accessibility labels and interacting with visible controls. Publishes benchmark context and comparisons for evaluating persistent versus per-call engine startup.
+- [Xcode 27.3 adds GitHub Copilot to its built-in coding assistant](https://9to5mac.com/2026/11/03/xcode-27-3-adds-github-copilot-to-its-built-in-coding-assistant) — Those Who Swift · Issue 291 — Article · Topics: AI Development · Developer Tools · Xcode
+  **Published:** `2026-11-04T21:56:06.117Z`
+  **NeKI brief:** Reports that the Xcode 27.3 beta adds GitHub Copilot to the built-in assistant and several task-specific skills. Notes the planned switch from XIP to Apple Encrypted Archive for later Xcode distribution.
 - [SwiftUI Performance: Find Redraws in Xcode Instruments](https://l.fatbobman.com/w0160-2) — Fatbobman’s Swift Weekly · Issue 160 — Article · Topics: Performance · SwiftUI · Xcode
   **Published:** `2026-11-02T12:03:05.007Z`
   **NeKI brief:** Profiles a focused interaction with Instruments' SwiftUI template, then follows View Body Updates from hierarchy totals to individual durations and root causes. Distinguishes expensive updates from frequent cheap redraws and calls for repeat measurements after changes.

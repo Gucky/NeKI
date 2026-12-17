@@ -4,8 +4,8 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** Combine publishers, subscribers, operators, and reactive-programming techniques.
 
-- Last collected: `2026-10-02T13:36:35Z`
-- Indexed links shown: **152**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed links shown: **160**
 
 ## Direct-source reading
 
@@ -61,6 +61,30 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [Quite Handy](https://quitehandy.app/) — iOS Dev Tools · iOS Dev Tools: Appbooks, SwiftUI HIG Skill, iOS App Icon Generator, Git Pushups — Article · Topics: App Intents & System Surfaces · Combine & Reactive Programming · Developer Tools
+  **Published:** `2026-12-17T17:30:42.077Z`
+  **NeKI brief:** Combines local screen markup with color sampling, contrast checks, OCR and captures on macOS. Its public guide explains keyboard triggers for drawing and spotlighting interface details during a review.
+- [The Best-in-Class iOS Book Series](https://www.bestinclassiosapp.com/) — SwiftLee Weekly · Issue 352 — Article · Topics: Accessibility · Combine & Reactive Programming · Product Design
+  **Published:** `2026-12-01T15:07:17.000Z`
+  **NeKI brief:** Routes to the freely released five-book series on accessibility, design, user experience, iOS frameworks, and development tools. The publisher page provides PDF, EPUB, and sample Xcode project downloads.
+- [PriceCopilot](https://pricecopilot.app/en) — iOS Dev Tools · iOS Dev Tools: App Store Preview Video Checker, PriceCopilot, AppScreen, Codex Desk — Article · Topics: AI Development · App Distribution & Store Operations · Combine & Reactive Programming
+  **Published:** `2026-11-26T17:30:35.647Z`
+  **NeKI brief:** Organizes App Store prices by territory and combines that view with tools for managing offers and codes. Treat the market comparisons as inputs for research rather than a record of App Store requirements.
+- [Migrating 10,000 tests from XCTest to Swift Testing](https://engineering.depop.com/from-xctest-to-swift-testing-migrating-10-000-unit-tests-at-depop-4bc0b438eb12) — iOS CI Newsletter · Issue 98 — Article · Topics: AI Development · Swift · Testing
+  **Published:** `2026-11-25T00:00:00.000Z`
+  **NeKI brief:** Describes Depop's migration of roughly 10,000 unit tests using a syntax-based converter and portable assertions. Covers in-process parallelism, data races, and the CI failures the team saw during rollout.
+- [Active ReviewSE-0569Move `TopLevelEncoder` and `TopLevelDecoder` to the standard library](https://github.com/apple/swift-evolution/blob/main/proposals/0569-move-toplevelencoder-and-topleveldecoder-to-the-stdlib.md) — SwiftLee Weekly · Issue 351 — Source repository · Topics: Combine & Reactive Programming · Developer Tools · Swift
+  **Published:** `2026-11-24T15:09:34.000Z`
+  **NeKI brief:** Proposes moving TopLevelEncoder and TopLevelDecoder from Combine to the Swift standard library so generic Codable code can use them across platforms.
+- [AppDrift](https://appdrift.co/) — iOS Dev Tools · iOS Dev Tools: Poses, AppDrift, App Discovery Radar, Screenshot Size Validator — Article · Topics: App Distribution & Store Operations · Combine & Reactive Programming · Objective-C & Cocoa
+  **Published:** `2026-11-12T17:31:04.286Z`
+  **NeKI brief:** Combines per-country keyword research with editing and localizing store records. Describes keeping keyword popularity and the corresponding listing draft in the same workspace.
+- [The AI Assistant Paradox: Apple Can Build the Platform, but Can It Convince Developers?](https://l.fatbobman.com/w0161-08) — Fatbobman’s Swift Weekly · Issue 161 — Article · Topics: AI Development · App Intents & System Surfaces · Combine & Reactive Programming
+  **Published:** `2026-11-09T12:04:05.430Z`
+  **NeKI brief:** Compares operating-system-integrated and independent AI assistants through permissions, user trust, and third-party platform incentives. Examines whether developer adoption follows naturally from platform access.
+- [How to Use Communication Patterns in Swift](https://go.peterfriese.dev/swift-how-to-use-communication-pattern-in-swift?s=web&t=ext) — Not only Swift · Issue 109 — Article · Topics: Combine & Reactive Programming · Concurrency · Swift
+  **Published:** `2026-11-04`
+  **NeKI brief:** Compares delegate callbacks, closures, notifications, Combine, Observation and asynchronous streams as distinct ways to deliver changes across Swift components.
 - [DuoShot](https://ryuamarines-tools.vercel.app/trends/iphone-duo/duoshot) — iOS Dev Tools · iOS Dev Tools: DuoShot, App Availability, Asoly — Article · Topics: Combine & Reactive Programming
   **Published:** `2026-10-01T17:02:01.317Z`
   **NeKI brief:** DuoShot combines inner- and outer-display iPhone Duo screenshots into a launch image locally in the browser. Useful for preparing simple marketing artwork while checking that the generic frames are not official device imagery.

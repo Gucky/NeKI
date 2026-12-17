@@ -4,11 +4,26 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** Unit, UI, Swift Testing, XCTest, test design, and test automation.
 
-- Last collected: `2026-11-03T16:26:50Z`
-- Indexed links shown: **1362**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed links shown: **1432**
 
 ## Direct-source reading
 
+- [A Few Reflections on Learning and Building with AI Agents Over the Past Few Months](https://fatbobman.com/en/posts/learning-and-building-with-ai-agents) — Fatbobman · article catalogue
+  **Published:** `2026-12-09T14:00:00.000Z`
+  **NeKI brief:** Describes learning Swift through project-specific agent experiments, using Swift packages to enforce architecture boundaries, and verifying behavior across tests and devices. A folding-screen layout feedback loop illustrates the value of investigating an apparent simulator issue.
+- [CompilationTesting Case Studies](https://www.pointfree.co/blog/posts/242-compilationtesting-case-studies) — Point-Free · article catalogue
+  **Published:** `2026-12-09T00:00:00Z`
+  **NeKI brief:** Uses CompilationTesting to pin down an unavailable overload's diagnostic, preserve a known compilation issue, and snapshot macro errors and fix-its after type checking. The StructuredQueries examples cover behavior a syntax-only macro test cannot observe.
+- [CompilationTesting 0.1: Now available to everyone](https://www.pointfree.co/blog/posts/241-compilationtesting-0-1-now-available-to-everyone) — Point-Free · article catalogue
+  **Published:** `2026-12-07T00:00:00Z`
+  **NeKI brief:** Introduces the public CompilationTesting release with inline snapshots of compiler diagnostics from Swift snippets. Examples exercise unavailable operators, loaded macro plugins, and compiler settings such as Swift language mode and default actor isolation.
+- [Share iOS Simulator Flows with Designers and QA Engineers](https://www.avanderlee.com/ai-development/share-ios-simulator-flows-with-designers-and-qa-engineers) — Antoine van der Lee articles · article catalogue
+  **Published:** `2026-12-06T18:15:00+00:00`
+  **NeKI brief:** Records replayable Simulator paths as read-only screenshot pages for design and QA, with checkpoint comments and explicit approval before external feedback reaches an agent. Shows when to share a visual flow and when reviewers still need TestFlight.
+- [Xcode MCP vs xcodebuild: Build Speed Compared - SwiftLee](https://www.avanderlee.com/ai-development/xcode-mcp-vs-xcodebuild) — Antoine van der Lee articles · article catalogue
+  **Published:** `2026-11-23T14:54:13+00:00`
+  **NeKI brief:** Benchmarks Xcode MCP builds and tests against xcodebuild on one project and machine. Separates small repeated runs, full test suites, structured diagnostics and the cache effects of switching tools in the same worktree.
 - [What’s New in Swift 6.4?](https://www.kodeco.com/53754585-what-s-new-in-swift-6-4) — Kodeco / Ray Wenderlich archive · article catalogue
   **Published:** `2026-10-30T18:00:16Z`
   **NeKI brief:** Tours Swift 6.4 changes with migration examples for availability checks, memberwise initializers, diagnostics, asynchronous cleanup, and cancellation shielding. Later pages cover XCTest interoperability, weighted progress reporting, and the unified Swift Build toolchain.
@@ -1694,6 +1709,201 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [Issue 1: Accessibility and the iPhone Duo](https://buttondown.com/zerotoaccessible/archive/issue-1-accessibility-and-the-iphone-duo) — Those Who Swift · Issue 297 — Article · Topics: Accessibility · Objective-C & Cocoa · Testing
+  **Published:** `2026-12-16T21:30:49.742Z`
+  **NeKI brief:** Examines whether VoiceOver focus and assistive interactions remain usable when iPhone Duo changes pose or layout. Includes observations from developers who tried accessibility features on the hardware.
+- [My Atomic Design System Journey in a Legacy UIKit App and How a Simple Blue Button Can Fool an AI Agent](https://emredegirmenci.substack.com/p/the-ai-passed-the-snapshot-test-then) — Those Who Swift · Issue 297 — Article · Topics: AI Development · Testing · UIKit
+  **Published:** `2026-12-16T21:30:49.742Z`
+  **NeKI brief:** Demonstrates a UIKit design-token mistake where a snapshot can pass while a price label and button use the same semantic color. Explains how checking the result after a token change exposes the coupling.
+- [GPT-6.3 Models are now available](https://developers.openai.com/api/docs/guides/latest-model) — SwiftLee Weekly · Issue 354 — Article · Topics: Graphics, Media & Games · Testing
+  **Published:** `2026-12-15T15:05:07.000Z`
+  **NeKI brief:** Documents persistent reasoning and native audio and video input, including a workflow for inspecting frames at different sampling rates. Routes developers to model configuration and prompting examples.
+- [Shipping one of the first AlarmKit apps: what the docs don’t tell you](https://l.fatbobman.com/w0166-05) — Fatbobman’s Swift Weekly · Issue 166 — Article · Topics: App Distribution & Store Operations · Testing
+  **Published:** `2026-12-14T12:02:00.956Z`
+  **NeKI brief:** Describes AlarmKit integration problems encountered while shipping a calendar-alarm app, from provisioning to stable alarm identity and reconciliation. The author also reports how they tested idempotence and handled the live alarm budget.
+- [simbox: Run Apple Simulators and Toolchains Near-Natively on Linux](https://l.fatbobman.com/w0166-07) — Fatbobman’s Swift Weekly · Issue 166 — Article · Topics: Dependency Injection · Developer Tools · Product Design
+  **Published:** `2026-12-14T12:02:00.956Z`
+  **NeKI brief:** Documents experimental tooling for replaying and comparing an iOS Simulator build between a Mac worker and Linux runtime. Distinguishes paired-Mac builds, fixture tests, and current physical-device coverage.
+- [swift-compilation-testing](https://github.com/pointfreeco/swift-compilation-testing) — iOS Dev Weekly · Issue 780 — Source repository · Topics: Developer Tools · Swift · Testing
+  **Published:** `11th December 2026`
+  **NeKI brief:** Provides Swift tests that assert whether code compiles and which diagnostics it produces. Rendered diagnostics can be used to record expected type-system and API constraints at the test call site.
+- [near and dear](https://swiftology.io/collections/type-driven-design) — iOS Dev Weekly · Issue 780 — Article · Topics: Swift · Testing
+  **Published:** `11th December 2026`
+  **NeKI brief:** Uses type-driven design to encode domain invariants in Swift, offering patterns for making invalid states harder to represent while weighing stronger modeling against API complexity and migration cost.
+- [App Icon Generator](https://bestlatestapps.com/tools/app-icon-generator) — iOS Dev Tools · iOS Dev Tools: DuoKit, Liquid Glass Design, App Icon Generator , IPA-Decrypt — Article · Topics: Cross-Platform & Web · Testing · Xcode
+  **Published:** `2026-12-10T17:30:41.100Z`
+  **NeKI brief:** Builds app icons from artwork, drawn backgrounds, or system-style glyphs, with separate previews for default, dark and tinted appearances.
+- [Why I Didn’t Ship the On-Device Quiz Generator](https://en.kou-works.jp/blog/on-device-quiz-generator-not-shipped) — Those Who Swift · Issue 296 — Article · Topics: Testing
+  **Published:** `2026-12-09T21:30:45.736Z`
+  **NeKI brief:** Describes an on-device quiz prototype whose questions failed its quality target and whose self-check missed errors. The shipped feature uses NLTagger to generate fill-in-the-blank exercises from transcripts.
+- [Past and Future of macOS Privacy & Security System Settings](https://lapcatsoftware.com/articles/2026/12/2.html) — Those Who Swift · Issue 296 — Article · Topics: Accessibility · Cross-Platform & Web · Security & Privacy
+  **Published:** `2026-12-09T21:30:45.736Z`
+  **NeKI brief:** Compares macOS privacy settings before and after the planned split of Device Control and Data Access. Follow it when checking where authorization for accessibility or protected data is configured.
+- [RocketSim 17: Faster CLI, Blindness app testing](https://www.rocketsim.app/blog/rocketsim-17-flows-capture-editor-iphone-duo) — SwiftLee Weekly · Issue 353 — Article · Topics: Concurrency · Testing
+  **Published:** `2026-12-08T15:04:58.000Z`
+  **NeKI brief:** Documents browser-shared app flows, a capture editor that can pose iPhone Duo screenshots, and Simulator color-vision testing. The launch article also explains how the command-line workflow captures and edits flows.
+- [iCloud Key-Value Store Sync: Merge Rules That Keep Data Safe](https://l.fatbobman.com/w0165-02) — Fatbobman’s Swift Weekly · Issue 165 — Article · Topics: Graphics, Media & Games · Testing
+  **Published:** `2026-12-07T12:02:36.683Z`
+  **NeKI brief:** Designs deterministic merge rules for game progress stored in NSUbiquitousKeyValueStore. Shows how pure merge functions, tie-breakers, and tests address independent edits and externally delivered updates.
+- [PopoverRoute: Bringing Value-Based Routing to SwiftUI Popovers](https://l.fatbobman.com/w0165-07) — Fatbobman’s Swift Weekly · Issue 165 — Article · Topics: Navigation & Deep Linking · Swift · SwiftUI
+  **Published:** `2026-12-07T12:02:36.683Z`
+  **NeKI brief:** Provides a package that registers and presents value-based routes through SwiftUI’s native popover APIs. The source includes examples, tests, and the supported platform versions.
+- [Apple 应用孵化器二期招募开始啦](https://l.fatbobman.com/w0165-09) — Fatbobman’s Swift Weekly · Issue 165 — Article · Topics: Testing
+  **Published:** `2026-12-07T12:02:36.683Z`
+  **NeKI brief:** Publishes the second Apple App Incubator intake, including eligibility for small Apple-platform teams with a published or testable product and the application and selection process.
+- [🧩 How Blackbox ships updates](https://helm-app.com/changelog/shipped-with-helm-blackbox) — iOS CI Newsletter · Issue 99 — Article · Topics: App Distribution & Store Operations · Testing
+  **Published:** `2026-12-06T00:00:00.000Z`
+  **NeKI brief:** Interviews Blackbox's developer about release routines, team coordination, and using a dedicated App Store workflow to ship updates.
+- [[Pitch] Colocated Tests](https://forums.swift.org/t/pitch-colocated-tests/91282) — iOS Dev Weekly · Issue 779 — Article · Topics: Swift · Testing
+  **Published:** `4th December 2026`
+  **NeKI brief:** Proposes allowing SwiftPM tests beside the code they exercise. The forum discussion is evidence of a design under consideration, including questions about access to implementation details and target layout.
+- [The Loss And Rebirth Of Identity](https://build.ms/2026/11/30/the-loss-and-rebirth-of-identity) — iOS Dev Weekly · Issue 779 — Tutorial · Topics: AI Development · Developer Community & Business · Personal Essays
+  **Published:** `4th December 2026`
+  **NeKI brief:** A personal essay about how AI-assisted programming changes the way software developers define their work. It argues for keeping expertise and purpose broader than the act of writing code.
+- [Mobile Agent Testers](https://github.com/pierridotite/mobile-agent-testers) — iOS Dev Tools · iOS Dev Tools: PreviewMD, Drew's Xcode MCP Server, ShotLingo, Echobell — Source repository · Topics: AI Development · Developer Tools · Testing
+  **Published:** `2026-12-03T18:01:59.448Z`
+  **NeKI brief:** Runs parallel mobile UX test scenarios on hosted runners and documents how results become reproducible testing leads. Treat the runner coverage and test-persona results as repository-provided examples.
+- [Cognitive Debt](https://livsycode.com/best-practices/cognitive-debt-keeping-your-codebase-understandable-in-the-age-of-ai) — Those Who Swift · Issue 295 — Article · Topics: AI Development · Testing
+  **Published:** `2026-12-02T21:30:41.804Z`
+  **NeKI brief:** Uses a stale account refresh to show how plausible abstractions can hide which operation owns state. Offers practices for preserving understanding during review of AI-generated changes.
+- [+41%, And Most Of My Tests Lost](https://sebastianroehl.substack.com/p/41-and-most-of-my-tests-lost) — SwiftLee Weekly · Issue 352 — Article · Topics: Testing
+  **Published:** `2026-12-01T15:07:17.000Z`
+  **NeKI brief:** Reviews unsuccessful price, product-page, and ad experiments alongside rising revenue for HabitKit. Describes what still changed in the app and how a monthly review helps track the experiments separately from overall growth.
+- [we're now using 79x fewer tokens than Xcode MCP for Simulator navigation](https://www.rocketsim.app/blog/testing-ai-agents-ios-simulator) — SwiftLee Weekly · Issue 352 — Tutorial · Topics: Accessibility · AI Development · Testing
+  **Published:** `2026-12-01T15:07:17.000Z`
+  **NeKI brief:** Benchmarks agent-driven Simulator interactions against a deterministic test app. Uses repeated labels, sparse accessibility data, and visually ambiguous screens to separate tool limitations from inconsistent model decisions.
+- [xcmutate: diff-driven mutation testing for Swift](https://github.com/RyoHirota68/xcmutate) — iOS Dev Weekly · Issue 778 — Source repository · Topics: Developer Tools · Swift · Testing
+  **Published:** `27th November 2026`
+  **NeKI brief:** Runs tests after modifying candidate expressions in changed Swift code and reports surviving mutations. Examples illustrate how a passing line-coverage check can miss a boundary-value assertion.
+- [I built a mutation testing tool for Swift to check whether AI-written tests actually test anything](https://forums.swift.org/t/i-built-a-mutation-testing-tool-for-swift-to-check-whether-ai-written-tests-actually-test-anything/91043) — iOS Dev Weekly · Issue 778 — Article · Topics: AI Development · Swift · Testing
+  **Published:** `27th November 2026`
+  **NeKI brief:** Introduces xcmutate, which changes source expressions and reruns tests to see whether they detect the behavioral change. The discussion covers screening changed code and sharing work across CI jobs.
+- [DeskFleet](https://www.deskfleet.org/) — iOS Dev Tools · iOS Dev Tools: App Store Preview Video Checker, PriceCopilot, AppScreen, Codex Desk — Article · Topics: Testing
+  **Published:** `2026-11-26T17:30:35.647Z`
+  **NeKI brief:** Presents a shared interface for seeing and collaborating on agent work across a team's machines. Its sample workflow shows an agent acting on an assigned test device and a team member reviewing progress.
+- [WhipDesk](https://whipdesk.com/) — iOS Dev Tools · iOS Dev Tools: App Store Preview Video Checker, PriceCopilot, AppScreen, Codex Desk — Article · Topics: AI Development · Developer Tools · Testing
+  **Published:** `2026-11-26T17:30:35.647Z`
+  **NeKI brief:** Describes self-hosted browser access to local development machines, with support for terminal and desktop agent sessions. The comparison outlines supported agent and machine-access workflows.
+- [KeepMacAwake](https://keepmacawake.com/) — iOS Dev Tools · iOS Dev Tools: App Store Preview Video Checker, PriceCopilot, AppScreen, Codex Desk — Article · Topics: AI Development · macOS & AppKit · Testing
+  **Published:** `2026-11-26T17:30:35.647Z`
+  **NeKI brief:** Controls a timed MacBook wake session for tasks such as builds and exports. The public FAQ explains the supported conditions and distinguishes keeping the computer awake from remote control of the coding agent.
+- [Working With AGENTS.md: What I Learned](https://azamsharp.com/2026/11/12/working-with-agents-md-what-i-learned.html) — Those Who Swift · Issue 294 — Article · Topics: Cross-Platform & Web · Testing · Xcode
+  **Published:** `2026-11-25T21:32:46.071Z`
+  **NeKI brief:** Experiments with repository instructions for Codex in Xcode. Observes how the agent applies conventions when AGENTS.md changes during a conversation.
+- [Native 128-Bit Decimal Floating-Point Arithmetic](https://forums.swift.org/t/native-128-bit-decimal-floating-point-arithmetic/90827) — Those Who Swift · Issue 294 — Article · Topics: Macros & Metaprogramming · Swift · Testing
+  **Published:** `2026-11-25T21:32:46.071Z`
+  **NeKI brief:** Introduces DecimalAnnex, a native Swift implementation of IEEE 754 decimal128 arithmetic. The author compares storage, special values, precision, and performance with other decimal libraries.
+- [How We Rebuilt the Shopify App in 12 Weeks](https://shopify.engineering/shopify-app-rebuild) — Those Who Swift · Issue 294 — Article · Topics: Cross-Platform & Web · Swift · Testing
+  **Published:** `2026-11-25T21:32:46.071Z`
+  **NeKI brief:** Describes Shopify’s migration from React Native to Swift and Kotlin and the review, simulator, and test workflows used to validate agent-generated code across a large app.
+- [Migrating 10,000 tests from XCTest to Swift Testing](https://engineering.depop.com/from-xctest-to-swift-testing-migrating-10-000-unit-tests-at-depop-4bc0b438eb12) — iOS CI Newsletter · Issue 98 — Article · Topics: AI Development · Swift · Testing
+  **Published:** `2026-11-25T00:00:00.000Z`
+  **NeKI brief:** Describes Depop's migration of roughly 10,000 unit tests using a syntax-based converter and portable assertions. Covers in-process parallelism, data races, and the CI failures the team saw during rollout.
+- [Make Shared Test Helpers Fail In XCTest And Swift Testing](https://www.theswift.dev/posts/make-shared-test-helpers-fail-in-xctest-and-swift-testing) — SwiftLee Weekly · Issue 351 — Article · Topics: Swift · Testing
+  **Published:** `2026-11-24T15:09:34.000Z`
+  **NeKI brief:** Builds a migration fixture for shared XCTest and Swift Testing assertions. Shows how the Swift 6.4 test interoperation setting changes failure reporting and how to verify that both frameworks point to the caller.
+- [How an Animation Gets to the Screen](https://l.fatbobman.com/w0163-02) — Fatbobman’s Swift Weekly · Issue 163 — Article · Topics: Swift · SwiftUI · Testing
+  **Published:** `2026-11-23T12:03:58.692Z`
+  **NeKI brief:** Traces animation work from app code through the Apple rendering stack. Compares UIKit, AppKit, and SwiftUI, relating the framework contracts to recordings and measurements from three platforms.
+- [Syncnext: Real-Time Video Frame Interpolation on Apple TV](https://l.fatbobman.com/w0163-03) — Fatbobman’s Swift Weekly · Issue 163 — Article · Topics: Graphics, Media & Games · Performance · Testing
+  **Published:** `2026-11-23T12:03:58.692Z`
+  **NeKI brief:** Tests real-time video interpolation approaches on physical Apple TV hardware. Compares format and device constraints, optical-flow quality, and frame-time evidence for representative content.
+- [I gave Claude a Mac mini…](https://l.fatbobman.com/w0163-06) — Fatbobman’s Swift Weekly · Issue 163 — Article · Topics: Testing
+  **Published:** `2026-11-23T12:03:58.692Z`
+  **NeKI brief:** Describes separating local iOS coding from remote simulator work on another Mac. Discusses how queueing, selective test runs, and headless tool access affected the author’s workflow.
+- [Preview: Embedded Swift support in Swift Testing](https://forums.swift.org/t/preview-embedded-swift-support-in-swift-testing/90281) — Those Who Swift · Issue 293 — Article · Topics: Graphics, Media & Games · Swift · Testing
+  **Published:** `2026-11-18T21:45:32.263Z`
+  **NeKI brief:** Demonstrates experimental Embedded Swift support in Swift Testing on WASI and several hardware targets. The preview describes limitations around parallel tests, tests in type extensions and the values that failure messages can display.
+- [96% line coverage, and three questions it can’t answer](https://silentspice.substack.com/p/96-percent-line-coverage-three-questions) — Those Who Swift · Issue 293 — Article · Topics: Swift · Testing
+  **Published:** `2026-11-18T21:45:32.263Z`
+  **NeKI brief:** Audits a heavily covered Swift parser and finds a test that executes code while swallowing errors and asserting nothing. Looks for expected values independently derived from a reference implementation or specification, and suggests reviewing what each test actually promises.
+- [Script the steps of manual QA, not the verdict](https://en.kou-works.jp/blog/scripted-manual-qa-simulator) — Those Who Swift · Issue 293 — Article · Topics: Testing
+  **Published:** `2026-11-18T21:45:32.263Z`
+  **NeKI brief:** Automates release-review setup with a separate XCUITest scheme, controlling Simulator settings and saving screenshots at specific checkpoints. Keeps visual judgment with the reviewer and retains real-device checks for media and iCloud behavior.
+- [A Better Kokoro Voice for iPhone: 5, 10, and 15 Second Core ML Exports](https://adamwulf.me/2026/11/kokoro-coreml-masked-export) — Those Who Swift · Issue 293 — Article · Topics: Testing
+  **Published:** `2026-11-18T21:45:32.263Z`
+  **NeKI brief:** Compares short Core ML windows for Kokoro text-to-speech on iPhone, with listening tests for timing, artifacts and short replies. Explains token masking, inference chunking, and a Float16 compatibility change for Intel Macs.
+- [Hurry Up And Wait](https://benscheirman.com/2026/11/hurry-up-and-wait) — Those Who Swift · Issue 293 — Article · Topics: AI Development · Concurrency · Testing
+  **Published:** `2026-11-18T21:45:32.263Z`
+  **NeKI brief:** Questions productivity claims for AI software factories by following work through scope agreement, validation, deployment and operational feedback. Argues that faster coding can move queues downstream and that delivery improves by addressing the current bottleneck.
+- [I gave Claude a Mac mini...](https://www.natashatherobot.com/p/claude-mac-mini) — Those Who Swift · Issue 293 — Article · Topics: Testing
+  **Published:** `2026-11-18T21:45:32.263Z`
+  **NeKI brief:** Describes moving agent-driven Simulator runs to a rented Mac mini, then adding a queue when parallel Simulators saturated the host. Also records headless build tools and changes to reduce avoidable work in the author’s own test loop.
+- [Blacksmith Testbox for iOS development](https://rizwan.dev/blog/2026-11-14_blacksmith-testbox-for-ios) — Those Who Swift · Issue 293 — Article · Topics: Dependency Injection · Developer Tools · Testing
+  **Published:** `2026-11-18T21:45:32.263Z`
+  **NeKI brief:** Exercises an iOS build and localized Simulator screenshot sweep on a persistent cloud GitHub Actions runner. Explains the use of repository setup and dependencies, a failed initial macOS configuration, and the trade-offs of shell access without Xcode’s visual tools.
+- [#file vs #filePath in Swift Tests - Cleaner, Cacheable Builds](https://www.sagarunagar.com/blog/swift-file-vs-filepath-tests) — Those Who Swift · Issue 293 — Article · Topics: Swift · Testing
+  **Published:** `2026-11-18T21:45:32.263Z`
+  **NeKI brief:** Shows how absolute #filePath strings can make test artifacts depend on the checkout location. Uses #fileID for source labels and distinguishes fixture code that genuinely needs a file path or a bundled resource.
+- [How we rebuilt the Shopify app in 12 weeks](https://l.fatbobman.com/w0162-01) — Fatbobman’s Swift Weekly · Issue 162 — Article · Topics: Cross-Platform & Web · Swift · Testing
+  **Published:** `2026-11-16T12:01:24.364Z`
+  **NeKI brief:** Describes Shopify’s migration from React Native to Swift and Kotlin and the review, simulator, and test workflows used to validate agent-generated code across a large app.
+- [What is GlassEffectContainer in SwiftUI and how to use it](https://l.fatbobman.com/w0162-04) — Fatbobman’s Swift Weekly · Issue 162 — Article · Topics: Liquid Glass · Swift · SwiftUI
+  **Published:** `2026-11-16T12:01:24.364Z`
+  **NeKI brief:** Demonstrates grouping custom Liquid Glass shapes with GlassEffectContainer. Compares proximity blending, explicit glassEffectUnion grouping, and matched-geometry or materialize transitions, with tested spacing observations scoped to iOS 27.
+- [Yardlet: A Native Multi-Agent Workspace Built with Swift](https://l.fatbobman.com/w0162-07) — Fatbobman’s Swift Weekly · Issue 162 — Article · Topics: Personal Essays · Swift · SwiftUI
+  **Published:** `2026-11-16T12:01:24.364Z`
+  **NeKI brief:** Documents a native Mac workspace for running multiple coding-agent CLIs side by side while leaving the underlying agent loops and settings in place. The project publishes its own test conditions for memory consumption.
+- [Heimdall: Managing App Store Connect Safely with AI Agents](https://l.fatbobman.com/w0162-08) — Fatbobman’s Swift Weekly · Issue 162 — Article · Topics: AI Development · App Distribution & Store Operations · Developer Career & Practice
+  **Published:** `2026-11-16T12:01:24.364Z`
+  **NeKI brief:** Documents an App Store Connect and App Store Server API integration arranged by functional profiles. Describes read-only operation, write confirmation, and audit history for authorized account administration.
+- [Apple Intelligence Group Lab 11/5/26 — Q&A](https://antongubarenko.substack.com/p/apple-intelligence-group-lab-11526) — Create with Swift · Issue 127 — Article · Topics: AI Development · Developer Community & Business · Testing
+  **Published:** `2026-11-13T19:00:00.000Z`
+  **NeKI brief:** Community notes from Apple’s group lab summarize tool-intent opt-in, choosing among exposed actions, background execution, and testing. Includes questions on skill composition, privacy, and Foundation Models.
+- [iPhone Duo Group Lab 10/15/26 — Q&A](https://antongubarenko.substack.com/p/iphone-duo-group-lab-101526-q-and) — Create with Swift · Issue 127 — Article · Topics: Testing
+  **Published:** `2026-11-13T19:00:00.000Z`
+  **NeKI brief:** Summarizes an iPhone Duo Group Lab with questions on vertical bars, scrolling, reserved regions, right-to-left layouts, and where arrangement views help.
+- [Image Attachments](https://github.com/swiftlang/swift-evolution/blob/main/proposals/testing/0014-image-attachments-in-swift-testing-apple-platforms.md) — iOS Dev Weekly · Issue 776 — Source repository · Topics: Apple Platform Ecosystem · Swift · Testing
+  **Published:** `13th November 2026`
+  **NeKI brief:** The implemented Swift Testing proposal describes attaching images to test results on Apple platforms, with report integration and examples of supported attachment inputs.
+- [Poses](https://github.com/naftaly/poses) — iOS Dev Tools · iOS Dev Tools: Poses, AppDrift, App Discovery Radar, Screenshot Size Validator — Source repository · Topics: Developer Tools · Objective-C & Cocoa · Testing
+  **Published:** `2026-11-12T17:31:04.286Z`
+  **NeKI brief:** Documents a test helper that sets named hinge poses in an iPhone Duo simulator. Includes its Xcode runtime requirements, a simulator self-test and a distinction between the helper and an Apple-supported automation interface.
+- [Offstage Cloud](https://offstage.cloud/) — iOS Dev Tools · iOS Dev Tools: Poses, AppDrift, App Discovery Radar, Screenshot Size Validator — Article · Topics: AI Development · Security & Privacy · Testing
+  **Published:** `2026-11-12T17:31:04.286Z`
+  **NeKI brief:** Describes agent-initiated builds and simulator interactions on hosted Macs. Its examples include replaying a remote test run to see what happened in the simulated app.
+- [Release Testing with Agents](https://kean.blog/post/release-testing-with-agents) — Those Who Swift · Issue 292 — Article · Topics: Accessibility · AI Development · Testing
+  **Published:** `2026-11-11T21:30:49.723Z`
+  **NeKI brief:** Turns a Pocket Casts release checklist into Simulator scenarios that agents run across accessibility, locale and appearance settings. Compares visual investigation with conventional regression tests and describes human triage before filing issues.
+- [Being a meat proxy for AI should be grounds for getting people fired](https://swiftrocks.com/being-a-meat-proxy-for-ai-should-be-grounds-for-getting-people-fired) — Those Who Swift · Issue 292 — Article · Topics: AI Development · Developer Tools · Testing
+  **Published:** `2026-11-11T21:30:49.723Z`
+  **NeKI brief:** Argues that delegating implementation or review to an agent still leaves its human owner responsible for verifying claims and understanding the change. Describes the review burden when untested answers are passed through as completed work.
+- [Reflex: an architecture for building mobile apps with agents](https://go.peterfriese.dev/ai-shopify-reflex-architecture?s=web&t=ext) — Not only Swift · Issue 110 — Article · Topics: AI Development · Architecture · Objective-C & Cocoa
+  **Published:** `2026-11-10`
+  **NeKI brief:** Describes Shopify’s use of a shared behavior suite to validate native app logic across iOS and Android without requiring an emulator for each test.
+- [whenwords](https://go.peterfriese.dev/github-issue-110?s=web&t=ext) — Not only Swift · Issue 110 — Article · Topics: AI Development · Foundation & Data Formats · Testing
+  **Published:** `2026-11-10`
+  **NeKI brief:** Specifies relative time formatting and duration parsing with a language-independent behavior spec and YAML test cases. The repository illustrates how an agent can implement a shared interface in a project’s own language.
+- [State-of-the-art code reviews for less than $2](https://go.peterfriese.dev/ai-doist-code-reviews-under-2-dollars?s=web&t=ext) — Not only Swift · Issue 110 — Article · Topics: AI Development · Code Quality · Testing
+  **Published:** `2026-11-10`
+  **NeKI brief:** Describes testing and operating automated code review at Todoist, including its shared evaluation harness, deployment options, and reported cost trade-offs.
+- [SwiftData rollback after a failed save](https://l.fatbobman.com/w0161-03) — Fatbobman’s Swift Weekly · Issue 161 — Article · Topics: Dependency Injection · Swift · SwiftData
+  **Published:** `2026-11-09T12:04:05.430Z`
+  **NeKI brief:** Centralizes SwiftData failed-save rollback so pending edits cannot leak into a later save. Explains the shared-context trade-off, processPendingChanges before rollback in injected failures, and task-local failure flags that isolate parallel tests.
+- [MockMini: A Minimalist Network Proxy Core Built with C and Swift](https://l.fatbobman.com/w0161-09) — Fatbobman’s Swift Weekly · Issue 161 — Article · Topics: Developer Tools · Swift · Testing
+  **Published:** `2026-11-09T12:04:05.430Z`
+  **NeKI brief:** Documents a small C and Swift network-proxy core and the boundary of its supported transports. The project describes its packet processing, sanitizer checks, and fuzz testing.
+- [🚀 Helm 2.4 is here!](https://helm-app.com/changelog/helm-2-4) — iOS CI Newsletter · Issue 97 — Article · Topics: App Distribution & Store Operations · Testing
+  **Published:** `2026-11-08T00:00:00.000Z`
+  **NeKI brief:** Summarizes changes to Helm's App Store Connect workflow including variant testing, custom product pages, release controls, and support for team roles.
+- [Xcode Code Snippets - Automate Boilerplate with Placeholders](https://www.sagarunagar.com/blog/xcode-code-snippets-boilerplate?ref=createwithswift.com) — Create with Swift · Issue 126 — Article · Topics: Swift · Testing · Xcode
+  **Published:** `2026-11-06T17:00:00.000Z`
+  **NeKI brief:** Builds reusable Xcode snippets with editable placeholders and completion shortcuts. Explains how to select a scope and track useful snippets with the team.
+- [timestamped Q&A summary](https://antongubarenko.substack.com/p/apple-intelligence-group-lab-11426) — iOS Dev Weekly · Issue 775 — Article · Topics: AI Development · App Intents & System Surfaces · Testing
+  **Published:** `6th November 2026`
+  **NeKI brief:** Summarizes developer questions from the November Apple Intelligence Group Lab with time references for App Intents, tool availability, error handling, testing, and localization.
+- [Push Notification Tester](https://bestlatestapps.com/tools/push-notification-tester) — iOS Dev Tools · iOS Dev Tools: Push Notification Tester, Rejection Decoder, simulator-use — Article · Topics: App Services & Extensions · Testing
+  **Published:** `2026-11-05T19:19:04.493Z`
+  **NeKI brief:** Builds and validates APNs payloads in the browser, including optional notification-extension and background fields. The tool separates inspecting payloads from sending a real notification using a supplied key.
+- [What my UI tests could not hear](https://silentspice.substack.com/p/what-my-ui-tests-could-not-hear) — Those Who Swift · Issue 291 — Article · Topics: Testing
+  **Published:** `2026-11-04T21:56:06.117Z`
+  **NeKI brief:** Traces an iPhone playback failure that did not affect UI tests because automated coverage deliberately substituted fake audio players. Explains why the signed-build smoke check listens for the real output while retaining the faster fake-backed tests.
+- [Why Your App Looks Right but Feels Wrong](https://livsycode.com/best-practices/why-your-app-looks-right-but-feels-wrong) — Those Who Swift · Issue 291 — Article · Topics: Personal Essays · Testing
+  **Published:** `2026-11-04T21:56:06.117Z`
+  **NeKI brief:** Explains why visual agreement with a mockup leaves questions about transitions, navigation and changing content unanswered. Shows how conventional platform behavior and testing the running interface can guide reusable components across layouts.
+- [Touch on Mac for Developers: 36 Points, Recognizers, Sidecar](https://blakecrosley.com/blog/touch-on-mac-for-developers) — Those Who Swift · Issue 291 — Article · Topics: Testing
+  **Published:** `2026-11-04T21:56:06.117Z`
+  **NeKI brief:** Synthesizes Apple’s touch guidance for macOS, with AppKit recognizers, minimum target sizes, hover alternatives and Sidecar testing. Separates behavior observed in inspected SDKs from capabilities still described in preview material.
 - [SwiftData rollback after a failed save](https://roland.leth.ro/blog/tech/swiftdata-rollback-after-a-failed-save) — SwiftLee Weekly · Issue 348 — Article · Topics: Persistence & Synchronisation · SwiftData · Testing
   **Published:** `2026-11-03T15:05:23.000Z`
   **NeKI brief:** Centralizes SwiftData failed-save rollback so pending edits cannot leak into a later save. Explains the shared-context trade-off, processPendingChanges before rollback in injected failures, and task-local failure flags that isolate parallel tests.

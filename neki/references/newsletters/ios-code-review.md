@@ -3,8 +3,40 @@
 Third-party source index. It provides source attribution and routing metadata, not republished article content. Verify article conclusions independently before applying them.
 
 - Archive: [https://ioscodereview.com/](https://ioscodereview.com/)
-- Last collected: `2026-11-03T16:21:49Z`
-- Indexed entries: **92**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed entries: **93**
+
+## [Issue 94](https://ioscodereview.com/issues/issue-94-cocoapods-closes-next-week-siri-can-call-your-intents-and-prices-move-december-3)
+
+- Published: `2026-11-23T18:47:34.000Z`
+
+**Topics:** App Distribution & Store Operations · Developer Tools · macOS & AppKit · Security & Privacy · Swift · SwiftUI
+
+**Sections:** CocoaPods Trunk Goes Read-Only on December 2 · Siri AI Developer Preview: Make Your Intents Tools (iOS 27.3 beta) · App Store: Prices Change December 3, and Watch Your EU Trader Status
+
+**NeKI brief:** Catches up on CocoaPods Trunk going read-only, Siri tool intents, App Store setup deadlines, Xcode beta distribution, and choosing a SwiftUI API for scroll effects.
+
+**Selected links:**
+- [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026?ref=ioscodereview.com) — Article · Topics: Objective-C & Cocoa · Performance · Swift
+  **NeKI brief:** Reports the CocoaPods cutoff for new submissions and updates, then surveys Swift package migrations, build performance diagnostics and work on compilation caching. Includes links to the relevant proposals and ecosystem announcements.
+- [Missing Logger Symbol on macOS 15](https://mjtsai.com/blog/2026/11/02/missing-logger-symbol-on-macos-15?ref=ioscodereview.com) — Article · Topics: Developer Tools · macOS & AppKit · Security & Privacy
+  **NeKI brief:** Reports a missing Logger.isEnabled(type:) symbol on a specific macOS 15 point release despite the SDK availability declaration. Records the crash symptoms and the narrower compatibility check developers discussed.
+- [list of what broke on iPhone Duo](https://skarol.dev/posts/getting-your-app-ready-for-iphone-duo?ref=ioscodereview.com) — Article · Topics: Apple Platform Ecosystem · SwiftUI · UIKit
+  **NeKI brief:** Uses Lake’s UIKit and SwiftUI migration to expose fixed-phone assumptions: side safe areas, vertical controls, idiom checks and stale geometry. Supplies a three-pose audit and explains what simulator and XCUITest workflows can actually exercise.
+- [Developing Mac Apps for Touch](https://mjtsai.com/blog/2026/10/28/developing-macos-apps-for-touch?ref=ioscodereview.com) — Article · Topics: Developer Tools · macOS & AppKit · Security & Privacy
+  **NeKI brief:** Collects Apple design guidance and commentary on touch in macOS, with attention to which interaction assumptions need review when adding touch support to existing Mac apps.
+- [Split Continuations](https://forums.swift.org/t/se-0564-split-continuations/90467?ref=ioscodereview.com) — Article · Topics: Developer Tools · Security & Privacy · Swift
+  **NeKI brief:** Discusses the Swift Evolution design for splitting the resumption and waiting sides of a continuation, including API naming, checked usage, and how the design helps cancellation setup.
+- [Task cancellation scopes](https://forums.swift.org/t/se-0568-task-cancellation-scopes/90920?ref=ioscodereview.com) — Article · Topics: Concurrency · Developer Tools · Security & Privacy
+  **NeKI brief:** Discussion of SE-0568, which proposes task cancellation scopes for cancelling a portion of asynchronous work without cancelling its enclosing task.
+- [Scroll-driven effects in SwiftUI: phases, geometry and scroll state](https://nilcoalescing.com/blog/ScrollDrivenEffectsInSwiftUI?ref=ioscodereview.com) — Article · Topics: Swift · SwiftUI
+  **NeKI brief:** Compares scroll transitions and geometry-derived visual effects with state driven by scroll geometry and visibility. Uses carousel examples to show when a view-local effect suffices and when an Equatable value or visibility threshold limits state updates.
+- [eMudhra Intermediate CA Compromise](https://mjtsai.com/blog/2026/10/29/emudhra-intermediate-ca-compromise?ref=ioscodereview.com) — Article · Topics: Developer Tools · Security & Privacy
+  **NeKI brief:** Rounds up reporting on weak intermediate CA keys and compares how major trust stores responded. Useful background for tracking platform certificate-trust changes.
+- [Apple and Other Outages](https://mjtsai.com/blog/2026/11/18/apple-and-other-outages?ref=ioscodereview.com) — Article · Topics: Developer Tools · Security & Privacy
+  **NeKI brief:** Collects reporting and public status observations for a period of Apple service and other outages. Records questions about the cause as commentary rather than an established diagnosis.
+- [EU Trader Status PSA](https://mjtsai.com/blog/2026/11/18/eu-trader-status-psa?ref=ioscodereview.com) — Article · Topics: App Distribution & Store Operations · Developer Community & Business
+  **NeKI brief:** Collects developer reports and forum discussion about updates to App Store Connect trader details triggering a pending review. Provides incident context for verifying the current storefront behavior.
 
 ## [Issue 93](https://ioscodereview.com/issues/issue-93-ios-27-2-is-out-uiview-margins-went-to-zero-and-the-duo-is-in-peoples-hands)
 

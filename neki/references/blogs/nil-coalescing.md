@@ -3,9 +3,37 @@
 Third-party source index. It provides source attribution and routing metadata, not republished article content. Verify article conclusions independently before applying them.
 
 - Archive: [https://nilcoalescing.com/blog/](https://nilcoalescing.com/blog/)
-- Last collected: `2026-11-03T16:21:49Z`
-- Indexed entries: **231**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed entries: **238**
 
+- [The evolution of Siri integration on iOS](https://nilcoalescing.com/blog/TheEvolutionOfSiriIntegrationOnIOS)
+  **Published:** `2026-12-17`
+  **Topics:** App Intents & System Surfaces · Apple Platform Ecosystem
+  **NeKI brief:** Traces the path from SiriKit domains and donated shortcuts through App Intents, App Shortcuts and schemas. Explains how the Siri AI developer preview adds tool intents, Spotlight-indexed entities and app skills, with different deployment constraints from existing integrations.
+- [Prevent layout overflow with a minimum frame width in SwiftUI](https://nilcoalescing.com/blog/PreventLayoutOverflowWithAMinimumFrameWidthInSwiftUI)
+  **Published:** `2026-12-07`
+  **Topics:** SwiftUI
+  **NeKI brief:** Diagnoses a scaled-to-fill header image that widens its parent stack and pushes sibling text beyond the screen. Uses a zero minimum-width frame to report the proposed width to the stack and clips the image separately.
+- [Safe area and content margins in SwiftUI](https://nilcoalescing.com/blog/SafeAreaAndContentMarginsInSwiftUI)
+  **Published:** `2026-12-03`
+  **Topics:** SwiftUI
+  **NeKI brief:** Follows safe-area insets from the window through navigation bars, keyboard regions and view modifiers into a scroll view. Compares safeAreaPadding, safeAreaInset and contentMargins by their effects on content, backgrounds and scroll indicators.
+- [Distinctive patterns for categorical data in Swift Charts](https://nilcoalescing.com/blog/DistinctivePatternsForCategoricalDataInSwiftCharts)
+  **Published:** `2026-11-25`
+  **Topics:** Accessibility · Graphics, Media & Games · SwiftUI
+  **NeKI brief:** Builds tiled line, dot and checkerboard fills for Swift Charts and applies them through the foreground-style scale so the legend matches. Resolves each style against Differentiate Without Color while retaining the category's color.
+- [Custom container views in SwiftUI](https://nilcoalescing.com/blog/CustomContainerViewsInSwiftUI)
+  **Published:** `2026-11-24`
+  **Topics:** SwiftUI
+  **NeKI brief:** Builds a custom SwiftUI step list from subviews and sections. Compares per-view iteration with collection access for numbering and grouping, then uses ContainerValues to mark notes while explaining which boundaries stop those values.
+- [Scroll-driven effects in SwiftUI: phases, geometry and scroll state](https://nilcoalescing.com/blog/ScrollDrivenEffectsInSwiftUI)
+  **Published:** `2026-11-19`
+  **Topics:** Performance · SwiftUI
+  **NeKI brief:** Compares scroll transitions and geometry-derived visual effects with state driven by scroll geometry and visibility. Uses carousel examples to show when a view-local effect suffices and when an Equatable value or visibility threshold limits state updates.
+- [The effect of fixedSize() on view sizing and layout in SwiftUI](https://nilcoalescing.com/blog/TheEffectOfFixedSizeOnViewSizingAndLayoutInSwiftUI)
+  **Published:** `2026-11-09`
+  **Topics:** SwiftUI
+  **NeKI brief:** Explains fixedSize as an unspecified size proposal and shows how text, flexible shapes and stacks resolve their ideal sizes. Uses axis-specific examples to preserve wrapped text and demonstrates when an inflexible child overflows its parent.
 - [The role of layout priority in SwiftUI containers](https://nilcoalescing.com/blog/TheRoleOfLayoutPriorityInSwiftUIContainers)
   **Published:** `2026-11-03`
   **Topics:** SwiftUI

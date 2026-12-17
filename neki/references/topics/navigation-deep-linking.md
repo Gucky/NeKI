@@ -4,11 +4,35 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** Navigation stacks, routing, deep links, destinations, and restoration.
 
-- Last collected: `2026-11-03T16:21:49Z`
-- Indexed links shown: **131**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed links shown: **147**
 
 ## Direct-source reading
 
+- [When "Full Screen" Is No Longer Under Your Control - Rethinking Modal Management from a Business Perspective](https://fatbobman.com/en/posts/rethinking-modal-management-from-a-business-perspective) — Fatbobman · article catalogue
+  **Published:** `2026-12-17T14:00:00.000Z`
+  **NeKI brief:** Derives modal or split-pane presentation from task state and available space, using a matrix and priority slots to govern overlaps. Preserves selection and drafts across resizing, and describes a UIKit coordination layer for interactive transitions and dismissal intent.
+- [How to hide the navigation bar on scroll in SwiftUI | Sarunw](https://sarunw.com/posts/swiftui-hide-navigation-bar-on-scroll) — Sarunw · article catalogue
+  **Published:** `2026-12-07`
+  **NeKI brief:** Tests navigation-bar minimization and restoration on scroll, including the interaction with a principal search field and a minimized tab bar. Shows how to keep the top safe area stable as the navigation bar disappears.
+- [How to put a large title in the top leading corner in SwiftUI | Sarunw](https://sarunw.com/posts/swiftui-toolbar-title-display-mode-inline-large) — Sarunw · article catalogue
+  **Published:** `2026-12-06`
+  **NeKI brief:** Uses inlineLarge to place a large navigation title in the toolbar and compares what happens to leading and principal actions on iOS 17, 26, and 27. Pushed screens and subtitles illustrate where the title layout changes.
+- [How to minimize the tab bar on scroll in SwiftUI | Sarunw](https://sarunw.com/posts/swiftui-tab-bar-minimize-behavior) — Sarunw · article catalogue
+  **Published:** `2026-12-05`
+  **NeKI brief:** Compares tab-bar minimization policies and the gestures that restore the full bar. Observations from iOS 26 and 27 explain which search or prominent tab remains visible alongside the selected tab.
+- [How the SwiftUI search tab changed in iOS 27 | Sarunw](https://sarunw.com/posts/swiftui-search-tab-ios-27) — Sarunw · article catalogue
+  **Published:** `2026-12-04`
+  **NeKI brief:** Compares a search-role tab on iOS 26.5 and 27.2. Shows how searchTabSelection restores the separate search control and changes focus, and how a prominent tab can take that control's position.
+- [How the search tab looked from iOS 18 to iOS 27 | Sarunw](https://sarunw.com/posts/swiftui-search-tab-timeline) — Sarunw · article catalogue
+  **Published:** `2026-12-03`
+  **NeKI brief:** Traces the appearance of an unchanged search-role tab across iOS 18, 26, and 27, from a normal tab to a dedicated trailing circle and back. Identifies the activation modifier that restores the separate control.
+- [Restoring UI state with SceneStorage in SwiftUI](https://tanaschita.com/swiftui-scene-storage) — Tanaschita · article catalogue
+  **Published:** `2026-11-30`
+  **NeKI brief:** Compares @SceneStorage with view-local @State and shared @AppStorage using a document search query and sort choice. Shows why a restored scene can maintain its own values independently of other windows.
+- [How to move a navigation title to the leading edge in SwiftUI | Sarunw](https://sarunw.com/posts/swiftui-toolbar-title-alignment) — Sarunw · article catalogue
+  **Published:** `2026-11-12`
+  **NeKI brief:** Uses toolbarTitleAlignment to position a real navigation title per screen while preserving its subtitle and VoiceOver heading. Simulator comparisons cover colliding toolbar items, collapsed large titles, and iPhone Duo's vertical bar.
 - [Adapting SwiftUI layouts for iPhone Duo](https://tanaschita.com/iphone-duo-adaptive-swiftui-layouts) — Tanaschita · article catalogue
   **Published:** `2026-11-02`
   **NeKI brief:** Adapts list-detail navigation and table content to changing window space using NavigationSplitView and horizontalSizeClass. Keeps selection intact during presentation changes and distinguishes content-fitting decisions from device checks and decorative safe-area overrides.
@@ -212,6 +236,30 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [Zots](https://www.zots.dev/) — iOS Dev Tools · iOS Dev Tools: Appbooks, SwiftUI HIG Skill, iOS App Icon Generator, Git Pushups — Article · Topics: Developer Tools · Navigation & Deep Linking
+  **Published:** `2026-12-17T17:30:42.077Z`
+  **NeKI brief:** Describes coordinating multiple coding-agent clients, sharing project skills across the team, and routing work when a teammate's agent has capacity. The public page separates its individual macOS workflow from paid team functions.
+- [A Focused tvOS Button Painted Over My Whole Screen, and focusEffectDisabled Didn’t Stop It](https://mcmizzle.com/blog/tvos-button-focus-effect-wont-disable) — Those Who Swift · Issue 297 — Article · Topics: Navigation & Deep Linking
+  **Published:** `2026-12-16T21:30:49.742Z`
+  **NeKI brief:** Traces a full-screen visual artifact to the tvOS focused button style and replaces the oversized focus target with a focusable gesture surface. Helps distinguish focus routing from focus appearance.
+- [How to hide the navigation bar on scroll in SwiftUI](https://sarunw.com/posts/swiftui-hide-navigation-bar-on-scroll?ref=createwithswift.com) — Create with Swift · Issue 131 — Article · Topics: Objective-C & Cocoa · Swift · SwiftUI
+  **Published:** `2026-12-11T17:30:00.000Z`
+  **NeKI brief:** Tests navigation-bar minimization and restoration on scroll, including the interaction with a principal search field and a minimized tab bar. Shows how to keep the top safe area stable as the navigation bar disappears.
+- [PopoverRoute: Bringing Value-Based Routing to SwiftUI Popovers](https://l.fatbobman.com/w0165-07) — Fatbobman’s Swift Weekly · Issue 165 — Article · Topics: Navigation & Deep Linking · Swift · SwiftUI
+  **Published:** `2026-12-07T12:02:36.683Z`
+  **NeKI brief:** Provides a package that registers and presents value-based routes through SwiftUI’s native popover APIs. The source includes examples, tests, and the supported platform versions.
+- [Scaffolding: Organizing Navigation into Composable Flows](https://l.fatbobman.com/w0165-08) — Fatbobman’s Swift Weekly · Issue 165 — Article · Topics: Navigation & Deep Linking · Swift · SwiftUI
+  **Published:** `2026-12-07T12:02:36.683Z`
+  **NeKI brief:** Provides feature-owned coordinators and typed routes for composing SwiftUI stacks, sheets, tabs, and split views across feature boundaries.
+- [How the SwiftUI search tab changed in iOS 27](https://sarunw.com/posts/swiftui-search-tab-ios-27?ref=createwithswift.com) — Create with Swift · Issue 130 — Article · Topics: Objective-C & Cocoa · Swift · SwiftUI
+  **Published:** `2026-12-04T17:00:00.000Z`
+  **NeKI brief:** Compares a search-role tab on iOS 26.5 and 27.2. Shows how searchTabSelection restores the separate search control and changes focus, and how a prominent tab can take that control's position.
+- [MVC, MVP, MVVM, VIPER: Which Ones Matter for SwiftUI?](https://www.swiftyplace.com/blog/architecture-comparison-swiftui) — Those Who Swift · Issue 294 — Article · Topics: Architecture · Swift · SwiftUI
+  **Published:** `2026-11-25T21:32:46.071Z`
+  **NeKI brief:** Compares MVC, MVP, MVVM, and VIPER by the responsibilities each separates. The author evaluates where those boundaries help in a SwiftUI project.
+- [The simulator is crackling again: what changed with Device Hub and how to fix it](https://skarol.dev/posts/simulator-audio-crackle) — Those Who Swift · Issue 292 — Article · Topics: Navigation & Deep Linking · Xcode
+  **Published:** `2026-11-11T21:30:49.723Z`
+  **NeKI brief:** Traces recurring Simulator audio crackle to per-device routing under Device Hub. Checks what survives reboot, cloning and erasing a Simulator, then presents a workaround for setting a virtual audio output on newly booted devices.
 - [closed-source version](https://github.com/kankoda/onboardingkit) — iOS Dev Weekly · Issue 774 — Source repository · Topics: Navigation & Deep Linking · Swift Package Manager · SwiftUI
   **Published:** `30th October 2026`
   **NeKI brief:** Documents a licensed onboarding SDK’s public integration surface, including license registration, conditional and delayed presentation, behavior correction, and what’s-new tracking. Its README separates presentation decisions from flow containers and screen templates.

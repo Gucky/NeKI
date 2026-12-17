@@ -4,8 +4,8 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** Continuous integration, delivery pipelines, build automation, and release operations.
 
-- Last collected: `2026-11-03T16:26:50Z`
-- Indexed links shown: **247**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed links shown: **254**
 
 ## Direct-source reading
 
@@ -44,6 +44,27 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [Your CI Runner Is Production](https://appforce1.net/blog/your-ci-runner-is-production) — Those Who Swift · Issue 296 — Article · Topics: App Distribution & Store Operations · Developer Tools · Security & Privacy
+  **Published:** `2026-12-09T21:30:45.736Z`
+  **NeKI brief:** Treats CI as part of the production release path because it holds signing material and App Store credentials. Covers expiring credentials, reducing token permissions, and pinning GitHub Actions to immutable revisions.
+- [🔒 Check your public repo’s GitHub Actions triggers](https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo) — iOS CI Newsletter · Issue 99 — Source repository · Topics: Developer Tools · Personal Essays
+  **Published:** `2026-12-06T00:00:00.000Z`
+  **NeKI brief:** Records the default restriction on pull_request_target in affected public repositories and points to the applicable workflow policy. Useful for investigating why a previously running fork check stopped.
+- [Echobell](https://echobell.one/) — iOS Dev Tools · iOS Dev Tools: PreviewMD, Drew's Xcode MCP Server, ShotLingo, Echobell — Article · Topics: App Distribution & Store Operations · CI/CD & Automation · Cross-Platform & Web
+  **Published:** `2026-12-03T18:01:59.448Z`
+  **NeKI brief:** Routes webhooks or mail to a mobile alert queue. Describes shared channels and escalation methods with examples involving CI failures, outages and App Review updates.
+- [Mobile Agent Testers](https://github.com/pierridotite/mobile-agent-testers) — iOS Dev Tools · iOS Dev Tools: PreviewMD, Drew's Xcode MCP Server, ShotLingo, Echobell — Source repository · Topics: AI Development · Developer Tools · Testing
+  **Published:** `2026-12-03T18:01:59.448Z`
+  **NeKI brief:** Runs parallel mobile UX test scenarios on hosted runners and documents how results become reproducible testing leads. Treat the runner coverage and test-persona results as repository-provided examples.
+- [Storeglow](https://storeglow.app/) — iOS Dev Tools · iOS Dev Tools: ScreenGen, Appsupa, Kilobat CLI, Storeglow — Article · Topics: App Distribution & Store Operations · CI/CD & Automation
+  **Published:** `2026-11-19T20:20:47.472Z`
+  **NeKI brief:** Prepares localized screenshot sets using an existing store listing or a sample project. The product documentation distinguishes account-free editing, account-based export and its unwatermarked tier.
+- [Blacksmith Testbox for iOS development](https://rizwan.dev/blog/2026-11-14_blacksmith-testbox-for-ios) — Those Who Swift · Issue 293 — Article · Topics: Dependency Injection · Developer Tools · Testing
+  **Published:** `2026-11-18T21:45:32.263Z`
+  **NeKI brief:** Exercises an iOS build and localized Simulator screenshot sweep on a persistent cloud GitHub Actions runner. Explains the use of repository setup and dependencies, a failed initial macOS configuration, and the trade-offs of shell access without Xcode’s visual tools.
+- [Agent Hooks in Claude Code, Cursor, and Codex](https://go.peterfriese.dev/ai-agent-hooks-claude-code-cursor-codex?s=web&t=ext) — Not only Swift · Issue 109 — Article · Topics: AI Development · CI/CD & Automation · Developer Tools
+  **Published:** `2026-11-04`
+  **NeKI brief:** Explains event-driven agent hooks through a build-output filtering example and compares configuration across three coding tools. Discusses when scripts can block actions, how failure behavior and timeouts matter, and why recurring stop hooks need limits.
 - [Simulator Broker](https://github.com/fiveonecode/simulator-broker) — iOS Dev Tools · iOS Dev Tools: Simulator Broker, SwiftPieces, Appstead — Source repository · Topics: AI Development · CI/CD & Automation · Developer Tools · Xcode
   **Published:** `2026-10-29T17:30:48.266Z`
   **NeKI brief:** Coordinates shared iOS Simulators through purpose-based aliases and leases managed by one local broker. Documents readiness checks, device reset policies and CLI workflows, useful when parallel human, agent and CI sessions otherwise compete for simulator state.

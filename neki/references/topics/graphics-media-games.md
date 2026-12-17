@@ -4,11 +4,14 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** Rendering, GPU work, image/audio/video processing, computer vision, and game-development techniques.
 
-- Last collected: `2026-11-03T16:26:50Z`
-- Indexed links shown: **924**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed links shown: **959**
 
 ## Direct-source reading
 
+- [Distinctive patterns for categorical data in Swift Charts](https://nilcoalescing.com/blog/DistinctivePatternsForCategoricalDataInSwiftCharts) — Nil Coalescing · article catalogue
+  **Published:** `2026-11-25`
+  **NeKI brief:** Builds tiled line, dot and checkerboard fills for Swift Charts and applies them through the foreground-style scale so the legend matches. Resolves each style against Differentiate Without Color while retaining the category's color.
 - [Driving SwiftUI animations with the hinge angle on iPhone Duo](https://nilcoalescing.com/blog/DrivingSwiftUIAnimationsWithTheHingeAngleOnIPhoneDuo) — Nil Coalescing · article catalogue
   **Published:** `2026-10-27`
   **NeKI brief:** Maps continuous hinge-angle changes into a clamped animation progress value, with explicit closed, fully open, and non-hinge states. Explains why fold-aware layout should use reserved regions or ArrangementView instead of updating on every hinge movement.
@@ -449,6 +452,108 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [App Store 2026 Wrapped: AI Referrals](https://nicovlr.github.io/app-store-wrapped/which-ai-sends-you-users) — SwiftLee Weekly · Issue 354 — Article · Topics: App Distribution & Store Operations · Developer Tools · Graphics, Media & Games
+  **Published:** `2026-12-15T15:05:07.000Z`
+  **NeKI brief:** Analyzes App Store Connect web and app referrers after an indie app’s download spike. Shows the limits of small-sample attribution and introduces read-only skills for generating referral summaries or a year-in-review video.
+- [GPT-6.3 Models are now available](https://developers.openai.com/api/docs/guides/latest-model) — SwiftLee Weekly · Issue 354 — Article · Topics: Graphics, Media & Games · Testing
+  **Published:** `2026-12-15T15:05:07.000Z`
+  **NeKI brief:** Documents persistent reasoning and native audio and video input, including a workflow for inspecting frames at different sampling rates. Routes developers to model configuration and prompting examples.
+- [Why I Am Moving Typetoon from SwiftUI to Core Animation](https://l.fatbobman.com/w0166-04) — Fatbobman’s Swift Weekly · Issue 166 — Article · Topics: Graphics, Media & Games · Swift · SwiftUI
+  **Published:** `2026-12-14T12:02:00.956Z`
+  **NeKI brief:** Compares a SwiftUI Canvas renderer with a Core Animation implementation of the same scenes on physical Apple devices. Explains where preparation happens in each implementation and flags differences in the visual workload.
+- [iOS 27.1: DeviceHinge](https://antongubarenko.substack.com/p/ios-271-devicehinge) — Those Who Swift · Issue 296 — Article · Topics: Graphics, Media & Games · Swift · SwiftUI
+  **Published:** `2026-12-09T21:30:45.736Z`
+  **NeKI brief:** Uses SwiftUI’s DeviceHinge environment data to respond to the physical hinge angle. Contrasts hinge-aware interaction, such as a game control, with keeping layout clear of the fold.
+- [iCloud Key-Value Store Sync: Merge Rules That Keep Data Safe](https://l.fatbobman.com/w0165-02) — Fatbobman’s Swift Weekly · Issue 165 — Article · Topics: Graphics, Media & Games · Testing
+  **Published:** `2026-12-07T12:02:36.683Z`
+  **NeKI brief:** Designs deterministic merge rules for game progress stored in NSUbiquitousKeyValueStore. Shows how pure merge functions, tie-breakers, and tests address independent edits and externally delivered updates.
+- [My Click Was 12 ms Early, but Only on MP3s](https://en.kou-works.jp/blog/mp3-click-12ms-early) — Those Who Swift · Issue 295 — Article · Topics: Foundation & Data Formats · Graphics, Media & Games
+  **Published:** `2026-12-02T21:30:41.804Z`
+  **NeKI brief:** Traces a beat click arriving early to MP3 encoder-delay metadata interpreted differently by AVAudioFile and Music Understanding. Uses one decoded PCM timeline for playback and analysis.
+- [Do iOS 2026: What People Said About Do iOS 2026 in Amsterdam](https://appforce1.net/blog/do-ios-2026-positive-vibes) — SwiftLee Weekly · Issue 352 — Article · Topics: Developer Community & Business · Graphics, Media & Games · Product Design
+  **Published:** `2026-12-01T15:07:17.000Z`
+  **NeKI brief:** Summarizes what developers took away from Do iOS 2026 in Amsterdam, including agent workflows on real devices, SwiftUI rendering internals, and object-oriented UX. This is a retrospective, with attribution to attendee accounts.
+- [SAGA: When AI Makes Cross-Language Porting a New Technical Option](https://l.fatbobman.com/w0164-09) — Fatbobman’s Swift Weekly · Issue 164 — Article · Topics: AI Development · Objective-C & Cocoa · Swift
+  **Published:** `2026-11-30T12:03:47.288Z`
+  **NeKI brief:** Describes a Swift shader compiler and GPU runtime for targets including Metal, Vulkan, Direct3D, and browser WebGPU. The project lists current shader formats, host support, and benchmark conditions.
+- [Distinctive patterns for categorical data in Swift Charts](https://nilcoalescing.com/blog/DistinctivePatternsForCategoricalDataInSwiftCharts?ref=createwithswift.com) — Create with Swift · Issue 129 — Article · Topics: Accessibility · Swift
+  **Published:** `2026-11-27T18:00:00.000Z`
+  **NeKI brief:** Builds tiled line, dot and checkerboard fills for Swift Charts and applies them through the foreground-style scale so the legend matches. Resolves each style against Differentiate Without Color while retaining the category's color.
+- [Meet the 2026 App Store Award finalists](https://www.apple.com/newsroom/2026/11/meet-the-2026-app-store-award-finalists) — iOS Dev Weekly · Issue 778 — Article · Topics: App Distribution & Store Operations · Graphics, Media & Games
+  **Published:** `27th November 2026`
+  **NeKI brief:** Lists Apple's 2026 finalists by App Store Award category and platform. Provides dated examples of app and game experiences singled out by App Store editors.
+- [controversy](https://aftermath.site/big-walk-ai-igf-jurors-controversy) — iOS Dev Weekly · Issue 778 — Article · Topics: AI Development · Graphics, Media & Games
+  **Published:** `27th November 2026`
+  **NeKI brief:** Reports the disagreement over AI-assisted game development and judging eligibility that followed disclosure by the developers of Big Walk.
+- [App Store Preview Video Checker](https://launchindieapps.com/tools/app-store-preview-video-checker) — iOS Dev Tools · iOS Dev Tools: App Store Preview Video Checker, PriceCopilot, AppScreen, Codex Desk — Article · Topics: App Distribution & Store Operations · Graphics, Media & Games
+  **Published:** `2026-11-26T17:30:35.647Z`
+  **NeKI brief:** Checks an uploaded preview video's format, duration and device-specific dimensions in the browser. It explains why a raw screen recording's size may differ from Apple's accepted preset.
+- [Trust and Authorship](https://www.massicotte.org/blog/trust-and-authorship) — Those Who Swift · Issue 294 — Article · Topics: AI Development · Graphics, Media & Games
+  **Published:** `2026-11-25T21:32:46.071Z`
+  **NeKI brief:** Examines how disclosure of AI assistance affects credit and trust in creative work. Uses examples from publishing and indie games to ask what readers expect from an author.
+- [🏗️ Tuist takes CI down to the metal](https://tuist.dev/blog/2026/11/04/runners) — iOS CI Newsletter · Issue 98 — Article · Topics: Graphics, Media & Games · Networking · Personal Essays
+  **Published:** `2026-11-25T00:00:00.000Z`
+  **NeKI brief:** Explains Tuist's choice to manage a colocated Mac runner fleet and cache, with separate CI integrations and trade-offs against rented infrastructure.
+- [Improving the Duo with 3D printing](https://christianselig.com/2026/11/3d-print-iphone-duo-accessories) — SwiftLee Weekly · Issue 351 — Article · Topics: Graphics, Media & Games
+  **Published:** `2026-11-24T15:09:34.000Z`
+  **NeKI brief:** Walks through designs for a drawing stabilizer and charging stands for different iPhone Duo postures. Identifies the camera plateau and the device’s geometry as practical accessory constraints.
+- [How an Animation Gets to the Screen](https://l.fatbobman.com/w0163-02) — Fatbobman’s Swift Weekly · Issue 163 — Article · Topics: Swift · SwiftUI · Testing
+  **Published:** `2026-11-23T12:03:58.692Z`
+  **NeKI brief:** Traces animation work from app code through the Apple rendering stack. Compares UIKit, AppKit, and SwiftUI, relating the framework contracts to recordings and measurements from three platforms.
+- [Syncnext: Real-Time Video Frame Interpolation on Apple TV](https://l.fatbobman.com/w0163-03) — Fatbobman’s Swift Weekly · Issue 163 — Article · Topics: Graphics, Media & Games · Performance · Testing
+  **Published:** `2026-11-23T12:03:58.692Z`
+  **NeKI brief:** Tests real-time video interpolation approaches on physical Apple TV hardware. Compares format and device constraints, optical-flow quality, and frame-time evidence for representative content.
+- [GlassIntroKit: Building App Onboarding Animations with Liquid Glass and Metal](https://l.fatbobman.com/w0163-10) — Fatbobman’s Swift Weekly · Issue 163 — Article · Topics: Graphics, Media & Games · Liquid Glass · Swift
+  **Published:** `2026-11-23T12:03:58.692Z`
+  **NeKI brief:** Provides a SwiftUI first-launch introduction implemented with Liquid Glass and Metal across macOS and iOS. The README covers sequencing, accessibility, localization, and example app behavior.
+- [iOS 27.1: ReservedRegion](https://antongubarenko.substack.com/p/ios-271-reservedregion) — SwiftUI Weekly · SwiftUI Weekly - Issue #244 — Article · Topics: Graphics, Media & Games · Swift · SwiftUI
+  **Published:** `2026-11-23T08:57:42.886Z`
+  **NeKI brief:** Uses reserved-region geometry to keep custom SwiftUI and UIKit content away from the fold and camera cutouts. Demonstrates when the reserved-region API provides information beyond safe-area insets.
+- [iOS 27.1: ReservedRegion](https://antongubarenko.substack.com/p/ios-271-reservedregion?r=21t43r) — Create with Swift · Issue 128 — Article · Topics: Graphics, Media & Games · Swift · SwiftUI
+  **Published:** `2026-11-20T17:00:00.000Z`
+  **NeKI brief:** Uses reserved-region geometry to keep custom SwiftUI and UIKit content away from the fold and camera cutouts. Demonstrates when the reserved-region API provides information beyond safe-area insets.
+- [Removing Image Backgrounds with the Vision Framework - Preserve Size and Multiple Subjects](https://mzeeshan.me/blog/remove-image-background-vision-framework-swift?ref=createwithswift.com) — Create with Swift · Issue 128 — Article · Topics: Graphics, Media & Games · Swift · SwiftUI
+  **Published:** `2026-11-20T17:00:00.000Z`
+  **NeKI brief:** Uses Vision foreground instance masks to remove an image background. Shows how to isolate selected subjects and keep the original image bounds when composing the transparent result.
+- [Safe Systems Programming with Mutable Value Semantics | Dave Abrahams | Keynote at IWACO 2026](https://www.youtube.com/watch?v=op51SyyPJmw) — iOS Dev Weekly · Issue 777 — Video · Topics: Apple Platform Ecosystem · Graphics, Media & Games · Swift
+  **Published:** `20th November 2026`
+  **NeKI brief:** Dave Abrahams presents Hylo at IWACO 2026 as a case study in using mutable value semantics for systems and generic programming.
+- [Preview: Embedded Swift support in Swift Testing](https://forums.swift.org/t/preview-embedded-swift-support-in-swift-testing/90281) — Those Who Swift · Issue 293 — Article · Topics: Graphics, Media & Games · Swift · Testing
+  **Published:** `2026-11-18T21:45:32.263Z`
+  **NeKI brief:** Demonstrates experimental Embedded Swift support in Swift Testing on WASI and several hardware targets. The preview describes limitations around parallel tests, tests in type extensions and the values that failure messages can display.
+- [Removing Image Backgrounds with the Vision Framework](https://mzeeshan.me/blog/remove-image-background-vision-framework-swift) — SwiftLee Weekly · Issue 350 — Article · Topics: Graphics, Media & Games · Swift
+  **Published:** `2026-11-17T15:04:32.000Z`
+  **NeKI brief:** Uses Vision foreground instance masks to remove an image background. Shows how to isolate selected subjects and keep the original image bounds when composing the transparent result.
+- [Trust and Authorship](https://l.fatbobman.com/w0162-06) — Fatbobman’s Swift Weekly · Issue 162 — Article · Topics: AI Development · Graphics, Media & Games
+  **Published:** `2026-11-16T12:01:24.364Z`
+  **NeKI brief:** Examines how disclosure of AI assistance affects credit and trust in creative work. Uses examples from publishing and indie games to ask what readers expect from an author.
+- [How SwiftUI Animates, and Where It Is Not Like UIKit](https://aleahim.com/blog/how-swiftui-animates?ref=createwithswift.com) — Create with Swift · Issue 127 — Article · Topics: Swift · SwiftUI · UIKit
+  **Published:** `2026-11-13T19:00:00.000Z`
+  **NeKI brief:** Compares SwiftUI, UIKit and AppKit animations using thread traces, simulator runs and physical devices. Documents platform differences when the main thread is blocked and identifies conclusions that come from measurements rather than a documented implementation contract.
+- [How SwiftUI Animates, and Where It Is Not Like UIKit](https://aleahim.com/blog/how-swiftui-animates) — Those Who Swift · Issue 292 — Article · Topics: Swift · SwiftUI · UIKit
+  **Published:** `2026-11-11T21:30:49.723Z`
+  **NeKI brief:** Compares SwiftUI, UIKit and AppKit animations using thread traces, simulator runs and physical devices. Documents platform differences when the main thread is blocked and identifies conclusions that come from measurements rather than a documented implementation contract.
+- [Introducing Adaptive Dark Mode](https://webkit.org/blog/18541/introducing-adaptive-dark-mode) — Those Who Swift · Issue 292 — Article · Topics: Graphics, Media & Games
+  **Published:** `2026-11-11T21:30:49.723Z`
+  **NeKI brief:** Introduces Safari’s Adaptive Dark Mode beta and explains which light content it can transform, how it interprets colors and how opting into a native dark color scheme changes the rendering path.
+- [The iPhone Duo is fun](https://christianselig.com/2026/11/iphone-duo-is-fun) — Those Who Swift · Issue 292 — Article · Topics: Graphics, Media & Games
+  **Published:** `2026-11-11T21:30:49.723Z`
+  **NeKI brief:** Records a developer’s first ten days with a folding iPhone, from using the outer display as a camera viewfinder to reading and browsing on the inner screen. Notes hardware and interaction trade-offs as a first-person account.
+- [A2UI](https://go.peterfriese.dev/a2ui-org?s=web&t=ext) — Not only Swift · Issue 110 — Article · Topics: AI Development · Cross-Platform & Web · Graphics, Media & Games
+  **Published:** `2026-11-10`
+  **NeKI brief:** Describes a protocol for rendering agent-selected components through a host application’s native UI and styling.
+- [SwiftUI version of A2UI](https://go.peterfriese.dev/a2ui-swiftui?s=web&t=ext) — Not only Swift · Issue 110 — Article · Topics: Cross-Platform & Web · Swift · SwiftUI
+  **Published:** `2026-11-10`
+  **NeKI brief:** Documents the A2UI Swift renderer and gives a source-level starting point for examining how generated components are represented and displayed in SwiftUI.
+- [How a Misread Picture on a Bus Became Puntokus](https://womenlovetech.com/puntokus-puzzle-game-solo-developer?ref=createwithswift.com) — Create with Swift · Issue 126 — Article · Topics: App Distribution & Store Operations · Graphics, Media & Games · Swift
+  **Published:** `2026-11-06T17:00:00.000Z`
+  **NeKI brief:** Interviews the solo developer of Puntokus about turning an observation on public transport into a puzzle mechanic and getting the game to an App Store release.
+- [Bring Touch to your Mac app](https://developer.apple.com/videos/play/tech-talks/111468) — iOS Dev Weekly · Issue 775 — Apple developer video · Topics: Graphics, Media & Games
+  **Published:** `6th November 2026`
+  **NeKI brief:** Demonstrates control tracking events and touch-specific gesture recognizers for native Mac apps. Covers touch hit targets, multi-touch interaction and scrolling, gesture exclusivity, and the touch-native app declaration.
+- [timestamped Q&A summary](https://antongubarenko.substack.com/p/apple-intelligence-group-lab-11426) — iOS Dev Weekly · Issue 775 — Article · Topics: AI Development · App Intents & System Surfaces · Testing
+  **Published:** `6th November 2026`
+  **NeKI brief:** Summarizes developer questions from the November Apple Intelligence Group Lab with time references for App Intents, tool availability, error handling, testing, and localization.
 - [iOS 27: Now Playing Framework](https://l.fatbobman.com/w0160-3) — Fatbobman’s Swift Weekly · Issue 160 — Article · Topics: App Services & Extensions · Graphics, Media & Games
   **Published:** `2026-11-02T12:03:05.007Z`
   **NeKI brief:** Models Now Playing metadata, playback snapshots, and remote commands in the same observable player representation. Explains session activation and teardown, the boundary with legacy Media Player APIs, and separate extensions for playback on external devices.

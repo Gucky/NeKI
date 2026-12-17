@@ -4,8 +4,8 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** MapKit, Core Location, geographic data, geocoding, and location-aware apps.
 
-- Last collected: `2026-09-01T10:14:10Z`
-- Indexed links shown: **58**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed links shown: **60**
 
 ## Direct-source reading
 
@@ -62,6 +62,12 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [Heatglass](https://heatglass.app/) — iOS Dev Tools · iOS Dev Tools: DuoKit, Liquid Glass Design, App Icon Generator , IPA-Decrypt — Article · Topics: Maps & Location
+  **Published:** `2026-12-10T17:30:41.100Z`
+  **NeKI brief:** Maps Mac temperature sensor readings onto a visual model of the machine. Describes a read-only diagnostic view intended to relate a hot sensor to the location of the component.
+- [Keyclash](https://keyclash.app/) — iOS Dev Tools · iOS Dev Tools: PreviewMD, Drew's Xcode MCP Server, ShotLingo, Echobell — Article · Topics: Developer Tools · Hardware & Devices · Maps & Location
+  **Published:** `2026-12-03T18:01:59.448Z`
+  **NeKI brief:** Maps keyboard shortcuts used by installed Mac apps and highlights assignments shared by more than one app. The examples expose conflicts between terminal, window-manager and productivity shortcuts.
 - [The CTO’s Incoming Storms](https://ctosub.com/p/the-ctos-incoming-storms) — Those Who Swift · Issue 266 — Article · Topics: AI Development · Maps & Location
   **Published:** `2026-05-13`
   **NeKI brief:** Discusses incoming risks and decisions for CTOs. Useful as engineering-leadership context when evaluating organizational resilience, technical strategy, and the operational consequences of shipping systems under changing constraints.

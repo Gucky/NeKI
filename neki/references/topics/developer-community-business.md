@@ -4,8 +4,8 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** Developer conferences, publications, courses, podcasts, membership, sponsorship, and community business news.
 
-- Last collected: `2026-11-03T16:26:50Z`
-- Indexed links shown: **707**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed links shown: **730**
 
 ## Direct-source reading
 
@@ -144,9 +144,81 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
-- [Closing Up: Why I’m making some of my projects closed-source](https://danielsaidi.com/blog/2026/10/29/closing-up-why-i-m-making-some-of-my-projects-closed-source) — SwiftLee Weekly · Issue 348 — Article · Topics: AI Development · Developer Career & Practice · Developer Community & Business
-  **Published:** `2026-11-03T15:05:23.000Z`
+- [After the Moat Collapses: The Reverse-Engineering Frenzy and Its Commercial Perils (Swift Weekly #166)](https://fatbobman.com/en/weekly/issue-166) — Those Who Swift · Issue 297 — Article · Topics: AI Development · Developer Community & Business · Swift
+  **Published:** `2026-12-16T21:30:49.742Z`
+  **NeKI brief:** Discusses how AI-assisted reverse engineering can shorten the time between seeing a product and reproducing its behavior. The newsletter weighs the consequences for independent developers and includes Swift community reading.
+- [Community Profile](https://developer.apple.com/news/community-profile-yang-xu) — Fatbobman’s Swift Weekly · Issue 166 — Article · Topics: Developer Community & Business · Performance · Swift
+  **Published:** `2026-12-14T12:02:00.956Z`
+  **NeKI brief:** Profiles the independent developer behind Fatbobman’s Blog and Swift Weekly, including how his SwiftUI and Core Data projects grew into bilingual developer education.
+- [Apple opens first European Developer Center in Berlin](https://www.apple.com/uk/newsroom/2026/12/apple-opens-first-european-developer-center-in-berlin) — iOS Dev Weekly · Issue 780 — Tutorial · Topics: Apple Platform Ecosystem · Developer Community & Business
+  **Published:** `11th December 2026`
+  **NeKI brief:** Announces Apple's first European Developer Center and describes opportunities to work with Apple experts through developer sessions, workshops, and consultations.
+- [December 2026 — Hello Developer](https://developer.apple.com/hello/december26) — iOS Dev Weekly · Issue 780 — Article · Topics: App Distribution & Store Operations · App Intents & System Surfaces · Developer Community & Business
+  **Published:** `11th December 2026`
+  **NeKI brief:** Routes to Apple's December developer news, including the App Store Award winners, Touch on Mac Group Lab replays, and a community profile of Yang Xu.
+- [Advent of Code 2026](https://forums.swift.org/t/advent-of-code-2026/90339) — Those Who Swift · Issue 296 — Article · Topics: Developer Community & Business · Swift
+  **Published:** `2026-12-09T21:30:45.736Z`
+  **NeKI brief:** Links the Swift community’s Advent of Code discussion, including a Swift starter project and shared examples from participants.
+- [Apple 移动应用孵⁠化⁠基⁠金](https://www.apple.com.cn/newsroom/2025/03/apple-accelerates-support-for-coding-education-in-China-with-new-RMB-30million-donation) — Fatbobman’s Swift Weekly · Issue 165 — Article · Topics: Apple Platform Ecosystem · Developer Community & Business
+  **Published:** `2026-12-07T12:02:36.683Z`
+  **NeKI brief:** Announces the Apple Mobile App Incubation Fund and describes its support for developer training and mentorship in China. Supplies the background for the later application announcement.
+- [The Loss And Rebirth Of Identity](https://build.ms/2026/11/30/the-loss-and-rebirth-of-identity) — iOS Dev Weekly · Issue 779 — Tutorial · Topics: AI Development · Developer Community & Business · Personal Essays
+  **Published:** `4th December 2026`
+  **NeKI brief:** A personal essay about how AI-assisted programming changes the way software developers define their work. It argues for keeping expertise and purpose broader than the act of writing code.
+- [Will AI Replace iOS Developers?](https://www.youtube.com/watch?v=fn2wEFmxPjc&t=2s) — SwiftLee Weekly · Issue 352 — Video · Topics: AI Development · Developer Community & Business · Swift
+  **Published:** `2026-12-01T15:07:17.000Z`
+  **NeKI brief:** SwiftLeeds talk on how Swift and platform knowledge help developers steer and review coding agents. Chapters cover planning, linting, quality gates, agent hooks, Simulator tooling, and keeping pull requests focused.
+- [Do iOS 2026: What People Said About Do iOS 2026 in Amsterdam](https://appforce1.net/blog/do-ios-2026-positive-vibes) — SwiftLee Weekly · Issue 352 — Article · Topics: Developer Community & Business · Graphics, Media & Games · Product Design
+  **Published:** `2026-12-01T15:07:17.000Z`
+  **NeKI brief:** Summarizes what developers took away from Do iOS 2026 in Amsterdam, including agent workflows on real devices, SwiftUI rendering internals, and object-oriented UX. This is a retrospective, with attribution to attendee accounts.
+- [EU Trader Status PSA](https://mjtsai.com/blog/2026/11/18/eu-trader-status-psa?ref=ioscodereview.com) — iOS Code Review · Issue 94 — Article · Topics: App Distribution & Store Operations · Developer Community & Business
+  **Published:** `2026-11-23T18:47:34.000Z`
+  **NeKI brief:** Collects developer reports and forum discussion about updates to App Store Connect trader details triggering a pending review. Provides incident context for verifying the current storefront behavior.
+- [posted](https://www.timc.dev/posts/update-about-sss-conf-2026) — iOS Dev Weekly · Issue 777 — Article · Topics: Developer Community & Business · Swift
+  **Published:** `20th November 2026`
+  **NeKI brief:** Explains the organizer’s decision to pause ServerSide.swift in 2026 and identifies budget and event-planning constraints behind the decision.
+- [getting its dev center in 2027](https://www.macrumors.com/2026/11/09/apple-announces-turkiye-initiatives) — iOS Dev Weekly · Issue 777 — Article · Topics: Developer Community & Business
+  **Published:** `20th November 2026`
+  **NeKI brief:** Reports announced plans for Apple developer training and a Developer Center in Türkiye.
+- [What Am I Going to Do With Deep Dish Swift?](https://joshholtz.com/blog/2026/11/11/what-am-i-going-to-do-with-deep-dish-swift.html) — Those Who Swift · Issue 293 — Article · Topics: Cross-Platform & Web · Developer Community & Business · Swift
+  **Published:** `2026-11-18T21:45:32.263Z`
+  **NeKI brief:** Reflects on running Deep Dish Swift for five years, including the personal cost, sponsor support and community relationships behind the event. Confirms plans for the 2027 edition while leaving the longer-term decision open.
+- [What’s new in Swift: November 2026 Edition](https://l.fatbobman.com/w0162-03) — Fatbobman’s Swift Weekly · Issue 162 — Article · Topics: Developer Community & Business · Objective-C & Cocoa · Swift
+  **Published:** `2026-11-16T12:01:24.364Z`
+  **NeKI brief:** Reports the CocoaPods cutoff for new submissions and updates, then surveys Swift package migrations, build performance diagnostics and work on compilation caching. Includes links to the relevant proposals and ecosystem announcements.
+- [Heimdall: Managing App Store Connect Safely with AI Agents](https://l.fatbobman.com/w0162-08) — Fatbobman’s Swift Weekly · Issue 162 — Article · Topics: AI Development · App Distribution & Store Operations · Developer Career & Practice
+  **Published:** `2026-11-16T12:01:24.364Z`
+  **NeKI brief:** Documents an App Store Connect and App Store Server API integration arranged by functional profiles. Describes read-only operation, write confirmation, and audit history for authorized account administration.
+- [Apple Intelligence Group Lab 11/5/26 — Q&A](https://antongubarenko.substack.com/p/apple-intelligence-group-lab-11526) — Create with Swift · Issue 127 — Article · Topics: AI Development · Developer Community & Business · Testing
+  **Published:** `2026-11-13T19:00:00.000Z`
+  **NeKI brief:** Community notes from Apple’s group lab summarize tool-intent opt-in, choosing among exposed actions, background execution, and testing. Includes questions on skill composition, privacy, and Foundation Models.
+- [Apple shared with MacRumors](https://www.macrumors.com/2026/11/11/november-20-end-of-era-at-apple) — iOS Dev Weekly · Issue 776 — Article · Topics: Developer Community & Business
+  **Published:** `13th November 2026`
+  **NeKI brief:** Reports the announced November 20 closure of the Apple Support Community and the preceding switch to read-only access.
+- [commonly discussed](https://mjtsai.com/blog/2026/11/11/apple-closing-community-support-forum) — iOS Dev Weekly · Issue 776 — Article · Topics: Developer Community & Business
+  **Published:** `13th November 2026`
+  **NeKI brief:** Collects contemporary discussion on the Apple Support Community closure and the potential loss of accumulated troubleshooting material.
+- [What Am I Going to Do With Deep Dish Swift?](https://joshholtz.com/blog/2026/11/11/what-am-i-going-to-do-with-deep-dish-swift) — iOS Dev Weekly · Issue 776 — Article · Topics: Developer Community & Business · Swift
+  **Published:** `13th November 2026`
+  **NeKI brief:** Discusses the recurring work of organizing Deep Dish Swift and confirms the 2027 Chicago event while leaving future editions open.
+- [Reorder Filtered SwiftUI Lists Without Moving Hidden Rows](https://www.theswift.dev/posts/reorder-filtered-swiftui-lists-without-moving-hidden-rows) — Those Who Swift · Issue 292 — Article · Topics: Developer Community & Business · Swift · SwiftUI
+  **Published:** `2026-11-11T21:30:49.723Z`
+  **NeKI brief:** Derives a move from the visible subset of a manually ordered SwiftUI list, then writes the reordered values only into those rows’ positions in the full list. Handles changing membership and clarifies when a sorted view should avoid drag reordering.
+- [More downloads than ever. Fewer people paying.](https://sebastianroehl.substack.com/p/more-downloads-than-ever-fewer-people) — SwiftLee Weekly · Issue 349 — Article · Topics: App Distribution & Store Operations · Developer Community & Business
+  **Published:** `2026-11-10T15:04:19.000Z`
+  **NeKI brief:** Reviews HabitKit’s store ranking, ratings, downloads, and first-week purchase conversion after a strong month. The author describes changes to rating prompts and ongoing price and product-page experiments.
+- [Finally, Apple Frees us from Domains](https://go.peterfriese.dev/swift-finally-apple-frees-us-from-domains?s=web&t=ext) — Not only Swift · Issue 110 — Article · Topics: AI Development · App Intents & System Surfaces · Developer Community & Business
+  **Published:** `2026-11-10`
+  **NeKI brief:** Explains why the Siri AI preview is relevant to domain-specific app actions and illustrates the API model through a basketball planning app.
+- [Closing Up: Why I’m making some of my projects closed-source](https://danielsaidi.com/blog/2026/10/29/closing-up-why-i-m-making-some-of-my-projects-closed-source) — Those Who Swift · Issue 291 — Article · Topics: AI Development · Developer Career & Practice · Developer Community & Business
+  **Published:** `2026-11-04T21:56:06.117Z`
   **NeKI brief:** Explains a maintainer’s move from permissive open-source libraries to licensed commercial versions amid maintenance fatigue and AI reuse. Clarifies that archived MIT releases remain available, while future maintenance and feature access follow a different model.
+- [Don’t Launch to an Empty Room](https://www.swiftjectivec.com/dont-launch-to-an-empty-room) — Those Who Swift · Issue 291 — Article · Topics: App Distribution & Store Operations · Developer Community & Business
+  **Published:** `2026-11-04T21:56:06.117Z`
+  **NeKI brief:** Proposes building an audience before an indie app launches: collect interested emails, find communities matching the intended customers, then invite the list to preorder. Separates an interest list from gating an advertised TestFlight behind email collection.
+- [Interesting Ways of Using Swift Optionals](https://go.peterfriese.dev/swift-interesting-ways-of-using-swift-optionals?s=web&t=ext) — Not only Swift · Issue 109 — Article · Topics: AI Development · Developer Community & Business · Swift
+  **Published:** `2026-11-04`
+  **NeKI brief:** Explores Optional.take(), direct enum switching with a nil case, and map/flatMap chains that avoid nested unwrapping. Builds a reusable isNil(or:) predicate to express state checks while keeping optional-handling code concise.
 - [vibecodetown](https://sixcolors.com/post/2026/10/sorry-new-developers-its-vibecodetown) — iOS Dev Weekly · Issue 774 — Article · Topics: AI Development · Developer Career & Practice · Developer Community & Business
   **Published:** `30th October 2026`
   **NeKI brief:** Examines how AI-written outreach and a flood of quickly built apps affect discovery for independent developers. Separates code generation from sustained debugging and support, and argues that credible differentiation becomes harder as promotional volume rises.
@@ -156,9 +228,6 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 - [open-source OnboardingKit](https://github.com/danielsaidi/OnboardingKit) — iOS Dev Weekly · Issue 774 — Source repository · Topics: Developer Community & Business · Developer Tools · Swift Package Manager
   **Published:** `30th October 2026`
   **NeKI brief:** Records the original OnboardingKit repository’s move to a commercial successor and its permanent public-archive status. Useful when identifying the maintenance boundary of older integrations and distinguishing the archived project from the actively developed SDK.
-- [Don’t Launch to an Empty Room](https://www.swiftjectivec.com/dont-launch-to-an-empty-room) — iOS Dev Weekly · Issue 774 — Article · Topics: App Distribution & Store Operations · Developer Community & Business
-  **Published:** `30th October 2026`
-  **NeKI brief:** Proposes building an audience before an indie app launches: collect interested emails, find communities matching the intended customers, then invite the list to preorder. Separates an interest list from gating an advertised TestFlight behind email collection.
 - [Appstead](https://apps.apple.com/us/app/appstead-app-sales-dashboard/id6781631782) — iOS Dev Tools · iOS Dev Tools: Simulator Broker, SwiftPieces, Appstead — Article · Topics: App Distribution & Store Operations · Developer Community & Business · Developer Tools
   **Published:** `2026-10-29T17:30:48.266Z`
   **NeKI brief:** Describes an App Store business dashboard that connects directly with App Store Connect API credentials. Isolated workspaces, review translation, exports and proceeds trends make it a lead for monitoring independent apps or keeping client portfolios separate.

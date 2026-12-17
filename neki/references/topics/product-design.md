@@ -4,11 +4,17 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** App product, visual design, UX, branding, and design-to-code process.
 
-- Last collected: `2026-11-03T16:26:50Z`
-- Indexed links shown: **313**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed links shown: **326**
 
 ## Direct-source reading
 
+- [When "Full Screen" Is No Longer Under Your Control - Rethinking Modal Management from a Business Perspective](https://fatbobman.com/en/posts/rethinking-modal-management-from-a-business-perspective) — Fatbobman · article catalogue
+  **Published:** `2026-12-17T14:00:00.000Z`
+  **NeKI brief:** Derives modal or split-pane presentation from task state and available space, using a matrix and priority slots to govern overlaps. Preserves selection and drafts across resizing, and describes a UIKit coordination layer for interactive transitions and dismissal intent.
+- [Share iOS Simulator Flows with Designers and QA Engineers](https://www.avanderlee.com/ai-development/share-ios-simulator-flows-with-designers-and-qa-engineers) — Antoine van der Lee articles · article catalogue
+  **Published:** `2026-12-06T18:15:00+00:00`
+  **NeKI brief:** Records replayable Simulator paths as read-only screenshot pages for design and QA, with checkpoint comments and explicit approval before external feedback reaches an agent. Shows when to share a visual flow and when reviewers still need TestFlight.
 - [10k MRR in the Most Boring Way Possible | Swiftjective-C](https://swiftjectivec.com/10k-MRR-in-the-Most-Boring-Way-Possible) — Swiftjective-C · article catalogue
   **Published:** `2026-09-30T00:00:00-05:00`
   **NeKI brief:** Reflects on reaching a recurring-revenue milestone through repeated product support and incremental improvements. Useful as a developer-business perspective on retention and steady operations rather than a technical growth formula.
@@ -205,6 +211,39 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [simbox: Run Apple Simulators and Toolchains Near-Natively on Linux](https://l.fatbobman.com/w0166-07) — Fatbobman’s Swift Weekly · Issue 166 — Article · Topics: Dependency Injection · Developer Tools · Product Design
+  **Published:** `2026-12-14T12:02:00.956Z`
+  **NeKI brief:** Documents experimental tooling for replaying and comparing an iOS Simulator build between a Mac worker and Linux runtime. Distinguishes paired-Mac builds, fixture tests, and current physical-device coverage.
+- [terminal-mac: A Standalone macOS Inside Your Terminal, Built as an Isolated Desktop for AI Agents](https://l.fatbobman.com/w0166-08) — Fatbobman’s Swift Weekly · Issue 166 — Article · Topics: AI Development · Developer Tools · Product Design
+  **Published:** `2026-12-14T12:02:00.956Z`
+  **NeKI brief:** Documents an early-release macOS guest workflow that streams an isolated desktop into a terminal on Apple silicon, including the boundary between the macOS host, the guest helper, and the viewer.
+- [Mobile Agent Testers](https://github.com/pierridotite/mobile-agent-testers) — iOS Dev Tools · iOS Dev Tools: PreviewMD, Drew's Xcode MCP Server, ShotLingo, Echobell — Source repository · Topics: AI Development · Developer Tools · Testing
+  **Published:** `2026-12-03T18:01:59.448Z`
+  **NeKI brief:** Runs parallel mobile UX test scenarios on hosted runners and documents how results become reproducible testing leads. Treat the runner coverage and test-persona results as repository-provided examples.
+- [Some Thoughts Following a Crazy Custom Keyboards Weekend](https://danielsaidi.com/blog/2026/11/24/some-thoughts-following-the-last-crazy-weekend-of-custom-keyboards) — Those Who Swift · Issue 295 — Article · Topics: Hardware & Devices · Product Design
+  **Published:** `2026-12-02T21:30:41.804Z`
+  **NeKI brief:** Discusses custom iOS keyboards and the user experience of starting dictation directly in the keyboard. The maintainer reflects on platform constraints and implications for KeyboardKit.
+- [The Best-in-Class iOS Book Series](https://www.bestinclassiosapp.com/) — SwiftLee Weekly · Issue 352 — Article · Topics: Accessibility · Combine & Reactive Programming · Product Design
+  **Published:** `2026-12-01T15:07:17.000Z`
+  **NeKI brief:** Routes to the freely released five-book series on accessibility, design, user experience, iOS frameworks, and development tools. The publisher page provides PDF, EPUB, and sample Xcode project downloads.
+- [Do iOS 2026: What People Said About Do iOS 2026 in Amsterdam](https://appforce1.net/blog/do-ios-2026-positive-vibes) — SwiftLee Weekly · Issue 352 — Article · Topics: Developer Community & Business · Graphics, Media & Games · Product Design
+  **Published:** `2026-12-01T15:07:17.000Z`
+  **NeKI brief:** Summarizes what developers took away from Do iOS 2026 in Amsterdam, including agent workflows on real devices, SwiftUI rendering internals, and object-oriented UX. This is a retrospective, with attribution to attendee accounts.
+- [Kido: Running macOS Command-Line Tools on ARM64 Linux](https://l.fatbobman.com/w0164-08) — Fatbobman’s Swift Weekly · Issue 164 — Article · Topics: Objective-C & Cocoa · Personal Essays · Product Design
+  **Published:** `2026-11-30T12:03:47.288Z`
+  **NeKI brief:** Describes disposable Darwin guests for running macOS command-line binaries on supported Apple silicon and ARM64 Linux hosts. Introduces the runtime model and host constraints.
+- [Kido](https://github.com/kido-sh/kido) — Fatbobman’s Swift Weekly · Issue 164 — Source repository · Topics: Dependency Injection · Developer Tools · Personal Essays
+  **Published:** `2026-11-30T12:03:47.288Z`
+  **NeKI brief:** Documents the Kido CLI and source repository, including how container images start Darwin micro-VMs and the platform prerequisites for running them.
+- [SiliconForest: Running Open-Source Darwin on Apple Silicon](https://l.fatbobman.com/w0163-09) — Fatbobman’s Swift Weekly · Issue 163 — Article · Topics: Personal Essays · Product Design
+  **Published:** `2026-11-23T12:03:58.692Z`
+  **NeKI brief:** Documents an early Darwin-based operating-system project running on one Apple silicon Mac. Describes the supporting components and limits of its initial unmodified-app demonstrations.
+- [Lasso](https://www.trylasso.online/) — iOS Dev Tools · iOS Dev Tools: ScreenGen, Appsupa, Kilobat CLI, Storeglow — Article · Topics: Developer Tools · Product Design
+  **Published:** `2026-11-19T20:20:47.472Z`
+  **NeKI brief:** Provides transient live screen markup for demos and UI reviews, including arrows and numbered steps. The public release notes describe controls for capture-preview timing and overlay behavior.
+- [Skip, Day, and Rust: Why I’d Still Choose Swift and Kotlin](https://l.fatbobman.com/w0161-07) — Fatbobman’s Swift Weekly · Issue 161 — Article · Topics: AI Development · Cross-Platform & Web · Swift
+  **Published:** `2026-11-09T12:04:05.430Z`
+  **NeKI brief:** Evaluates Swift, Kotlin, and Rust for mobile projects as AI changes porting costs. Weighs portability against integration, verification, and the long-term burden of maintaining a lower-level stack.
 - [Dynamic Type for Custom Fonts in SwiftUI - A 4-Line Fix](https://www.sagarunagar.com/blog/swiftui-custom-fonts-dynamic-type?ref=createwithswift.com) — Create with Swift · Issue 125 — Article · Topics: Accessibility · Product Design · SwiftUI
   **Published:** `2026-10-31T17:00:00.000Z`
   **NeKI brief:** Builds a custom-font modifier that combines ScaledMetric with fixedSize to avoid double scaling. Compares the built-in relativeTo alternative, named typography styles, accessibility-size layout changes, font registration, and manual verification.

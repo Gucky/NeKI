@@ -4,11 +4,17 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** VoiceOver, Dynamic Type, interaction accessibility, and inclusive interface design.
 
-- Last collected: `2026-11-03T16:21:49Z`
-- Indexed links shown: **268**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed links shown: **279**
 
 ## Direct-source reading
 
+- [Distinctive patterns for categorical data in Swift Charts](https://nilcoalescing.com/blog/DistinctivePatternsForCategoricalDataInSwiftCharts) — Nil Coalescing · article catalogue
+  **Published:** `2026-11-25`
+  **NeKI brief:** Builds tiled line, dot and checkerboard fills for Swift Charts and applies them through the foreground-style scale so the legend matches. Resolves each style against Differentiate Without Color while retaining the category's color.
+- [How to move a navigation title to the leading edge in SwiftUI | Sarunw](https://sarunw.com/posts/swiftui-toolbar-title-alignment) — Sarunw · article catalogue
+  **Published:** `2026-11-12`
+  **NeKI brief:** Uses toolbarTitleAlignment to position a real navigation title per screen while preserving its subtitle and VoiceOver heading. Simulator comparisons cover colliding toolbar items, collapsed large titles, and iPhone Duo's vertical bar.
 - [Agentic iOS Development with RocketSim and RocketTrace](https://www.avanderlee.com/ai-development/agentic-ios-development-rocketsim-rockettrace) — Antoine van der Lee articles · article catalogue
   **Published:** `2026-10-12T15:51:12+00:00`
   **NeKI brief:** Shows four agent workflows combining simulator interaction, accessibility audits, analytics, screenshot tooling, and performance traces. Emphasizes reviewing evidence before edits and records cases where incomplete attribution or missing post-change measurements leave performance conclusions open.
@@ -431,6 +437,36 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [Issue 1: Accessibility and the iPhone Duo](https://buttondown.com/zerotoaccessible/archive/issue-1-accessibility-and-the-iphone-duo) — Those Who Swift · Issue 297 — Article · Topics: Accessibility · Objective-C & Cocoa · Testing
+  **Published:** `2026-12-16T21:30:49.742Z`
+  **NeKI brief:** Examines whether VoiceOver focus and assistive interactions remain usable when iPhone Duo changes pose or layout. Includes observations from developers who tried accessibility features on the hardware.
+- [Don’t Miss These Must-Have Verification Tools for Agentic iOS App Development](https://www.natashatherobot.com/p/verification-tools-for-agentic-ios-app-development) — Those Who Swift · Issue 297 — Article · Topics: AI Development · Swift · Xcode
+  **Published:** `2026-12-16T21:30:49.742Z`
+  **NeKI brief:** Surveys iOS verification tools for coding agents, including Xcode’s MCP tools, simulator checks, accessibility review skills, and SwiftLint.
+- [Past and Future of macOS Privacy & Security System Settings](https://lapcatsoftware.com/articles/2026/12/2.html) — Those Who Swift · Issue 296 — Article · Topics: Accessibility · Cross-Platform & Web · Security & Privacy
+  **Published:** `2026-12-09T21:30:45.736Z`
+  **NeKI brief:** Compares macOS privacy settings before and after the planned split of Device Control and Data Access. Follow it when checking where authorization for accessibility or protected data is configured.
+- [The Best-in-Class iOS Book Series](https://www.bestinclassiosapp.com/) — SwiftLee Weekly · Issue 352 — Article · Topics: Accessibility · Combine & Reactive Programming · Product Design
+  **Published:** `2026-12-01T15:07:17.000Z`
+  **NeKI brief:** Routes to the freely released five-book series on accessibility, design, user experience, iOS frameworks, and development tools. The publisher page provides PDF, EPUB, and sample Xcode project downloads.
+- [we're now using 79x fewer tokens than Xcode MCP for Simulator navigation](https://www.rocketsim.app/blog/testing-ai-agents-ios-simulator) — SwiftLee Weekly · Issue 352 — Tutorial · Topics: Accessibility · AI Development · Testing
+  **Published:** `2026-12-01T15:07:17.000Z`
+  **NeKI brief:** Benchmarks agent-driven Simulator interactions against a deterministic test app. Uses repeated labels, sparse accessibility data, and visually ambiguous screens to separate tool limitations from inconsistent model decisions.
+- [Distinctive patterns for categorical data in Swift Charts](https://nilcoalescing.com/blog/DistinctivePatternsForCategoricalDataInSwiftCharts?ref=createwithswift.com) — Create with Swift · Issue 129 — Article · Topics: Accessibility · Swift
+  **Published:** `2026-11-27T18:00:00.000Z`
+  **NeKI brief:** Builds tiled line, dot and checkerboard fills for Swift Charts and applies them through the foreground-style scale so the legend matches. Resolves each style against Differentiate Without Color while retaining the category's color.
+- [GlassIntroKit: Building App Onboarding Animations with Liquid Glass and Metal](https://l.fatbobman.com/w0163-10) — Fatbobman’s Swift Weekly · Issue 163 — Article · Topics: Graphics, Media & Games · Liquid Glass · Swift
+  **Published:** `2026-11-23T12:03:58.692Z`
+  **NeKI brief:** Provides a SwiftUI first-launch introduction implemented with Liquid Glass and Metal across macOS and iOS. The README covers sequencing, accessibility, localization, and example app behavior.
+- [Release Testing with Agents](https://kean.blog/post/release-testing-with-agents) — Those Who Swift · Issue 292 — Article · Topics: Accessibility · AI Development · Testing
+  **Published:** `2026-11-11T21:30:49.723Z`
+  **NeKI brief:** Turns a Pocket Casts release checklist into Simulator scenarios that agents run across accessibility, locale and appearance settings. Compares visual investigation with conventional regression tests and describes human triage before filing issues.
+- [Assistive Access — iOS Easy Mode, Revisited](https://www.basbroek.nl/assistive-access-revisited?ref=createwithswift.com) — Create with Swift · Issue 126 — Article · Topics: Accessibility · SwiftUI · UIKit
+  **Published:** `2026-11-06T17:00:00.000Z`
+  **NeKI brief:** Shows how UISupportsAssistiveAccess and a dedicated AssistiveAccess scene enable simplified app flows, including UIKit scene routing and previews. Highlights navigation icons and the limitation that third-party setup settings must remain inside the ordinary app.
+- [simulator-use](https://simulator-use.dev/) — iOS Dev Tools · iOS Dev Tools: Push Notification Tester, Rejection Decoder, simulator-use — Article · Topics: Accessibility · AI Development · Xcode
+  **Published:** `2026-11-05T19:19:04.493Z`
+  **NeKI brief:** Documents a simulator-control interface for building an app, reading accessibility labels and interacting with visible controls. Publishes benchmark context and comparisons for evaluating persistent versus per-call engine startup.
 - [Dynamic Type for Custom Fonts in SwiftUI - A 4-Line Fix](https://www.sagarunagar.com/blog/swiftui-custom-fonts-dynamic-type?ref=createwithswift.com) — Create with Swift · Issue 125 — Article · Topics: Accessibility · Product Design · SwiftUI
   **Published:** `2026-10-31T17:00:00.000Z`
   **NeKI brief:** Builds a custom-font modifier that combines ScaledMetric with fixedSize to avoid double scaling. Compares the built-in relativeTo alternative, named typography styles, accessibility-size layout changes, font registration, and manual verification.
@@ -457,9 +493,6 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
   **NeKI brief:** Adds checkmark and cross overlays when accessibilityDifferentiateWithoutColor is enabled, keeping visible status distinguishable beyond red and green. Discusses always-visible symbols and preview or Accessibility Inspector checks for both presentations.
 - [Assistive Access — iOS Easy Mode, Revisited](https://l.fatbobman.com/w0158-06) — Fatbobman’s Swift Weekly · Issue 158 — Article · Topics: Accessibility
   **Published:** `2026-10-19T12:04:49.151Z`
-  **NeKI brief:** Shows how UISupportsAssistiveAccess and a dedicated AssistiveAccess scene enable simplified app flows, including UIKit scene routing and previews. Highlights navigation icons and the limitation that third-party setup settings must remain inside the ordinary app.
-- [Assistive Access — iOS Easy Mode, Revisited](https://www.basbroek.nl/assistive-access-revisited?ref=createwithswift.com) — Create with Swift · Issue 124 — Article · Topics: Accessibility · SwiftUI · UIKit
-  **Published:** `2026-10-17T16:00:00.000Z`
   **NeKI brief:** Shows how UISupportsAssistiveAccess and a dedicated AssistiveAccess scene enable simplified app flows, including UIKit scene routing and previews. Highlights navigation icons and the limitation that third-party setup settings must remain inside the ordinary app.
 - [Accessibility: Switch Layouts at Large Text Sizes Without Losing State (iOS 16+)](https://tanaschita.com/ios-accessibility-dynamic-type-layouts?ref=ioscodereview.com) — iOS Code Review · Issue 91 — Article · Topics: Accessibility · SwiftUI
   **Published:** `2026-10-15T16:51:00.000Z`

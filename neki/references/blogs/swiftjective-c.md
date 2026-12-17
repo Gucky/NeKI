@@ -3,9 +3,13 @@
 Third-party source index. It provides source attribution and routing metadata, not republished article content. Verify article conclusions independently before applying them.
 
 - Archive: [https://www.swiftjectivec.com/allposts](https://www.swiftjectivec.com/allposts)
-- Last collected: `2026-11-03T16:21:49Z`
-- Indexed entries: **207**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed entries: **208**
 
+- [Finally, Apple Frees us from Domains | Swiftjective-C](https://swiftjectivec.com/Finally-Apple-Frees-us-from-Domains)
+  **Published:** `2026-11-04T00:00:00-06:00`
+  **Topics:** AI Development · App Intents & System Surfaces
+  **NeKI brief:** Uses a coaching app to illustrate the Siri AI developer preview's move beyond predefined domains. The example pairs custom App Intents with a Markdown App Skill that explains when to combine actions and ask follow-up questions.
 - [Don’t Launch to an Empty Room](https://swiftjectivec.com/Dont-Launch-to-an-Empty-Room)
   **Published:** `2026-10-27`
   **Topics:** App Distribution & Store Operations · Developer Community & Business

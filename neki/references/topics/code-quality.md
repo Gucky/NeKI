@@ -4,8 +4,8 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** Maintainability, API design, correctness, code review, and engineering quality.
 
-- Last collected: `2026-11-03T16:26:50Z`
-- Indexed links shown: **76**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed links shown: **82**
 
 ## Direct-source reading
 
@@ -39,9 +39,27 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
-- [Guidelines and Guardrails Belong in Git](https://allenpike.com/2026/in-repo-agent-instructions) — SwiftLee Weekly · Issue 348 — Article · Topics: AI Development · Code Quality · Developer Career & Practice
-  **Published:** `2026-11-03T15:05:23.000Z`
+- [Give your Coding Agents better direction with scaffolding](https://azamsharp.com/2026/12/01/give-your-ai-coding-agents-better-direction-with-scaffolding.html) — SwiftLee Weekly · Issue 353 — Article · Topics: AI Development · Code Quality · Cross-Platform & Web
+  **Published:** `2026-12-08T15:04:58.000Z`
+  **NeKI brief:** Sets up a SwiftUI product-list scaffold with an HTTP client, observable store, and screen before delegating the implementation. Shows how a specification and concrete boundaries complement instructions in AGENTS.md.
+- [Why I didn't ship the on-device quiz generator](https://en.kou-works.jp/blog/on-device-quiz-generator-not-shipped) — SwiftLee Weekly · Issue 353 — Article · Topics: Code Quality
+  **Published:** `2026-12-08T15:04:58.000Z`
+  **NeKI brief:** Describes an on-device quiz prototype whose questions failed its quality target and whose self-check missed errors. The shipped feature uses NLTagger to generate fill-in-the-blank exercises from transcripts.
+- [The Curse of Six Logins](https://allenpike.com/2026/five-logins-and-naming-things) — Those Who Swift · Issue 295 — Article · Topics: AI Development · Code Quality
+  **Published:** `2026-12-02T21:30:41.804Z`
+  **NeKI brief:** Describes coding-agent mistakes caused by six meanings of login in a Rails codebase. Introduces a repository glossary to give people and agents explicit names for each concept.
+- [Agentic Engineering in Teams: Building Practices People Can Trust](https://livsycode.com/best-practices/agentic-engineering-in-teams-building-practices-people-can-trust?ref=createwithswift.com) — Create with Swift · Issue 129 — Article · Topics: AI Development · Code Quality · Swift
+  **Published:** `2026-11-27T18:00:00.000Z`
+  **NeKI brief:** Uses a passing but hard-to-review agent-authored pull request to motivate explicit work boundaries, review ownership, and evidence that covers the intended behavior.
+- [State-of-the-art code reviews for less than $2](https://go.peterfriese.dev/ai-doist-code-reviews-under-2-dollars?s=web&t=ext) — Not only Swift · Issue 110 — Article · Topics: AI Development · Code Quality · Testing
+  **Published:** `2026-11-10`
+  **NeKI brief:** Describes testing and operating automated code review at Todoist, including its shared evaluation harness, deployment options, and reported cost trade-offs.
+- [Guidelines and Guardrails Belong in Git](https://allenpike.com/2026/in-repo-agent-instructions) — Those Who Swift · Issue 291 — Article · Topics: AI Development · Code Quality · Developer Career & Practice
+  **Published:** `2026-11-04T21:56:06.117Z`
   **NeKI brief:** Argues for versioning team agent guidance alongside deterministic checks, reproducible environments, and review ownership. Explains graduated lint feedback, ratchets, and session observability as ways to improve shared behavior without bloating global instructions.
+- [Bring Receipts: PR Reviews Are for Humans](https://go.peterfriese.dev/ai-bring-receipts-pr-reviews-are-for-humans?s=web&t=ext) — Not only Swift · Issue 109 — Article · Topics: AI Development · Code Quality · Personal Essays
+  **Published:** `2026-11-04`
+  **NeKI brief:** Moves agent code review and evidence gathering before opening a pull request. Describes reproduced failures, before-and-after artifacts, independent integration review, and risk tiers that increase human scrutiny for critical areas while preserving merge responsibility.
 - [Bring Receipts](https://kean.blog/post/pr-reviews-are-for-humans) — SwiftLee Weekly · Issue 348 — Article · Topics: AI Development · Code Quality · Developer Career & Practice · Testing
   **Published:** `2026-11-03T15:05:23.000Z`
   **NeKI brief:** Moves agent code review and evidence gathering before opening a pull request. Describes reproduced failures, before-and-after artifacts, independent integration review, and risk tiers that increase human scrutiny for critical areas while preserving merge responsibility.

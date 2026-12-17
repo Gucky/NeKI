@@ -4,11 +4,77 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** SwiftUI views, layout, rendering, animation, interaction, and platform adaptation.
 
-- Last collected: `2026-11-03T16:26:50Z`
-- Indexed links shown: **3392**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed links shown: **3481**
 
 ## Direct-source reading
 
+- [When "Full Screen" Is No Longer Under Your Control - Rethinking Modal Management from a Business Perspective](https://fatbobman.com/en/posts/rethinking-modal-management-from-a-business-perspective) — Fatbobman · article catalogue
+  **Published:** `2026-12-17T14:00:00.000Z`
+  **NeKI brief:** Derives modal or split-pane presentation from task state and available space, using a matrix and priority slots to govern overlaps. Preserves selection and drafts across resizing, and describes a UIKit coordination layer for interactive transitions and dismissal intent.
+- [Making UndoManager observable in SwiftUI](https://tanaschita.com/swiftui-undo-redo-observable-wrapper) — Tanaschita · article catalogue
+  **Published:** `2026-12-14`
+  **NeKI brief:** Wraps a shared UndoManager in a main-actor observable model. Undo-group and undo/redo notifications keep button availability synchronized across controls while the system manager retains responsibility for grouping.
+- [Supporting undo and redo in SwiftUI](https://tanaschita.com/swiftui-undo-redo) — Tanaschita · article catalogue
+  **Published:** `2026-12-07`
+  **NeKI brief:** Makes a color edit reversible with the environment's UndoManager. Calling the same model method during undo registers its inverse as redo, and manager notifications refresh the availability of custom controls.
+- [How to hide the navigation bar on scroll in SwiftUI | Sarunw](https://sarunw.com/posts/swiftui-hide-navigation-bar-on-scroll) — Sarunw · article catalogue
+  **Published:** `2026-12-07`
+  **NeKI brief:** Tests navigation-bar minimization and restoration on scroll, including the interaction with a principal search field and a minimized tab bar. Shows how to keep the top safe area stable as the navigation bar disappears.
+- [Prevent layout overflow with a minimum frame width in SwiftUI](https://nilcoalescing.com/blog/PreventLayoutOverflowWithAMinimumFrameWidthInSwiftUI) — Nil Coalescing · article catalogue
+  **Published:** `2026-12-07`
+  **NeKI brief:** Diagnoses a scaled-to-fill header image that widens its parent stack and pushes sibling text beyond the screen. Uses a zero minimum-width frame to report the proposed width to the stack and clips the image separately.
+- [How to put a large title in the top leading corner in SwiftUI | Sarunw](https://sarunw.com/posts/swiftui-toolbar-title-display-mode-inline-large) — Sarunw · article catalogue
+  **Published:** `2026-12-06`
+  **NeKI brief:** Uses inlineLarge to place a large navigation title in the toolbar and compares what happens to leading and principal actions on iOS 17, 26, and 27. Pushed screens and subtitles illustrate where the title layout changes.
+- [How to minimize the tab bar on scroll in SwiftUI | Sarunw](https://sarunw.com/posts/swiftui-tab-bar-minimize-behavior) — Sarunw · article catalogue
+  **Published:** `2026-12-05`
+  **NeKI brief:** Compares tab-bar minimization policies and the gestures that restore the full bar. Observations from iOS 26 and 27 explain which search or prominent tab remains visible alongside the selected tab.
+- [How the SwiftUI search tab changed in iOS 27 | Sarunw](https://sarunw.com/posts/swiftui-search-tab-ios-27) — Sarunw · article catalogue
+  **Published:** `2026-12-04`
+  **NeKI brief:** Compares a search-role tab on iOS 26.5 and 27.2. Shows how searchTabSelection restores the separate search control and changes focus, and how a prominent tab can take that control's position.
+- [How the search tab looked from iOS 18 to iOS 27 | Sarunw](https://sarunw.com/posts/swiftui-search-tab-timeline) — Sarunw · article catalogue
+  **Published:** `2026-12-03`
+  **NeKI brief:** Traces the appearance of an unchanged search-role tab across iOS 18, 26, and 27, from a normal tab to a dedicated trailing circle and back. Identifies the activation modifier that restores the separate control.
+- [Safe area and content margins in SwiftUI](https://nilcoalescing.com/blog/SafeAreaAndContentMarginsInSwiftUI) — Nil Coalescing · article catalogue
+  **Published:** `2026-12-03`
+  **NeKI brief:** Follows safe-area insets from the window through navigation bars, keyboard regions and view modifiers into a scroll view. Compares safeAreaPadding, safeAreaInset and contentMargins by their effects on content, backgrounds and scroll indicators.
+- [Text + Text is deprecated in SwiftUI | Sarunw](https://sarunw.com/posts/swiftui-text-plus-deprecated) — Sarunw · article catalogue
+  **Published:** `2026-12-02`
+  **NeKI brief:** Replaces concatenated SwiftUI Text views with interpolation while retaining inline styling. An English and Thai example shows how a single string-catalog entry lets translators reorder text and placeholders.
+- [Restoring UI state with SceneStorage in SwiftUI](https://tanaschita.com/swiftui-scene-storage) — Tanaschita · article catalogue
+  **Published:** `2026-11-30`
+  **NeKI brief:** Compares @SceneStorage with view-local @State and shared @AppStorage using a document search query and sort choice. Shows why a restored scene can maintain its own values independently of other windows.
+- [Distinctive patterns for categorical data in Swift Charts](https://nilcoalescing.com/blog/DistinctivePatternsForCategoricalDataInSwiftCharts) — Nil Coalescing · article catalogue
+  **Published:** `2026-11-25`
+  **NeKI brief:** Builds tiled line, dot and checkerboard fills for Swift Charts and applies them through the foreground-style scale so the legend matches. Resolves each style against Differentiate Without Color while retaining the category's color.
+- [Custom container views in SwiftUI](https://nilcoalescing.com/blog/CustomContainerViewsInSwiftUI) — Nil Coalescing · article catalogue
+  **Published:** `2026-11-24`
+  **NeKI brief:** Builds a custom SwiftUI step list from subviews and sections. Compares per-view iteration with collection access for numbering and grouping, then uses ContainerValues to mark notes while explaining which boundaries stop those values.
+- [Drag and drop reordering in SwiftUI grids](https://tanaschita.com/swiftui-drag-to-reorder) — Tanaschita · article catalogue
+  **Published:** `2026-11-23`
+  **NeKI brief:** Adds iOS 27 drag reordering to a LazyVGrid with reorderable and reorderContainer. Applies the ReorderDifference to a stable-ID array by removing moved items before finding their destination.
+- [Scroll-driven effects in SwiftUI: phases, geometry and scroll state](https://nilcoalescing.com/blog/ScrollDrivenEffectsInSwiftUI) — Nil Coalescing · article catalogue
+  **Published:** `2026-11-19`
+  **NeKI brief:** Compares scroll transitions and geometry-derived visual effects with state driven by scroll geometry and visibility. Uses carousel examples to show when a view-local effect suffices and when an Equatable value or visibility threshold limits state updates.
+- [Managing scroll position in SwiftUI](https://tanaschita.com/swiftui-scroll-position) — Tanaschita · article catalogue
+  **Published:** `2026-11-16`
+  **NeKI brief:** Binds a photo grid to an ID-based ScrollPosition for reading the visible item and jumping to an item or edge. Stable photo IDs also give SwiftUI a way to retain context across grid reflow.
+- [How to move a navigation title to the leading edge in SwiftUI | Sarunw](https://sarunw.com/posts/swiftui-toolbar-title-alignment) — Sarunw · article catalogue
+  **Published:** `2026-11-12`
+  **NeKI brief:** Uses toolbarTitleAlignment to position a real navigation title per screen while preserving its subtitle and VoiceOver heading. Simulator comparisons cover colliding toolbar items, collapsed large titles, and iPhone Duo's vertical bar.
+- [What is GlassEffectContainer in SwiftUI and how to use it | Sarunw](https://sarunw.com/posts/swiftui-glasseffectcontainer) — Sarunw · article catalogue
+  **Published:** `2026-11-10`
+  **NeKI brief:** Demonstrates grouping custom Liquid Glass shapes with GlassEffectContainer. Compares proximity blending, explicit glassEffectUnion grouping, and matched-geometry or materialize transitions, with tested spacing observations scoped to iOS 27.
+- [Presenting contextual controls with SwiftUI's inspector](https://tanaschita.com/swiftui-inspector) — Tanaschita · article catalogue
+  **Published:** `2026-11-09`
+  **NeKI brief:** Builds a contextual inspector that adapts between a trailing column and a sheet. The author reports iOS 27.2 issues with reopening after swipe dismissal, column width, and programmatic detent changes.
+- [The effect of fixedSize() on view sizing and layout in SwiftUI](https://nilcoalescing.com/blog/TheEffectOfFixedSizeOnViewSizingAndLayoutInSwiftUI) — Nil Coalescing · article catalogue
+  **Published:** `2026-11-09`
+  **NeKI brief:** Explains fixedSize as an unspecified size proposal and shows how text, flexible shapes and stacks resolve their ideal sizes. Uses axis-specific examples to preserve wrapped text and demonstrates when an inflexible child overflows its parent.
+- [The many faces of localizable strings in Swift | Swift with Majid](https://swiftwithmajid.com/2026/11/07/the-many-faces-of-localizable-strings-in-swift) — Swift with Majid · article catalogue
+  **Published:** `2026-11-07T00:00:00+00:00`
+  **NeKI brief:** Compares String, LocalizedStringKey, and LocalizedStringResource when Swift packages own their localizations. Shows how resources carry the bundle, while String Catalog symbols provide typed keys and interpolation parameters.
 - [The role of layout priority in SwiftUI containers](https://nilcoalescing.com/blog/TheRoleOfLayoutPriorityInSwiftUIContainers) — Nil Coalescing · article catalogue
   **Published:** `2026-11-03`
   **NeKI brief:** Distinguishes how stacks allocate space by priority from how ZStack derives its own size. Shows custom Layout access to subview priorities and explains why lazy containers, list rows, and ViewThatFits follow different sizing or selection policies.
@@ -5712,6 +5778,210 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [SwiftUI HIG Skill](https://github.com/ozdemirburak/swiftui-hig-skill) — iOS Dev Tools · iOS Dev Tools: Appbooks, SwiftUI HIG Skill, iOS App Icon Generator, Git Pushups — Source repository · Topics: App Distribution & Store Operations · Swift · SwiftUI
+  **Published:** `2026-12-17T17:30:42.077Z`
+  **NeKI brief:** Documents a coding-agent skill that pairs locally available Apple design and review guidance with a Swift and property-list scanner. The README describes project checks and their reporting modes, including CI-friendly output.
+- [Detecting a New Day in a SwiftUI App](https://roland.leth.ro/blog/tech/detecting-a-new-day-in-a-swiftui-app) — Those Who Swift · Issue 297 — Article · Topics: Swift · SwiftUI
+  **Published:** `2026-12-16T21:30:49.742Z`
+  **NeKI brief:** Recomputes the start of the current day on foreground entry and handles significant time changes. Useful when a suspended or background-launched app may miss a midnight notification.
+- [Apple Opens a Developer Center in Berlin (We Were There), and Text + Text Is Deprecated](https://moelnaggar14.substack.com/p/swiftmo-2) — Those Who Swift · Issue 297 — Article · Topics: Swift · SwiftUI
+  **Published:** `2026-12-16T21:30:49.742Z`
+  **NeKI brief:** Reports on the Berlin Apple Developer Center and demonstrates how styled Text interpolation can replace Text concatenation in localized SwiftUI strings.
+- [UI animations, website design systems and AI skills](https://dedly.co/) — SwiftLee Weekly · Issue 354 — Article · Topics: AI Development · Swift · SwiftUI
+  **Published:** `2026-12-15T15:05:07.000Z`
+  **NeKI brief:** Collects credited UI motion examples by interaction type and pairs clips with implementation prompts. Useful when comparing motion patterns before reproducing them in SwiftUI or another UI framework.
+- [Community Profile](https://developer.apple.com/news/community-profile-yang-xu) — Fatbobman’s Swift Weekly · Issue 166 — Article · Topics: Developer Community & Business · Performance · Swift
+  **Published:** `2026-12-14T12:02:00.956Z`
+  **NeKI brief:** Profiles the independent developer behind Fatbobman’s Blog and Swift Weekly, including how his SwiftUI and Core Data projects grew into bilingual developer education.
+- [ViewModifier.Content Is a Placeholder, Not Your View](https://l.fatbobman.com/w0166-03) — Fatbobman’s Swift Weekly · Issue 166 — Article · Topics: Swift · SwiftUI
+  **Published:** `2026-12-14T12:02:00.956Z`
+  **NeKI brief:** Uses nested instances of a SwiftUI modifier to show that Content represents a scoped placeholder. Discusses an experimental change in OpenSwiftUI and distinguishes that experiment from the framework behavior observed in the example.
+- [Why I Am Moving Typetoon from SwiftUI to Core Animation](https://l.fatbobman.com/w0166-04) — Fatbobman’s Swift Weekly · Issue 166 — Article · Topics: Graphics, Media & Games · Swift · SwiftUI
+  **Published:** `2026-12-14T12:02:00.956Z`
+  **NeKI brief:** Compares a SwiftUI Canvas renderer with a Core Animation implementation of the same scenes on physical Apple devices. Explains where preparation happens in each implementation and flags differences in the visual workload.
+- [Detecting a new day in a SwiftUI app](https://l.fatbobman.com/w0166-06) — Fatbobman’s Swift Weekly · Issue 166 — Article · Topics: Swift · SwiftUI
+  **Published:** `2026-12-14T12:02:00.956Z`
+  **NeKI brief:** Recomputes the start of the current day on foreground entry and handles significant time changes. Useful when a suspended or background-launched app may miss a midnight notification.
+- [Prevent layout overflow with a minimum frame width in SwiftUI](https://nilcoalescing.com/blog/PreventLayoutOverflowWithAMinimumFrameWidthInSwiftUI?ref=createwithswift.com) — Create with Swift · Issue 131 — Article · Topics: Swift · SwiftUI
+  **Published:** `2026-12-11T17:30:00.000Z`
+  **NeKI brief:** Diagnoses a scaled-to-fill header image that widens its parent stack and pushes sibling text beyond the screen. Uses a zero minimum-width frame to report the proposed width to the stack and clips the image separately.
+- [How to hide the navigation bar on scroll in SwiftUI](https://sarunw.com/posts/swiftui-hide-navigation-bar-on-scroll?ref=createwithswift.com) — Create with Swift · Issue 131 — Article · Topics: Objective-C & Cocoa · Swift · SwiftUI
+  **Published:** `2026-12-11T17:30:00.000Z`
+  **NeKI brief:** Tests navigation-bar minimization and restoration on scroll, including the interaction with a principal search field and a minimized tab bar. Shows how to keep the top safe area stable as the navigation bar disappears.
+- [Supporting undo and redo in SwiftUI](https://tanaschita.com/swiftui-undo-redo?ref=createwithswift.com) — Create with Swift · Issue 131 — Article · Topics: Swift · SwiftUI
+  **Published:** `2026-12-11T17:30:00.000Z`
+  **NeKI brief:** Makes a color edit reversible with the environment's UndoManager. Calling the same model method during undo registers its inverse as redo, and manager notifications refresh the availability of custom controls.
+- [DuoKit](https://github.com/rafael-b-g/DuoKit) — iOS Dev Tools · iOS Dev Tools: DuoKit, Liquid Glass Design, App Icon Generator , IPA-Decrypt — Source repository · Topics: Developer Tools · Swift · SwiftUI
+  **Published:** `2026-12-10T17:30:41.100Z`
+  **NeKI brief:** Offers Swift helpers to identify iPhone Duo poses and match device or layout configurations. The source explains its fit for Duo-specific interaction alongside Apple's broader guidance on adaptable layouts.
+- [MacOS Cleaner](https://github.com/AlexTkDev/MacOSCleaner) — iOS Dev Tools · iOS Dev Tools: DuoKit, Liquid Glass Design, App Icon Generator , IPA-Decrypt — Source repository · Topics: Developer Tools · Swift · SwiftUI
+  **Published:** `2026-12-10T17:30:41.100Z`
+  **NeKI brief:** Documents an open-source SwiftUI utility for macOS storage cleanup and application removal. Its README states Apple silicon and macOS requirements, preview-before-delete behavior, and use of Trash by default.
+- [iOS 27.1: DeviceHinge](https://antongubarenko.substack.com/p/ios-271-devicehinge) — Those Who Swift · Issue 296 — Article · Topics: Graphics, Media & Games · Swift · SwiftUI
+  **Published:** `2026-12-09T21:30:45.736Z`
+  **NeKI brief:** Uses SwiftUI’s DeviceHinge environment data to respond to the physical hinge angle. Contrasts hinge-aware interaction, such as a game control, with keeping layout clear of the fold.
+- [SwiftUI appearsActive: Dim Views in Inactive Windows](https://www.sagarunagar.com/blog/swiftui-appearsactive-inactive-windows) — Those Who Swift · Issue 296 — Article · Topics: Swift · SwiftUI
+  **Published:** `2026-12-09T21:30:45.736Z`
+  **NeKI brief:** Uses SwiftUI’s appearsActive environment value to make custom views respond to inactive iPad or Mac windows alongside system controls.
+- [One design system in React Native, SwiftUI, Compose and Flutter, from one token file](https://www.appetiteui.com/blog/design-system-react-native-swiftui-compose-flutter) — SwiftUI Weekly · SwiftUI Weekly - Issue #245 — Article · Topics: Cross-Platform & Web · Swift · SwiftUI
+  **Published:** `2026-12-08T15:17:57.312Z`
+  **NeKI brief:** Implements the same segmented control in React Native, SwiftUI, Jetpack Compose, and Flutter using a shared token file. Connects Figma names to platform-specific style and component code.
+- [Give your Coding Agents better direction with scaffolding](https://azamsharp.com/2026/12/01/give-your-ai-coding-agents-better-direction-with-scaffolding.html) — SwiftLee Weekly · Issue 353 — Article · Topics: AI Development · Code Quality · Cross-Platform & Web
+  **Published:** `2026-12-08T15:04:58.000Z`
+  **NeKI brief:** Sets up a SwiftUI product-list scaffold with an HTTP client, observable store, and screen before delegating the implementation. Shows how a specification and concrete boundaries complement instructions in AGENTS.md.
+- [“Unable to type-check in reasonable time” in SwiftUI: what the compiler actually counts and how to fix it](https://quasaryy.medium.com/unable-to-type-check-in-reasonable-time-in-swiftui-what-the-compiler-actually-counts-and-how-to-57bd484163d8) — SwiftLee Weekly · Issue 353 — Article · Topics: Swift · SwiftUI
+  **Published:** `2026-12-08T15:04:58.000Z`
+  **NeKI brief:** Uses compiler statistics to diagnose why type-checking a chain of SwiftUI destinations exhausted the constraint solver. The example reduces branching with enum scoping and a wrapper that disambiguates the navigationDestination overload.
+- [Safe area and content margins in SwiftUI](https://l.fatbobman.com/w0165-03) — Fatbobman’s Swift Weekly · Issue 165 — Article · Topics: Hardware & Devices · Swift · SwiftUI
+  **Published:** `2026-12-07T12:02:36.683Z`
+  **NeKI brief:** Follows safe-area insets from the window through navigation bars, keyboard regions and view modifiers into a scroll view. Compares safeAreaPadding, safeAreaInset and contentMargins by their effects on content, backgrounds and scroll indicators.
+- [Gingham Bench: Exploring the Performance Limits of Table Components on Apple Platforms](https://l.fatbobman.com/w0165-05) — Fatbobman’s Swift Weekly · Issue 165 — Article · Topics: Apple Platform Ecosystem · Performance · Swift
+  **Published:** `2026-12-07T12:02:36.683Z`
+  **NeKI brief:** Publishes comparative benchmarks for live-updating native and custom table views across Apple platforms. Describes measurement setup and the limits of comparing table implementations under different tuning and configuration.
+- [PopoverRoute: Bringing Value-Based Routing to SwiftUI Popovers](https://l.fatbobman.com/w0165-07) — Fatbobman’s Swift Weekly · Issue 165 — Article · Topics: Navigation & Deep Linking · Swift · SwiftUI
+  **Published:** `2026-12-07T12:02:36.683Z`
+  **NeKI brief:** Provides a package that registers and presents value-based routes through SwiftUI’s native popover APIs. The source includes examples, tests, and the supported platform versions.
+- [Scaffolding: Organizing Navigation into Composable Flows](https://l.fatbobman.com/w0165-08) — Fatbobman’s Swift Weekly · Issue 165 — Article · Topics: Navigation & Deep Linking · Swift · SwiftUI
+  **Published:** `2026-12-07T12:02:36.683Z`
+  **NeKI brief:** Provides feature-owned coordinators and typed routes for composing SwiftUI stacks, sheets, tabs, and split views across feature boundaries.
+- [Mastering Pickers in SwiftUI: Every Style, With Examples](https://mzeeshan.me/blog/mastering-swiftui-pickers?ref=createwithswift.com) — Create with Swift · Issue 130 — Article · Topics: Observation & State Management · Swift · SwiftUI
+  **Published:** `2026-12-04T17:00:00.000Z`
+  **NeKI brief:** Demonstrates how SwiftUI Picker changes shape with styles such as wheel, menu, segmented, and navigation link, including the selection and tagging code shared across those examples.
+- [How the SwiftUI search tab changed in iOS 27](https://sarunw.com/posts/swiftui-search-tab-ios-27?ref=createwithswift.com) — Create with Swift · Issue 130 — Article · Topics: Objective-C & Cocoa · Swift · SwiftUI
+  **Published:** `2026-12-04T17:00:00.000Z`
+  **NeKI brief:** Compares a search-role tab on iOS 26.5 and 27.2. Shows how searchTabSelection restores the separate search control and changes focus, and how a prominent tab can take that control's position.
+- [Transactions in SwiftUI](https://wesleydegroot.nl/blog/transactions-in-swiftui) — iOS Dev Weekly · Issue 779 — Article · Topics: Swift · SwiftUI
+  **Published:** `4th December 2026`
+  **NeKI brief:** Uses SwiftUI transactions to control animation scope and selectively suppress inherited animation. Includes how a custom view or representable can inspect the current transaction.
+- [Mastering Sheets in SwiftUI](https://mzeeshan.me/blog/mastering-swiftui-sheets) — Those Who Swift · Issue 295 — Article · Topics: Swift · SwiftUI
+  **Published:** `2026-12-02T21:30:41.804Z`
+  **NeKI brief:** Shows how to present secondary tasks as SwiftUI sheets and choose among detents and related presentation modifiers. Helps connect presentation behavior with what the user needs to do next.
+- [Do iOS 2026: What People Said About Do iOS 2026 in Amsterdam](https://appforce1.net/blog/do-ios-2026-positive-vibes) — SwiftLee Weekly · Issue 352 — Article · Topics: Developer Community & Business · Graphics, Media & Games · Product Design
+  **Published:** `2026-12-01T15:07:17.000Z`
+  **NeKI brief:** Summarizes what developers took away from Do iOS 2026 in Amsterdam, including agent workflows on real devices, SwiftUI rendering internals, and object-oriented UX. This is a retrospective, with attribution to attendee accounts.
+- [Distinctive patterns for categorical data in Swift Charts](https://l.fatbobman.com/w0164-04) — Fatbobman’s Swift Weekly · Issue 164 — Article · Topics: Swift · SwiftUI
+  **Published:** `2026-11-30T12:03:47.288Z`
+  **NeKI brief:** Uses repeating fills to distinguish Swift Charts categories for people who cannot rely on color differences. Routes dynamic behavior through SwiftUI’s Differentiate Without Color setting.
+- [SwiftUI @State Is Now a Macro in Xcode 27 - Lazy Initialization and Migration](https://www.sagarunagar.com/blog/swiftui-state-macro-xcode-27?ref=createwithswift.com) — Create with Swift · Issue 129 — Article · Topics: Macros & Metaprogramming · Swift · Xcode
+  **Published:** `2026-11-27T18:00:00.000Z`
+  **NeKI brief:** Explains the move from a property wrapper to an Xcode 27 SwiftUI macro for State. Examines observable reference initialization and initializer forms affected by the change.
+- [Distinctive patterns for categorical data in Swift Charts](https://nilcoalescing.com/blog/DistinctivePatternsForCategoricalDataInSwiftCharts?ref=createwithswift.com) — Create with Swift · Issue 129 — Article · Topics: Accessibility · Swift
+  **Published:** `2026-11-27T18:00:00.000Z`
+  **NeKI brief:** Builds tiled line, dot and checkerboard fills for Swift Charts and applies them through the foreground-style scale so the legend matches. Resolves each style against Differentiate Without Color while retaining the category's color.
+- [SwiftUI @State Is Now a Macro in Xcode 27](https://www.sagarunagar.com/blog/swiftui-state-macro-xcode-27) — Those Who Swift · Issue 294 — Article · Topics: Macros & Metaprogramming · Swift · Xcode
+  **Published:** `2026-11-25T21:32:46.071Z`
+  **NeKI brief:** Explains the move from a property wrapper to an Xcode 27 SwiftUI macro for State. Examines observable reference initialization and initializer forms affected by the change.
+- [MVC, MVP, MVVM, VIPER: Which Ones Matter for SwiftUI?](https://www.swiftyplace.com/blog/architecture-comparison-swiftui) — Those Who Swift · Issue 294 — Article · Topics: Architecture · Swift · SwiftUI
+  **Published:** `2026-11-25T21:32:46.071Z`
+  **NeKI brief:** Compares MVC, MVP, MVVM, and VIPER by the responsibilities each separates. The author evaluates where those boundaries help in a SwiftUI project.
+- [Scroll-driven effects in SwiftUI: phases, geometry and scroll state](https://nilcoalescing.com/blog/ScrollDrivenEffectsInSwiftUI?ref=ioscodereview.com) — iOS Code Review · Issue 94 — Article · Topics: Swift · SwiftUI
+  **Published:** `2026-11-23T18:47:34.000Z`
+  **NeKI brief:** Compares scroll transitions and geometry-derived visual effects with state driven by scroll geometry and visibility. Uses carousel examples to show when a view-local effect suffices and when an Equatable value or visibility threshold limits state updates.
+- [list of what broke on iPhone Duo](https://skarol.dev/posts/getting-your-app-ready-for-iphone-duo?ref=ioscodereview.com) — iOS Code Review · Issue 94 — Article · Topics: Apple Platform Ecosystem · SwiftUI · UIKit
+  **Published:** `2026-11-23T18:47:34.000Z`
+  **NeKI brief:** Uses Lake’s UIKit and SwiftUI migration to expose fixed-phone assumptions: side safe areas, vertical controls, idiom checks and stale geometry. Supplies a three-pose audit and explains what simulator and XCUITest workflows can actually exercise.
+- [How an Animation Gets to the Screen](https://l.fatbobman.com/w0163-02) — Fatbobman’s Swift Weekly · Issue 163 — Article · Topics: Swift · SwiftUI · Testing
+  **Published:** `2026-11-23T12:03:58.692Z`
+  **NeKI brief:** Traces animation work from app code through the Apple rendering stack. Compares UIKit, AppKit, and SwiftUI, relating the framework contracts to recordings and measurements from three platforms.
+- [SwiftUI ArrangementView for iPhone Duo Layouts](https://l.fatbobman.com/w0163-04) — Fatbobman’s Swift Weekly · Issue 163 — Article · Topics: Swift · SwiftUI
+  **Published:** `2026-11-23T12:03:58.692Z`
+  **NeKI brief:** Shows how an iPhone Duo recipe layout can use ArrangementView for split and overlay presentations. Explains the required OS version and why the primary and secondary views get different roles.
+- [SwiftUI Liquid Glass: glassEffect, containers and morphing](https://l.fatbobman.com/w0163-05) — Fatbobman’s Swift Weekly · Issue 163 — Article · Topics: Liquid Glass · Swift · SwiftUI
+  **Published:** `2026-11-23T12:03:58.692Z`
+  **NeKI brief:** Collects SwiftUI APIs for custom Liquid Glass effects, including grouping, identity-based morphing, and runtime availability. Distinguishes custom surfaces from standard system controls that already apply the material.
+- [GlassIntroKit: Building App Onboarding Animations with Liquid Glass and Metal](https://l.fatbobman.com/w0163-10) — Fatbobman’s Swift Weekly · Issue 163 — Article · Topics: Graphics, Media & Games · Liquid Glass · Swift
+  **Published:** `2026-11-23T12:03:58.692Z`
+  **NeKI brief:** Provides a SwiftUI first-launch introduction implemented with Liquid Glass and Metal across macOS and iOS. The README covers sequencing, accessibility, localization, and example app behavior.
+- [SwiftUI Liquid Glass: glassEffect, containers and morphing](https://liquidglassdesign.com/blog/swiftui-liquid-glass) — SwiftUI Weekly · SwiftUI Weekly - Issue #244 — Article · Topics: Liquid Glass · Swift · SwiftUI
+  **Published:** `2026-11-23T08:57:42.886Z`
+  **NeKI brief:** Demonstrates glass effects, shared effect containers, animated identity morphing, and glass button styles with version gating and a Material fallback.
+- [Stack SwiftUI Buttons When Equal Widths Stop Fitting](https://www.theswift.dev/posts/stack-swiftui-buttons-when-equal-widths-stop-fitting) — SwiftUI Weekly · SwiftUI Weekly - Issue #244 — Article · Topics: Liquid Glass · Swift · SwiftUI
+  **Published:** `2026-11-23T08:57:42.886Z`
+  **NeKI brief:** Measures the wider button's ideal width at the current text size. Uses the result and the inter-button spacing to decide when equal-width buttons should stack.
+- [SwiftUI Doesn't Have a List. It Wraps Someone Else's](https://aleahim.com/blog/swiftui-has-no-list) — SwiftUI Weekly · SwiftUI Weekly - Issue #244 — Article · Topics: Swift · SwiftUI
+  **Published:** `2026-11-23T08:57:42.886Z`
+  **NeKI brief:** Inspects the system views behind SwiftUI List across platforms. Explores how the backing implementation influences row hosting, caching, and prefetching.
+- [iOS 27.1: ReservedRegion](https://antongubarenko.substack.com/p/ios-271-reservedregion) — SwiftUI Weekly · SwiftUI Weekly - Issue #244 — Article · Topics: Graphics, Media & Games · Swift · SwiftUI
+  **Published:** `2026-11-23T08:57:42.886Z`
+  **NeKI brief:** Uses reserved-region geometry to keep custom SwiftUI and UIKit content away from the fold and camera cutouts. Demonstrates when the reserved-region API provides information beyond safe-area insets.
+- [iOS 27.1: ReservedRegion](https://antongubarenko.substack.com/p/ios-271-reservedregion?r=21t43r) — Create with Swift · Issue 128 — Article · Topics: Graphics, Media & Games · Swift · SwiftUI
+  **Published:** `2026-11-20T17:00:00.000Z`
+  **NeKI brief:** Uses reserved-region geometry to keep custom SwiftUI and UIKit content away from the fold and camera cutouts. Demonstrates when the reserved-region API provides information beyond safe-area insets.
+- [Removing Image Backgrounds with the Vision Framework - Preserve Size and Multiple Subjects](https://mzeeshan.me/blog/remove-image-background-vision-framework-swift?ref=createwithswift.com) — Create with Swift · Issue 128 — Article · Topics: Graphics, Media & Games · Swift · SwiftUI
+  **Published:** `2026-11-20T17:00:00.000Z`
+  **NeKI brief:** Uses Vision foreground instance masks to remove an image background. Shows how to isolate selected subjects and keep the original image bounds when composing the transparent result.
+- [Elementary](https://github.com/elementary-swift/elementary) — iOS Dev Weekly · Issue 777 — Source repository · Topics: Cross-Platform & Web · Developer Tools · Swift
+  **Published:** `20th November 2026`
+  **NeKI brief:** Provides Swift-native HTML templates and reusable components with a SwiftUI-inspired syntax.
+- [This Website Is Now Made in Swift](https://sindresorhus.com/blog/swift-website) — Those Who Swift · Issue 293 — Article · Topics: Cross-Platform & Web · Swift · SwiftUI
+  **Published:** `2026-11-18T21:45:32.263Z`
+  **NeKI brief:** Rebuilds an Astro site as static HTML generated in Swift using Elementary. Models routes as checked Swift members, validates generated links and element IDs, and emits CSS for the components each page uses.
+- [Mastering Context Menus in SwiftUI: Every Style, With Examples](https://mzeeshan.me/blog/mastering-swiftui-context-menus) — Those Who Swift · Issue 293 — Article · Topics: Swift · SwiftUI
+  **Published:** `2026-11-18T21:45:32.263Z`
+  **NeKI brief:** Collects SwiftUI context menu patterns with examples for grouped actions, control groups, toggles, submenus and custom previews. Includes the list-wide API that receives selected row IDs and can also define a primary action.
+- [What is GlassEffectContainer in SwiftUI and how to use it](https://l.fatbobman.com/w0162-04) — Fatbobman’s Swift Weekly · Issue 162 — Article · Topics: Liquid Glass · Swift · SwiftUI
+  **Published:** `2026-11-16T12:01:24.364Z`
+  **NeKI brief:** Demonstrates grouping custom Liquid Glass shapes with GlassEffectContainer. Compares proximity blending, explicit glassEffectUnion grouping, and matched-geometry or materialize transitions, with tested spacing observations scoped to iOS 27.
+- [Presenting contextual controls with SwiftUI’s inspector](https://l.fatbobman.com/w0162-05) — Fatbobman’s Swift Weekly · Issue 162 — Article · Topics: Swift · SwiftUI
+  **Published:** `2026-11-16T12:01:24.364Z`
+  **NeKI brief:** Builds a contextual inspector that adapts between a trailing column and a sheet. The author reports iOS 27.2 issues with reopening after swipe dismissal, column width, and programmatic detent changes.
+- [Yardlet: A Native Multi-Agent Workspace Built with Swift](https://l.fatbobman.com/w0162-07) — Fatbobman’s Swift Weekly · Issue 162 — Article · Topics: Personal Essays · Swift · SwiftUI
+  **Published:** `2026-11-16T12:01:24.364Z`
+  **NeKI brief:** Documents a native Mac workspace for running multiple coding-agent CLIs side by side while leaving the underlying agent loops and settings in place. The project publishes its own test conditions for memory consumption.
+- [What is GlassEffectContainer in SwiftUI and how to use it](https://sarunw.com/posts/swiftui-glasseffectcontainer?ref=createwithswift.com) — Create with Swift · Issue 127 — Article · Topics: Liquid Glass · Swift · SwiftUI
+  **Published:** `2026-11-13T19:00:00.000Z`
+  **NeKI brief:** Demonstrates grouping custom Liquid Glass shapes with GlassEffectContainer. Compares proximity blending, explicit glassEffectUnion grouping, and matched-geometry or materialize transitions, with tested spacing observations scoped to iOS 27.
+- [The effect of fixedSize() on view sizing and layout in SwiftUI](https://nilcoalescing.com/blog/TheEffectOfFixedSizeOnViewSizingAndLayoutInSwiftUI?ref=createwithswift.com) — Create with Swift · Issue 127 — Article · Topics: Swift · SwiftUI
+  **Published:** `2026-11-13T19:00:00.000Z`
+  **NeKI brief:** Explains fixedSize as an unspecified size proposal and shows how text, flexible shapes and stacks resolve their ideal sizes. Uses axis-specific examples to preserve wrapped text and demonstrates when an inflexible child overflows its parent.
+- [How SwiftUI Animates, and Where It Is Not Like UIKit](https://aleahim.com/blog/how-swiftui-animates?ref=createwithswift.com) — Create with Swift · Issue 127 — Article · Topics: Swift · SwiftUI · UIKit
+  **Published:** `2026-11-13T19:00:00.000Z`
+  **NeKI brief:** Compares SwiftUI, UIKit and AppKit animations using thread traces, simulator runs and physical devices. Documents platform differences when the main thread is blocked and identifies conclusions that come from measurements rather than a documented implementation contract.
+- [How SwiftUI Animates, and Where It Is Not Like UIKit](https://aleahim.com/blog/how-swiftui-animates) — iOS Dev Weekly · Issue 776 — Article · Topics: Swift · SwiftUI · UIKit
+  **Published:** `13th November 2026`
+  **NeKI brief:** Compares SwiftUI, UIKit and AppKit animations using thread traces, simulator runs and physical devices. Documents platform differences when the main thread is blocked and identifies conclusions that come from measurements rather than a documented implementation contract.
+- [Reorder Filtered SwiftUI Lists Without Moving Hidden Rows](https://www.theswift.dev/posts/reorder-filtered-swiftui-lists-without-moving-hidden-rows) — Those Who Swift · Issue 292 — Article · Topics: Developer Community & Business · Swift · SwiftUI
+  **Published:** `2026-11-11T21:30:49.723Z`
+  **NeKI brief:** Derives a move from the visible subset of a manually ordered SwiftUI list, then writes the reordered values only into those rows’ positions in the full list. Handles changing membership and clarifies when a sorted view should avoid drag reordering.
+- [Showing a Bundled Help Guide in Your SwiftUI App](https://swiftdevjournal.com/posts/show-help-guide-swiftui) — Those Who Swift · Issue 292 — Article · Topics: Cross-Platform & Web · Swift · SwiftUI
+  **Published:** `2026-11-11T21:30:49.723Z`
+  **NeKI brief:** Bundles a static HTML help guide with a SwiftUI app and resolves its start page from the app resources. Explains folder inclusion in Xcode and loading the local content in a web view on iOS or macOS.
+- [Active ReviewSE-0564Split continuations](https://github.com/apple/swift-evolution/blob/main/proposals/0564-split-continuations.md) — SwiftLee Weekly · Issue 349 — Source repository · Topics: Developer Tools · Personal Essays · Swift
+  **Published:** `2026-11-10T15:04:19.000Z`
+  **NeKI brief:** Separates waiting from resuming in a Swift continuation so cancellation and priority handlers can be scoped to the suspension. Also describes running a resumed task inline when it can stay on the same executor.
+- [Kiln: Live Swift / SwiftUI interpreter you can embed in any iOS or macOS app](https://go.peterfriese.dev/swiftui-kiln-live-swiftui-interpreter?s=web&t=ext) — Not only Swift · Issue 110 — Article · Topics: Swift · SwiftUI
+  **Published:** `2026-11-10`
+  **NeKI brief:** Documents an embeddable Swift interpreter with SwiftUI support, including sample hosts for evaluating code inside a native app.
+- [Introducing a Brand New OnboardingKit](https://go.peterfriese.dev/swiftui-introducing-a-brand-new-onboardingkit?s=web&t=ext) — Not only Swift · Issue 110 — Article · Topics: Swift · SwiftUI
+  **Published:** `2026-11-10`
+  **NeKI brief:** Introduces the current commercial OnboardingKit and explains the relationship between this SwiftUI onboarding SDK and the prior open-source project.
+- [SwiftUI version of A2UI](https://go.peterfriese.dev/a2ui-swiftui?s=web&t=ext) — Not only Swift · Issue 110 — Article · Topics: Cross-Platform & Web · Swift · SwiftUI
+  **Published:** `2026-11-10`
+  **NeKI brief:** Documents the A2UI Swift renderer and gives a source-level starting point for examining how generated components are represented and displayed in SwiftUI.
+- [Firenook: A faster drop-in for the Firebase emulators](https://go.peterfriese.dev/firebase-firenook-faster-firebase-emulators?s=web&t=ext) — Not only Swift · Issue 110 — Article · Topics: Swift · SwiftUI
+  **Published:** `2026-11-10`
+  **NeKI brief:** Introduces a replacement for the Firebase Local Emulator Suite that reuses common Firebase configuration and SDK integration and supports persistent local data.
+- [How SwiftUI Animates, and Where It Is Not Like UIKit](https://l.fatbobman.com/w0161-05) — Fatbobman’s Swift Weekly · Issue 161 — Article · Topics: Swift · SwiftUI · UIKit
+  **Published:** `2026-11-09T12:04:05.430Z`
+  **NeKI brief:** Compares SwiftUI, UIKit and AppKit animations using thread traces, simulator runs and physical devices. Documents platform differences when the main thread is blocked and identifies conclusions that come from measurements rather than a documented implementation contract.
+- [The role of layout priority in SwiftUI containers](https://l.fatbobman.com/w0161-06) — Fatbobman’s Swift Weekly · Issue 161 — Article · Topics: Swift · SwiftUI
+  **Published:** `2026-11-09T12:04:05.430Z`
+  **NeKI brief:** Distinguishes how stacks allocate space by priority from how ZStack derives its own size. Shows custom Layout access to subview priorities and explains why lazy containers, list rows, and ViewThatFits follow different sizing or selection policies.
+- [Xcode Code Snippets - Automate Boilerplate with Placeholders](https://www.sagarunagar.com/blog/xcode-code-snippets-boilerplate?ref=createwithswift.com) — Create with Swift · Issue 126 — Article · Topics: Swift · Testing · Xcode
+  **Published:** `2026-11-06T17:00:00.000Z`
+  **NeKI brief:** Builds reusable Xcode snippets with editable placeholders and completion shortcuts. Explains how to select a scope and track useful snippets with the team.
+- [Assistive Access — iOS Easy Mode, Revisited](https://www.basbroek.nl/assistive-access-revisited?ref=createwithswift.com) — Create with Swift · Issue 126 — Article · Topics: Accessibility · SwiftUI · UIKit
+  **Published:** `2026-11-06T17:00:00.000Z`
+  **NeKI brief:** Shows how UISupportsAssistiveAccess and a dedicated AssistiveAccess scene enable simplified app flows, including UIKit scene routing and previews. Highlights navigation icons and the limitation that third-party setup settings must remain inside the ordinary app.
+- [iPhone Duo collection | Nil Coalescing](https://nilcoalescing.com/tags/iphone-duo) — iOS Dev Weekly · Issue 775 — Article · Topics: Swift · SwiftUI
+  **Published:** `6th November 2026`
+  **NeKI brief:** Collects Nil Coalescing articles on iPhone Duo, including adaptive SwiftUI layouts and animating in response to hinge-angle changes.
+- [UIKit from SwiftUI on the iPhone Duo](https://furbo.org/2026/11/03/uikit-from-swiftui-on-the-iphone-duo) — Those Who Swift · Issue 291 — Article · Topics: Swift · SwiftUI · UIKit
+  **Published:** `2026-11-04T21:56:06.117Z`
+  **NeKI brief:** Diagnoses displaced UIKit bar and scroll indicators in a table presented from SwiftUI on iPhone Duo. Follows the inherited SwiftUI safe area across the representable boundary and lets the UIKit controller handle the insets.
+- [The Role of Layout Priority in SwiftUI Containers](https://go.peterfriese.dev/swiftui-the-role-of-layout-priority-in-swiftui-containers?s=web&t=ext) — Not only Swift · Issue 109 — Article · Topics: Swift · SwiftUI
+  **Published:** `2026-11-04`
+  **NeKI brief:** Distinguishes how stacks allocate space by priority from how ZStack derives its own size. Shows custom Layout access to subview priorities and explains why lazy containers, list rows, and ViewThatFits follow different sizing or selection policies.
 - [SwiftUI Performance: Find Redraws in Xcode Instruments](https://l.fatbobman.com/w0160-2) — Fatbobman’s Swift Weekly · Issue 160 — Article · Topics: Performance · SwiftUI · Xcode
   **Published:** `2026-11-02T12:03:05.007Z`
   **NeKI brief:** Profiles a focused interaction with Instruments' SwiftUI template, then follows View Body Updates from hierarchy totals to individual durations and root causes. Distinguishes expensive updates from frequent cheap redraws and calls for repeat measurements after changes.
@@ -5832,9 +6102,6 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 - [SwiftUI .task vs .onAppear - Async Work Done Right](https://www.sagarunagar.com/blog/swiftui-task-vs-onappear?ref=createwithswift.com) — Create with Swift · Issue 124 — Article · Topics: Concurrency · SwiftUI
   **Published:** `2026-10-17T16:00:00.000Z`
   **NeKI brief:** Replaces manually tracked onAppear tasks with task(id:) for view-owned loading and debounced search. Covers cooperative cancellation, changing request inputs, repeat appearances, and work whose lifetime must belong to a model instead.
-- [Assistive Access — iOS Easy Mode, Revisited](https://www.basbroek.nl/assistive-access-revisited?ref=createwithswift.com) — Create with Swift · Issue 124 — Article · Topics: Accessibility · SwiftUI · UIKit
-  **Published:** `2026-10-17T16:00:00.000Z`
-  **NeKI brief:** Shows how UISupportsAssistiveAccess and a dedicated AssistiveAccess scene enable simplified app flows, including UIKit scene routing and previews. Highlights navigation icons and the limitation that third-party setup settings must remain inside the ordinary app.
 - [ResortPass](https://www.resortpass.com/engineering/articles/why-resortpass-chose-a-native-ios-app) — iOS Dev Weekly · Issue 772 — Article · Topics: AI Development · Architecture · Cross-Platform & Web · SwiftUI
   **Published:** `16th October 2026`
   **NeKI brief:** Explains ResortPass’s Flutter-to-SwiftUI migration through platform behavior, SDK access, and hiring trade-offs. Describes a functionality-preserving rebuild, small modules, and automated architectural checks around coding agents while Android remains on Flutter.

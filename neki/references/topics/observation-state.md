@@ -4,11 +4,23 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** Observation, bindings, view state, data flow, and state-management trade-offs.
 
-- Last collected: `2026-11-03T16:21:49Z`
-- Indexed links shown: **242**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed links shown: **248**
 
 ## Direct-source reading
 
+- [Making UndoManager observable in SwiftUI](https://tanaschita.com/swiftui-undo-redo-observable-wrapper) — Tanaschita · article catalogue
+  **Published:** `2026-12-14`
+  **NeKI brief:** Wraps a shared UndoManager in a main-actor observable model. Undo-group and undo/redo notifications keep button availability synchronized across controls while the system manager retains responsibility for grouping.
+- [Supporting undo and redo in SwiftUI](https://tanaschita.com/swiftui-undo-redo) — Tanaschita · article catalogue
+  **Published:** `2026-12-07`
+  **NeKI brief:** Makes a color edit reversible with the environment's UndoManager. Calling the same model method during undo registers its inverse as redo, and manager notifications refresh the availability of custom controls.
+- [Restoring UI state with SceneStorage in SwiftUI](https://tanaschita.com/swiftui-scene-storage) — Tanaschita · article catalogue
+  **Published:** `2026-11-30`
+  **NeKI brief:** Compares @SceneStorage with view-local @State and shared @AppStorage using a document search query and sort choice. Shows why a restored scene can maintain its own values independently of other windows.
+- [Drag and drop reordering in SwiftUI grids](https://tanaschita.com/swiftui-drag-to-reorder) — Tanaschita · article catalogue
+  **Published:** `2026-11-23`
+  **NeKI brief:** Adds iOS 27 drag reordering to a LazyVGrid with reorderable and reorderContainer. Applies the ReorderDifference to a stable-ID array by removing moved items before finding their destination.
 - [LazyState 1.0: Now available to everyone](https://www.pointfree.co/blog/posts/228-lazystate-1-0-now-available-to-everyone) — Point-Free · article catalogue
   **Published:** `2026-09-14T00:00:00Z`
   **NeKI brief:** Introduces LazyState 1.0 for SwiftUI models whose initial value depends on parent data, explaining why the State macro solves inline lazy initialization but not dynamically constructed state.
@@ -462,6 +474,12 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [Supporting undo and redo in SwiftUI](https://tanaschita.com/swiftui-undo-redo?ref=createwithswift.com) — Create with Swift · Issue 131 — Article · Topics: Swift · SwiftUI
+  **Published:** `2026-12-11T17:30:00.000Z`
+  **NeKI brief:** Makes a color edit reversible with the environment's UndoManager. Calling the same model method during undo registers its inverse as redo, and manager notifications refresh the availability of custom controls.
+- [Mastering Pickers in SwiftUI: Every Style, With Examples](https://mzeeshan.me/blog/mastering-swiftui-pickers?ref=createwithswift.com) — Create with Swift · Issue 130 — Article · Topics: Observation & State Management · Swift · SwiftUI
+  **Published:** `2026-12-04T17:00:00.000Z`
+  **NeKI brief:** Demonstrates how SwiftUI Picker changes shape with styles such as wheel, menu, segmented, and navigation link, including the selection and tagging code shared across those examples.
 - [A Dismantled NSHostingView Can Still Create Its View Again](https://l.fatbobman.com/w0159-05) — Fatbobman’s Swift Weekly · Issue 159 — Article · Topics: macOS & AppKit · Observation & State Management · SwiftUI
   **Published:** `2026-10-26T12:04:07.007Z`
   **NeKI brief:** Diagnoses nested NSHostingView content being recreated after its outer representable is dismantled, stealing a shared terminal view. Uses a minimal reproduction to justify explicit hosting-view teardown and recoverable ownership based on live windows.

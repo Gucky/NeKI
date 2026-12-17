@@ -4,11 +4,20 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** Git, command-line work, debugging, automation, and practical developer workflows.
 
-- Last collected: `2026-11-03T16:26:50Z`
-- Indexed links shown: **2609**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed links shown: **2690**
 
 ## Direct-source reading
 
+- [Generate App Store Screenshots with RocketSim and HTML](https://www.avanderlee.com/workflow/generate-app-store-screenshots-rocketsim-html-template) — Antoine van der Lee articles · article catalogue
+  **Published:** `2026-12-14T11:50:00+00:00`
+  **NeKI brief:** Combines transparent RocketSim simulator captures, localized copy and one reusable HTML template to produce App Store screenshots. Renders through Playwright, validates the PNG dimensions, and stages locale and device folders for a Helm CLI upload.
+- [Share iOS Simulator Flows with Designers and QA Engineers](https://www.avanderlee.com/ai-development/share-ios-simulator-flows-with-designers-and-qa-engineers) — Antoine van der Lee articles · article catalogue
+  **Published:** `2026-12-06T18:15:00+00:00`
+  **NeKI brief:** Records replayable Simulator paths as read-only screenshot pages for design and QA, with checkpoint comments and explicit approval before external feedback reaches an agent. Shows when to share a visual flow and when reviewers still need TestFlight.
+- [Letting Claude Code Drive Xcode: Setting Up the Xcode MCP Server](https://martiancraft.com/blog/2026/11/xcode-mcp-server-setup-guide) — MartianCraft · article catalogue
+  **Published:** `2026-11-04`
+  **NeKI brief:** Walks through connecting Claude Code and Claude Desktop to a running Xcode workspace via mcpbridge. Covers enabling agent access, selecting an IDE instance, and checking the active scheme, build results or SwiftUI preview through the bridge.
 - [Agent hooks in Claude Code, Cursor, and Codex explained](https://www.avanderlee.com/ai-development/agent-hooks-claude-code-cursor-codex) — Antoine van der Lee articles · article catalogue
   **Published:** `2026-11-02`
   **NeKI brief:** Explains event-driven agent hooks through a build-output filtering example and compares configuration across three coding tools. Discusses when scripts can block actions, how failure behavior and timeouts matter, and why recurring stop hooks need limits.
@@ -132,6 +141,240 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [SwiftUI HIG Skill](https://github.com/ozdemirburak/swiftui-hig-skill) — iOS Dev Tools · iOS Dev Tools: Appbooks, SwiftUI HIG Skill, iOS App Icon Generator, Git Pushups — Source repository · Topics: App Distribution & Store Operations · Swift · SwiftUI
+  **Published:** `2026-12-17T17:30:42.077Z`
+  **NeKI brief:** Documents a coding-agent skill that pairs locally available Apple design and review guidance with a Swift and property-list scanner. The README describes project checks and their reporting modes, including CI-friendly output.
+- [Zots](https://www.zots.dev/) — iOS Dev Tools · iOS Dev Tools: Appbooks, SwiftUI HIG Skill, iOS App Icon Generator, Git Pushups — Article · Topics: Developer Tools · Navigation & Deep Linking
+  **Published:** `2026-12-17T17:30:42.077Z`
+  **NeKI brief:** Describes coordinating multiple coding-agent clients, sharing project skills across the team, and routing work when a teammate's agent has capacity. The public page separates its individual macOS workflow from paid team functions.
+- [DualMac](https://dualmac.app/) — iOS Dev Tools · iOS Dev Tools: Appbooks, SwiftUI HIG Skill, iOS App Icon Generator, Git Pushups — Article · Topics: Developer Tools · Hardware & Devices
+  **Published:** `2026-12-17T17:30:42.077Z`
+  **NeKI brief:** Documents an iPhone and iPad client for macOS Screen Sharing over the user's network. It offers keyboard and trackpad input, including a split screen for controlling a Mac from an iPhone in portrait.
+- [Plan Shelf](https://planshelf.app/) — iOS Dev Tools · iOS Dev Tools: Appbooks, SwiftUI HIG Skill, iOS App Icon Generator, Git Pushups — Article · Topics: Developer Tools
+  **Published:** `2026-12-17T17:30:42.077Z`
+  **NeKI brief:** Keeps separate task lists beside terminal agent sessions. Capturing short follow-up tasks and moving the next one into an agent session makes it a lead for tracking parallel coding work.
+- [Quite Handy](https://quitehandy.app/) — iOS Dev Tools · iOS Dev Tools: Appbooks, SwiftUI HIG Skill, iOS App Icon Generator, Git Pushups — Article · Topics: App Intents & System Surfaces · Combine & Reactive Programming · Developer Tools
+  **Published:** `2026-12-17T17:30:42.077Z`
+  **NeKI brief:** Combines local screen markup with color sampling, contrast checks, OCR and captures on macOS. Its public guide explains keyboard triggers for drawing and spotlighting interface details during a review.
+- [App Store 2026 Wrapped: AI Referrals](https://nicovlr.github.io/app-store-wrapped/which-ai-sends-you-users) — SwiftLee Weekly · Issue 354 — Article · Topics: App Distribution & Store Operations · Developer Tools · Graphics, Media & Games
+  **Published:** `2026-12-15T15:05:07.000Z`
+  **NeKI brief:** Analyzes App Store Connect web and app referrers after an indie app’s download spike. Shows the limits of small-sample attribution and introduces read-only skills for generating referral summaries or a year-in-review video.
+- [Control the iOS Simulator on a Mac Mini Remotely](https://www.rocketsim.app/blog/control-ios-simulator-mac-mini-remotely) — SwiftLee Weekly · Issue 354 — Article · Topics: Developer Tools · Xcode
+  **Published:** `2026-12-15T15:05:07.000Z`
+  **NeKI brief:** Shows how to run an interactive Simulator preview on a development Mac mini and open it from another Mac. Covers LAN setup, browser input, and when a private network is needed for remote access.
+- [ImplementedSE-0563Improve Interaction Between `@main` and Top-Level Code](https://github.com/apple/swift-evolution/blob/main/proposals/0563-improve-interaction-between-at-main-and-top-level-code.md) — SwiftLee Weekly · Issue 354 — Source repository · Topics: Developer Tools · Swift
+  **Published:** `2026-12-15T15:05:07.000Z`
+  **NeKI brief:** Changes when Swift parses a source as top-level executable code, so adopting an @main entry point produces fewer confusing failures. The proposal describes source compatibility and the distinction between scripts and module entry points.
+- [simbox: Run Apple Simulators and Toolchains Near-Natively on Linux](https://l.fatbobman.com/w0166-07) — Fatbobman’s Swift Weekly · Issue 166 — Article · Topics: Dependency Injection · Developer Tools · Product Design
+  **Published:** `2026-12-14T12:02:00.956Z`
+  **NeKI brief:** Documents experimental tooling for replaying and comparing an iOS Simulator build between a Mac worker and Linux runtime. Distinguishes paired-Mac builds, fixture tests, and current physical-device coverage.
+- [terminal-mac: A Standalone macOS Inside Your Terminal, Built as an Isolated Desktop for AI Agents](https://l.fatbobman.com/w0166-08) — Fatbobman’s Swift Weekly · Issue 166 — Article · Topics: AI Development · Developer Tools · Product Design
+  **Published:** `2026-12-14T12:02:00.956Z`
+  **NeKI brief:** Documents an early-release macOS guest workflow that streams an isolated desktop into a terminal on Apple silicon, including the boundary between the macOS host, the guest helper, and the viewer.
+- [swift-compilation-testing](https://github.com/pointfreeco/swift-compilation-testing) — iOS Dev Weekly · Issue 780 — Source repository · Topics: Developer Tools · Swift · Testing
+  **Published:** `11th December 2026`
+  **NeKI brief:** Provides Swift tests that assert whether code compiles and which diagnostics it produces. Rendered diagnostics can be used to record expected type-system and API constraints at the test call site.
+- [DuoKit](https://github.com/rafael-b-g/DuoKit) — iOS Dev Tools · iOS Dev Tools: DuoKit, Liquid Glass Design, App Icon Generator , IPA-Decrypt — Source repository · Topics: Developer Tools · Swift · SwiftUI
+  **Published:** `2026-12-10T17:30:41.100Z`
+  **NeKI brief:** Offers Swift helpers to identify iPhone Duo poses and match device or layout configurations. The source explains its fit for Duo-specific interaction alongside Apple's broader guidance on adaptable layouts.
+- [Shotik](https://shotik.app/) — iOS Dev Tools · iOS Dev Tools: DuoKit, Liquid Glass Design, App Icon Generator , IPA-Decrypt — Article · Topics: App Distribution & Store Operations · Developer Tools
+  **Published:** `2026-12-10T17:30:41.100Z`
+  **NeKI brief:** Starts an app improvement review from a store listing and offers a connected code workflow for deeper findings. Describes its free store-only check and the limited set of project metadata the service receives.
+- [MacOS Cleaner](https://github.com/AlexTkDev/MacOSCleaner) — iOS Dev Tools · iOS Dev Tools: DuoKit, Liquid Glass Design, App Icon Generator , IPA-Decrypt — Source repository · Topics: Developer Tools · Swift · SwiftUI
+  **Published:** `2026-12-10T17:30:41.100Z`
+  **NeKI brief:** Documents an open-source SwiftUI utility for macOS storage cleanup and application removal. Its README states Apple silicon and macOS requirements, preview-before-delete behavior, and use of Trash by default.
+- [I Work With LLMs. My Codebase Is Learning to Need Them Less](https://aleahim.com/blog/learning-to-need-llms-less) — Those Who Swift · Issue 296 — Article · Topics: AI Development · Developer Tools · Objective-C & Cocoa
+  **Published:** `2026-12-09T21:30:45.736Z`
+  **NeKI brief:** Uses shell guards and commit-specific authorization to enforce rules that concurrent coding agents repeatedly missed. The author describes workflow controls and presents reduced dependence on models as a goal.
+- [Your CI Runner Is Production](https://appforce1.net/blog/your-ci-runner-is-production) — Those Who Swift · Issue 296 — Article · Topics: App Distribution & Store Operations · Developer Tools · Security & Privacy
+  **Published:** `2026-12-09T21:30:45.736Z`
+  **NeKI brief:** Treats CI as part of the production release path because it holds signing material and App Store credentials. Covers expiring credentials, reducing token permissions, and pinning GitHub Actions to immutable revisions.
+- [ImplementedSE-0562Ownership for Subscript Parameters](https://github.com/apple/swift-evolution/blob/main/proposals/0562-subscript-ownership-parameters.md) — SwiftLee Weekly · Issue 353 — Source repository · Topics: Developer Tools · Swift
+  **Published:** `2026-12-08T15:04:58.000Z`
+  **NeKI brief:** Extends subscript parameters with borrowing, consuming, and inout ownership. Explains why noncopyable indices and mutation need the same parameter capabilities available to functions.
+- [AcceptedSE-0566Infer generic arguments of result builder attributes](https://github.com/apple/swift-evolution/blob/main/proposals/0566-infer-result-builder-generics.md) — SwiftLee Weekly · Issue 353 — Source repository · Topics: Developer Tools · Swift
+  **Published:** `2026-12-08T15:04:58.000Z`
+  **NeKI brief:** Lets Swift infer generic arguments when a result builder is used as an attribute. Examples show how expected value types can supply the element type for an array builder.
+- [🔒 Check your public repo’s GitHub Actions triggers](https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo) — iOS CI Newsletter · Issue 99 — Source repository · Topics: Developer Tools · Personal Essays
+  **Published:** `2026-12-06T00:00:00.000Z`
+  **NeKI brief:** Records the default restriction on pull_request_target in affected public repositories and points to the applicable workflow policy. Useful for investigating why a previously running fork check stopped.
+- [Sets up the read-only switch](https://github.com/CocoaPods/trunk.cocoapods.org/pull/616) — iOS Dev Weekly · Issue 779 — Source repository · Topics: Developer Tools · Objective-C & Cocoa
+  **Published:** `4th December 2026`
+  **NeKI brief:** Records the CocoaPods Trunk change that rejects new submissions when read-only mode is active. Useful alongside the published plan when distinguishing publication changes from availability of existing pods.
+- [PreviewMD](https://github.com/ychani/PreviewMD) — iOS Dev Tools · iOS Dev Tools: PreviewMD, Drew's Xcode MCP Server, ShotLingo, Echobell — Source repository · Topics: Developer Tools · Security & Privacy
+  **Published:** `2026-12-03T18:01:59.448Z`
+  **NeKI brief:** Provides Finder Quick Look for Markdown and a separate reader for browsing files and folders. The README distinguishes the preview extension from the standalone application and documents its installation and privacy behavior.
+- [Drew's Xcode MCP Server](https://github.com/drewster99/drews-xcode-mcp) — iOS Dev Tools · iOS Dev Tools: PreviewMD, Drew's Xcode MCP Server, ShotLingo, Echobell — Source repository · Topics: AI Development · Apple Platform Ecosystem · Xcode
+  **Published:** `2026-12-03T18:01:59.448Z`
+  **NeKI brief:** Documents an Xcode MCP server under its current name and distinguishes it from the similarly named projects and the MCP integration shipped with Xcode.
+- [Agent Companion](https://agentcompanion.app/) — iOS Dev Tools · iOS Dev Tools: PreviewMD, Drew's Xcode MCP Server, ShotLingo, Echobell — Article · Topics: Developer Tools · Objective-C & Cocoa · Performance
+  **Published:** `2026-12-03T18:01:59.448Z`
+  **NeKI brief:** Indexes existing Claude Code sessions locally and links terminal history to the live session for review. The documentation explains full-text search across profiles and the queue for sessions waiting on user input.
+- [Mobile Agent Testers](https://github.com/pierridotite/mobile-agent-testers) — iOS Dev Tools · iOS Dev Tools: PreviewMD, Drew's Xcode MCP Server, ShotLingo, Echobell — Source repository · Topics: AI Development · Developer Tools · Testing
+  **Published:** `2026-12-03T18:01:59.448Z`
+  **NeKI brief:** Runs parallel mobile UX test scenarios on hosted runners and documents how results become reproducible testing leads. Treat the runner coverage and test-persona results as repository-provided examples.
+- [Keyclash](https://keyclash.app/) — iOS Dev Tools · iOS Dev Tools: PreviewMD, Drew's Xcode MCP Server, ShotLingo, Echobell — Article · Topics: Developer Tools · Hardware & Devices · Maps & Location
+  **Published:** `2026-12-03T18:01:59.448Z`
+  **NeKI brief:** Maps keyboard shortcuts used by installed Mac apps and highlights assignments shared by more than one app. The examples expose conflicts between terminal, window-manager and productivity shortcuts.
+- [A ‘Weak’ Too Far](https://blog.eternalstorms.at/2026/11/23/a-weak-too-far-debugging-a-swift-miscompilation) — Those Who Swift · Issue 295 — Article · Topics: Developer Tools · Swift
+  **Published:** `2026-12-02T21:30:41.804Z`
+  **NeKI brief:** Investigates a weak capture in a local Swift closure that behaves differently in Debug and optimized Release builds. Useful when isolating a compiler miscompilation from application logic.
+- [I Accidentally Got Claude Code and Codex Talking](https://samwize.com/2026/11/19/i-accidentally-got-claude-code-and-codex-talking) — Those Who Swift · Issue 295 — Article · Topics: AI Development · Developer Tools
+  **Published:** `2026-12-02T21:30:41.804Z`
+  **NeKI brief:** Describes resuming a Claude Code task from Codex in the PR’s existing worktree. Shows how the author transferred task context and checked the result before continuing related work.
+- [Bazel 10: Automatic Output Base Cleanup](https://adincebic.com/2026/11/22/bazel-automatic-output-base-cleanup.html) — Those Who Swift · Issue 295 — Article · Topics: Cross-Platform & Web · Developer Tools
+  **Published:** `2026-12-02T21:30:41.804Z`
+  **NeKI brief:** Explains a Bazel 10 flag that removes a workspace’s output base on server shutdown. Useful for checking cleanup trade-offs when many short-lived Git worktrees create separate build directories.
+- [ActorRPC](https://github.com/elementary-swift/actor-rpc) — Fatbobman’s Swift Weekly · Issue 164 — Source repository · Topics: Concurrency · Developer Tools · Swift
+  **Published:** `2026-11-30T12:03:47.288Z`
+  **NeKI brief:** Documents CovalentRPC, the project previously called ActorRPC. Shows protocol-defined service calls over HTTP and states that its alpha API and wire format require a Swift snapshot and may change.
+- [A ‘Weak’ Too Far: Debugging a Swift Miscompilation](https://l.fatbobman.com/w0164-02) — Fatbobman’s Swift Weekly · Issue 164 — Article · Topics: Concurrency · Developer Tools · Swift
+  **Published:** `2026-11-30T12:03:47.288Z`
+  **NeKI brief:** Investigates a release-only crash involving weak capture in an AppKit closure. Compares optimized and unoptimized compiler output and reports how the author isolated the optimizer behavior.
+- [OhMyShot](https://github.com/MMFoundation/OhMyShot) — Fatbobman’s Swift Weekly · Issue 164 — Source repository · Topics: Developer Tools · Foundation & Data Formats · Performance
+  **Published:** `2026-11-30T12:03:47.288Z`
+  **NeKI brief:** Documents a native macOS capture and OCR tool with local-first data handling, optional model packs, and published measurements for wakeups, memory, and capture performance.
+- [Flocon: Giving AI Assistants a Window into Your App at Runtime](https://l.fatbobman.com/w0164-07) — Fatbobman’s Swift Weekly · Issue 164 — Article · Topics: AI Development · Developer Tools · Objective-C & Cocoa
+  **Published:** `2026-11-30T12:03:47.288Z`
+  **NeKI brief:** Presents a desktop debugger and app SDKs for observing a development app’s network calls, timeline, database state, and crashes. Covers local app inspection and simulated network conditions.
+- [FloconSwift](https://github.com/openflocon/FloconSwift) — Fatbobman’s Swift Weekly · Issue 164 — Source repository · Topics: Developer Tools · Swift · Swift Package Manager
+  **Published:** `2026-11-30T12:03:47.288Z`
+  **NeKI brief:** Documents the Swift SDK that connects a developer’s iOS or macOS app to Flocon’s desktop debugger. Lists supported platforms and diagnostic surfaces for Swift applications.
+- [Kido](https://github.com/kido-sh/kido) — Fatbobman’s Swift Weekly · Issue 164 — Source repository · Topics: Dependency Injection · Developer Tools · Personal Essays
+  **Published:** `2026-11-30T12:03:47.288Z`
+  **NeKI brief:** Documents the Kido CLI and source repository, including how container images start Darwin micro-VMs and the platform prerequisites for running them.
+- [swift-server/swift-service-lifecycle](https://github.com/swift-server/swift-service-lifecycle) — iOS Dev Weekly · Issue 778 — Source repository · Topics: Concurrency · Developer Tools · Swift
+  **Published:** `27th November 2026`
+  **NeKI brief:** Documents Swift Service Lifecycle support for coordinated asynchronous startup, shutdown and cancellation across application services.
+- [xcmutate: diff-driven mutation testing for Swift](https://github.com/RyoHirota68/xcmutate) — iOS Dev Weekly · Issue 778 — Source repository · Topics: Developer Tools · Swift · Testing
+  **Published:** `27th November 2026`
+  **NeKI brief:** Runs tests after modifying candidate expressions in changed Swift code and reports surviving mutations. Examples illustrate how a passing line-coverage check can miss a boundary-value assertion.
+- [Codex Desk](https://github.com/blucca/codex-desk) — iOS Dev Tools · iOS Dev Tools: App Store Preview Video Checker, PriceCopilot, AppScreen, Codex Desk — Source repository · Topics: Developer Tools · Objective-C & Cocoa
+  **Published:** `2026-11-26T17:30:35.647Z`
+  **NeKI brief:** Searches local Codex history and relates a task's response to its original shell or tool evidence. The repository demonstrates linking back to the exact prior investigation or resuming it in Codex.
+- [WhipDesk](https://whipdesk.com/) — iOS Dev Tools · iOS Dev Tools: App Store Preview Video Checker, PriceCopilot, AppScreen, Codex Desk — Article · Topics: AI Development · Developer Tools · Testing
+  **Published:** `2026-11-26T17:30:35.647Z`
+  **NeKI brief:** Describes self-hosted browser access to local development machines, with support for terminal and desktop agent sessions. The comparison outlines supported agent and machine-access workflows.
+- [AgentDE](https://agentde.github.io/agentde) — iOS Dev Tools · iOS Dev Tools: App Store Preview Video Checker, PriceCopilot, AppScreen, Codex Desk — Article · Topics: Developer Tools
+  **Published:** `2026-11-26T17:30:35.647Z`
+  **NeKI brief:** Collects session status and permission prompts across projects and opens the corresponding active terminal. Documents reading the Claude Code session registry and accepting other clients through hooks.
+- [LayAuto4](https://layautoapp.com/) — iOS Dev Tools · iOS Dev Tools: App Store Preview Video Checker, PriceCopilot, AppScreen, Codex Desk — Article · Topics: Developer Tools
+  **Published:** `2026-11-26T17:30:35.647Z`
+  **NeKI brief:** Groups app windows, browser tabs and terminal sessions by work context. Includes integration examples for selecting an agent project and returning to the corresponding group.
+- [xcmutate: Mutation Testing for Swift](https://forums.swift.org/t/i-built-a-mutation-testing-tool-for-swift-to-check-whether-ai-written-tests-actually-test-anything/91043) — Those Who Swift · Issue 294 — Article · Topics: AI Development · Swift · Testing
+  **Published:** `2026-11-25T21:32:46.071Z`
+  **NeKI brief:** Introduces xcmutate, which changes source expressions and reruns tests to see whether they detect the behavioral change. The discussion covers screening changed code and sharing work across CI jobs.
+- [🧹 Reclaim disk space with Plonge](https://github.com/mattt/plonge) — iOS CI Newsletter · Issue 98 — Source repository · Topics: AI Development · Developer Tools · Personal Essays
+  **Published:** `2026-11-25T00:00:00.000Z`
+  **NeKI brief:** Explains a developer-cache discovery and cleanup tool, including how it uses running-agent information when deciding which paths may still be in use.
+- [Returned For RevisionSE-0549Package Manager HTTP Proxy Configuration](https://github.com/apple/swift-evolution/blob/main/proposals/0549-swiftpm-proxy-configuration.md) — SwiftLee Weekly · Issue 351 — Source repository · Topics: Cross-Platform & Web · Developer Tools · Swift
+  **Published:** `2026-11-24T15:09:34.000Z`
+  **NeKI brief:** Proposes cross-platform HTTP and HTTPS proxy settings for SwiftPM’s built-in HTTP client. The design discusses precedence and bypass rules, with corporate networks and CI among its motivations.
+- [AcceptedSE-0564Split continuations](https://github.com/apple/swift-evolution/blob/main/proposals/0564-split-continuations.md) — SwiftLee Weekly · Issue 351 — Source repository · Topics: Developer Tools · Personal Essays · Swift
+  **Published:** `2026-11-24T15:09:34.000Z`
+  **NeKI brief:** Separates waiting from resuming in a Swift continuation so cancellation and priority handlers can be scoped to the suspension. Also describes running a resumed task inline when it can stay on the same executor.
+- [Active ReviewSE-0567Relaxed floating-point operators](https://github.com/apple/swift-evolution/blob/main/proposals/0567-relaxed-floating-point-operators.md) — SwiftLee Weekly · Issue 351 — Source repository · Topics: Developer Tools · Performance · Swift
+  **Published:** `2026-11-24T15:09:34.000Z`
+  **NeKI brief:** Defines opt-in floating-point operators that allow the compiler to reassociate expressions. Examples explain the performance trade-off against bit-for-bit reproducibility.
+- [Active ReviewSE-0568Task cancellation scopes](https://github.com/apple/swift-evolution/blob/main/proposals/0568-task-cancellation-scopes.md) — SwiftLee Weekly · Issue 351 — Source repository · Topics: Developer Tools · Networking · Swift
+  **Published:** `2026-11-24T15:09:34.000Z`
+  **NeKI brief:** Proposes a cancellation boundary for part of a task, with examples involving timeouts and networking. A scope allows an operation to stop without cancelling the whole task or creating an extra child task.
+- [Active ReviewSE-0569Move `TopLevelEncoder` and `TopLevelDecoder` to the standard library](https://github.com/apple/swift-evolution/blob/main/proposals/0569-move-toplevelencoder-and-topleveldecoder-to-the-stdlib.md) — SwiftLee Weekly · Issue 351 — Source repository · Topics: Combine & Reactive Programming · Developer Tools · Swift
+  **Published:** `2026-11-24T15:09:34.000Z`
+  **NeKI brief:** Proposes moving TopLevelEncoder and TopLevelDecoder from Combine to the Swift standard library so generic Codable code can use them across platforms.
+- [eMudhra Intermediate CA Compromise](https://mjtsai.com/blog/2026/10/29/emudhra-intermediate-ca-compromise?ref=ioscodereview.com) — iOS Code Review · Issue 94 — Article · Topics: Developer Tools · Security & Privacy
+  **Published:** `2026-11-23T18:47:34.000Z`
+  **NeKI brief:** Rounds up reporting on weak intermediate CA keys and compares how major trust stores responded. Useful background for tracking platform certificate-trust changes.
+- [Missing Logger Symbol on macOS 15](https://mjtsai.com/blog/2026/11/02/missing-logger-symbol-on-macos-15?ref=ioscodereview.com) — iOS Code Review · Issue 94 — Article · Topics: Developer Tools · macOS & AppKit · Security & Privacy
+  **Published:** `2026-11-23T18:47:34.000Z`
+  **NeKI brief:** Reports a missing Logger.isEnabled(type:) symbol on a specific macOS 15 point release despite the SDK availability declaration. Records the crash symptoms and the narrower compatibility check developers discussed.
+- [Developing Mac Apps for Touch](https://mjtsai.com/blog/2026/10/28/developing-macos-apps-for-touch?ref=ioscodereview.com) — iOS Code Review · Issue 94 — Article · Topics: Developer Tools · macOS & AppKit · Security & Privacy
+  **Published:** `2026-11-23T18:47:34.000Z`
+  **NeKI brief:** Collects Apple design guidance and commentary on touch in macOS, with attention to which interaction assumptions need review when adding touch support to existing Mac apps.
+- [Apple and Other Outages](https://mjtsai.com/blog/2026/11/18/apple-and-other-outages?ref=ioscodereview.com) — iOS Code Review · Issue 94 — Article · Topics: Developer Tools · Security & Privacy
+  **Published:** `2026-11-23T18:47:34.000Z`
+  **NeKI brief:** Collects reporting and public status observations for a period of Apple service and other outages. Records questions about the cause as commentary rather than an established diagnosis.
+- [Split Continuations](https://forums.swift.org/t/se-0564-split-continuations/90467?ref=ioscodereview.com) — iOS Code Review · Issue 94 — Article · Topics: Developer Tools · Security & Privacy · Swift
+  **Published:** `2026-11-23T18:47:34.000Z`
+  **NeKI brief:** Discusses the Swift Evolution design for splitting the resumption and waiting sides of a continuation, including API naming, checked usage, and how the design helps cancellation setup.
+- [Task cancellation scopes](https://forums.swift.org/t/se-0568-task-cancellation-scopes/90920?ref=ioscodereview.com) — iOS Code Review · Issue 94 — Article · Topics: Concurrency · Developer Tools · Security & Privacy
+  **Published:** `2026-11-23T18:47:34.000Z`
+  **NeKI brief:** Discussion of SE-0568, which proposes task cancellation scopes for cancelling a portion of asynchronous work without cancelling its enclosing task.
+- [earlier open-source repository](https://github.com/twoyi/twoyi) — Fatbobman’s Swift Weekly · Issue 163 — Source repository · Topics: Cross-Platform & Web · Developer Tools · Objective-C & Cocoa
+  **Published:** `2026-11-23T12:03:58.692Z`
+  **NeKI brief:** Documents the older, discontinued Twoyi Android-container project. Useful as historical context for the distinction between that open-source codebase and the current product.
+- [Elementary](https://github.com/elementary-swift/elementary) — iOS Dev Weekly · Issue 777 — Source repository · Topics: Cross-Platform & Web · Developer Tools · Swift
+  **Published:** `20th November 2026`
+  **NeKI brief:** Provides Swift-native HTML templates and reusable components with a SwiftUI-inspired syntax.
+- [Publish](https://github.com/JohnSundell/publish) — iOS Dev Weekly · Issue 777 — Source repository · Topics: Developer Tools · Swift
+  **Published:** `20th November 2026`
+  **NeKI brief:** So, I’ve been eagerly awaiting John Sundell’s Swift based static site generator for a while, and just before the holidays he made the last part of it available. It consists of Publish, Plot, Ink, and Splash. I’m not someone who pines to write everything in…
+- [Kilobat CLI](https://github.com/seifip/kilobat-cli) — iOS Dev Tools · iOS Dev Tools: ScreenGen, Appsupa, Kilobat CLI, Storeglow — Source repository · Topics: AI Development · Developer Tools
+  **Published:** `2026-11-19T20:20:47.472Z`
+  **NeKI brief:** Documents an open-source macOS network diagnostics CLI with Wi-Fi, DNS, HTTP and per-app connection views. The README separates the terminal tool from optional features in the companion Mac app.
+- [Tendbar](https://github.com/DabuSoft-pl/tendbar) — iOS Dev Tools · iOS Dev Tools: ScreenGen, Appsupa, Kilobat CLI, Storeglow — Source repository · Topics: Developer Tools
+  **Published:** `2026-11-19T20:20:47.472Z`
+  **NeKI brief:** Lists Claude Code sessions by active, complete, attention-needed or failed state and links each one to its terminal. The repository describes shortcuts and usage-limit visibility.
+- [Resume Bar](https://github.com/porco-rs/resume-bar) — iOS Dev Tools · iOS Dev Tools: ScreenGen, Appsupa, Kilobat CLI, Storeglow — Source repository · Topics: Developer Tools · macOS & AppKit
+  **Published:** `2026-11-19T20:20:47.472Z`
+  **NeKI brief:** Keeps resumable Claude Code and Codex sessions grouped by project in a local Mac menu bar. The README documents supported terminal apps and the Apple-silicon and macOS requirements.
+- [Lasso](https://www.trylasso.online/) — iOS Dev Tools · iOS Dev Tools: ScreenGen, Appsupa, Kilobat CLI, Storeglow — Article · Topics: Developer Tools · Product Design
+  **Published:** `2026-11-19T20:20:47.472Z`
+  **NeKI brief:** Provides transient live screen markup for demos and UI reviews, including arrows and numbered steps. The public release notes describe controls for capture-preview timing and overlay behavior.
+- [Blacksmith Testbox for iOS development](https://rizwan.dev/blog/2026-11-14_blacksmith-testbox-for-ios) — Those Who Swift · Issue 293 — Article · Topics: Dependency Injection · Developer Tools · Testing
+  **Published:** `2026-11-18T21:45:32.263Z`
+  **NeKI brief:** Exercises an iOS build and localized Simulator screenshot sweep on a persistent cloud GitHub Actions runner. Explains the use of repository setup and dependencies, a failed initial macOS configuration, and the trade-offs of shell access without Xcode’s visual tools.
+- [Cursor vs Claude Code vs Codex: How I Picked My Agent](https://aifundamentals.dev/articles/cursor-vs-claude-code-vs-codex) — SwiftLee Weekly · Issue 350 — Article · Topics: Developer Tools
+  **Published:** `2026-11-17T15:04:32.000Z`
+  **NeKI brief:** Compares the author’s use of coding agents across editor, terminal, and cloud workflows. Distills the choice into practical questions about how the developer reviews changes and where the agent runs.
+- [Returned For RevisionSE-0542Package Manager Conditional Plugin](https://github.com/apple/swift-evolution/blob/main/proposals/0542-package-manager-conditional-plugin.md) — SwiftLee Weekly · Issue 350 — Source repository · Topics: AI Development · Developer Tools · Swift
+  **Published:** `2026-11-17T15:04:32.000Z`
+  **NeKI brief:** Proposes SwiftPM build-tool plugin conditions based on host platform, target platform, and package traits. Describes the difference from explicitly invoked command plugins.
+- [Active ReviewSE-0565SE-0565: Allow Deprecating Package Products](https://github.com/apple/swift-evolution/blob/main/proposals/0565-swiftpm-allow-deprecating-package-products.md) — SwiftLee Weekly · Issue 350 — Source repository · Topics: AI Development · Swift · Swift Package Manager
+  **Published:** `2026-11-17T15:04:32.000Z`
+  **NeKI brief:** Proposes deprecation metadata for Swift package products so tools can warn consumers before a library or executable is removed and point to alternatives.
+- [Image Attachments](https://github.com/swiftlang/swift-evolution/blob/main/proposals/testing/0014-image-attachments-in-swift-testing-apple-platforms.md) — iOS Dev Weekly · Issue 776 — Source repository · Topics: Apple Platform Ecosystem · Swift · Testing
+  **Published:** `13th November 2026`
+  **NeKI brief:** The implemented Swift Testing proposal describes attaching images to test results on Apple platforms, with report integration and examples of supported attachment inputs.
+- [Poses](https://github.com/naftaly/poses) — iOS Dev Tools · iOS Dev Tools: Poses, AppDrift, App Discovery Radar, Screenshot Size Validator — Source repository · Topics: Developer Tools · Objective-C & Cocoa · Testing
+  **Published:** `2026-11-12T17:31:04.286Z`
+  **NeKI brief:** Documents a test helper that sets named hinge poses in an iPhone Duo simulator. Includes its Xcode runtime requirements, a simulator self-test and a distinction between the helper and an Apple-supported automation interface.
+- [Chime 4 Breakfast](https://www.onekapisch.com/products/chime-4-breakfast) — iOS Dev Tools · iOS Dev Tools: Poses, AppDrift, App Discovery Radar, Screenshot Size Validator — Article · Topics: AI Development · Developer Tools · macOS & AppKit
+  **Published:** `2026-11-12T17:31:04.286Z`
+  **NeKI brief:** Adds a local completion cue for supported AI desktop tools so long coding tasks can run in another window. Documents optional visual cues and signed Mac distribution.
+- [Being a meat proxy for AI should be grounds for getting people fired](https://swiftrocks.com/being-a-meat-proxy-for-ai-should-be-grounds-for-getting-people-fired) — Those Who Swift · Issue 292 — Article · Topics: AI Development · Developer Tools · Testing
+  **Published:** `2026-11-11T21:30:49.723Z`
+  **NeKI brief:** Argues that delegating implementation or review to an agent still leaves its human owner responsible for verifying claims and understanding the change. Describes the review burden when untested answers are passed through as completed work.
+- [vapor-sse](https://github.com/kylebrowning/vapor-sse) — Fatbobman’s Swift Weekly · Issue 161 — Source repository · Topics: Developer Tools · Foundation & Data Formats · Swift
+  **Published:** `2026-11-09T12:04:05.430Z`
+  **NeKI brief:** Documents the renamed swift-sse package for Vapor and Hummingbird. Explains the package traits and release-specific framework, Swift toolchain, and platform requirements.
+- [MockMini: A Minimalist Network Proxy Core Built with C and Swift](https://l.fatbobman.com/w0161-09) — Fatbobman’s Swift Weekly · Issue 161 — Article · Topics: Developer Tools · Swift · Testing
+  **Published:** `2026-11-09T12:04:05.430Z`
+  **NeKI brief:** Documents a small C and Swift network-proxy core and the boundary of its supported transports. The project describes its packet processing, sanitizer checks, and fuzz testing.
+- [apple-research-skill](https://github.com/BaherTamer/apple-research-skill) — Those Who Swift · Devs for Devs: Research First - Making AI Read Apple's Docs Before It Writes Code — Source repository · Topics: Apple Platform Ecosystem · Developer Tools · Objective-C & Cocoa
+  **Published:** `2026-11-08T21:30:38.671Z`
+  **NeKI brief:** Provides an Apple-platform research skill that assembles primary documentation, release notes and WWDC materials into a report. Checks installed toolchain and deployment settings, records unresolved questions, and stops before planning or implementation.
+- [💬 Turn Slack and Teams conversations into pull requests](https://github.blog/changelog/2026-11-06-github-copilot-in-slack-and-teams-is-generally-available) — iOS CI Newsletter · Issue 97 — Article · Topics: AI Development · Developer Tools
+  **Published:** `2026-11-08T00:00:00.000Z`
+  **NeKI brief:** Records how the generally available GitHub integration turns a Slack or Teams thread into an issue, change, or pull request. Identifies the collaboration surface where requests begin.
+- [BlackHole](https://github.com/ExistentialAudio/BlackHole) — iOS Dev Weekly · Issue 775 — Source repository · Topics: Developer Tools
+  **Published:** `6th November 2026`
+  **NeKI brief:** Documents a macOS audio loopback driver that moves audio between applications; the repository describes installation and channel configurations useful when diagnosing simulator output.
+- [Glasshand](https://glasshand.com/) — iOS Dev Tools · iOS Dev Tools: Push Notification Tester, Rejection Decoder, simulator-use — Article · Topics: AI Development · Developer Tools · Hardware & Devices
+  **Published:** `2026-11-05T19:19:04.493Z`
+  **NeKI brief:** Describes remotely accessing rented Apple devices from coding agents. The public page distinguishes physical iPhone interaction from hosted Mac workflows.
+- [TimeMachineEjector](https://github.com/wata/TimeMachineEjector) — iOS Dev Tools · iOS Dev Tools: Push Notification Tester, Rejection Decoder, simulator-use — Source repository · Topics: Developer Tools · macOS & AppKit
+  **Published:** `2026-11-05T19:19:04.493Z`
+  **NeKI brief:** Documents a Mac menu-bar utility that detects when Time Machine backup and cleanup finish before ejecting the external disk. Explains the installation and background monitoring purpose.
+- [Carbon](https://github.com/AlexDemzz/carbon) — iOS Dev Tools · iOS Dev Tools: Push Notification Tester, Rejection Decoder, simulator-use — Source repository · Topics: AI Development · Developer Tools · macOS & AppKit
+  **Published:** `2026-11-05T19:19:04.493Z`
+  **NeKI brief:** Captures meetings as local Markdown files for later review or use with an external coding assistant. The README explains the native menu-bar workflow and the absence of a hosted transcription account.
+- [Xcode 27.3 adds GitHub Copilot to its built-in coding assistant](https://9to5mac.com/2026/11/03/xcode-27-3-adds-github-copilot-to-its-built-in-coding-assistant) — Those Who Swift · Issue 291 — Article · Topics: AI Development · Developer Tools · Xcode
+  **Published:** `2026-11-04T21:56:06.117Z`
+  **NeKI brief:** Reports that the Xcode 27.3 beta adds GitHub Copilot to the built-in assistant and several task-specific skills. Notes the planned switch from XIP to Apple Encrypted Archive for later Xcode distribution.
+- [Agent Hooks in Claude Code, Cursor, and Codex](https://go.peterfriese.dev/ai-agent-hooks-claude-code-cursor-codex?s=web&t=ext) — Not only Swift · Issue 109 — Article · Topics: AI Development · CI/CD & Automation · Developer Tools
+  **Published:** `2026-11-04`
+  **NeKI brief:** Explains event-driven agent hooks through a build-output filtering example and compares configuration across three coding tools. Discusses when scripts can block actions, how failure behavior and timeouts matter, and why recurring stop hooks need limits.
 - [Run Multiple Claude Code Agents on the Same Xcode Project](https://l.fatbobman.com/w0160-7) — Fatbobman’s Swift Weekly · Issue 160 — Article · Topics: AI Development · Developer Tools · Testing · Xcode
   **Published:** `2026-11-02T12:03:05.007Z`
   **NeKI brief:** Demonstrates parallel coding agents silently overwriting each other’s app on a shared simulator despite separate worktrees. Uses stamped build numbers to expose the collision, then isolates simulator UDIDs and DerivedData per session.

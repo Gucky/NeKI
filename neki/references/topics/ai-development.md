@@ -4,11 +4,29 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** Apple Intelligence, Foundation Models, ML, generative-AI workflows, and developer tooling.
 
-- Last collected: `2026-11-03T16:26:50Z`
-- Indexed links shown: **544**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed links shown: **585**
 
 ## Direct-source reading
 
+- [A Few Reflections on Learning and Building with AI Agents Over the Past Few Months](https://fatbobman.com/en/posts/learning-and-building-with-ai-agents) — Fatbobman · article catalogue
+  **Published:** `2026-12-09T14:00:00.000Z`
+  **NeKI brief:** Describes learning Swift through project-specific agent experiments, using Swift packages to enforce architecture boundaries, and verifying behavior across tests and devices. A folding-screen layout feedback loop illustrates the value of investigating an apparent simulator issue.
+- [Share iOS Simulator Flows with Designers and QA Engineers](https://www.avanderlee.com/ai-development/share-ios-simulator-flows-with-designers-and-qa-engineers) — Antoine van der Lee articles · article catalogue
+  **Published:** `2026-12-06T18:15:00+00:00`
+  **NeKI brief:** Records replayable Simulator paths as read-only screenshot pages for design and QA, with checkpoint comments and explicit approval before external feedback reaches an agent. Shows when to share a visual flow and when reviewers still need TestFlight.
+- [xctrace: Parse Xcode Instruments Traces with AI Agents](https://www.avanderlee.com/ai-development/xctrace-parse-xcode-instruments-traces-with-ai-agents) — Antoine van der Lee articles · article catalogue
+  **Published:** `2026-11-30T11:05:00+00:00`
+  **NeKI brief:** Compares three agent analyses of the same Instruments trace and finds recurring export overhead and inconsistent secondary findings. Extracts and ranks the measurements with reusable code, then gives the agent a compact result to investigate.
+- [Xcode MCP vs xcodebuild: Build Speed Compared - SwiftLee](https://www.avanderlee.com/ai-development/xcode-mcp-vs-xcodebuild) — Antoine van der Lee articles · article catalogue
+  **Published:** `2026-11-23T14:54:13+00:00`
+  **NeKI brief:** Benchmarks Xcode MCP builds and tests against xcodebuild on one project and machine. Separates small repeated runs, full test suites, structured diagnostics and the cache effects of switching tools in the same worktree.
+- [Finally, Apple Frees us from Domains | Swiftjective-C](https://swiftjectivec.com/Finally-Apple-Frees-us-from-Domains) — Swiftjective-C · article catalogue
+  **Published:** `2026-11-04T00:00:00-06:00`
+  **NeKI brief:** Uses a coaching app to illustrate the Siri AI developer preview's move beyond predefined domains. The example pairs custom App Intents with a Markdown App Skill that explains when to combine actions and ask follow-up questions.
+- [Letting Claude Code Drive Xcode: Setting Up the Xcode MCP Server](https://martiancraft.com/blog/2026/11/xcode-mcp-server-setup-guide) — MartianCraft · article catalogue
+  **Published:** `2026-11-04`
+  **NeKI brief:** Walks through connecting Claude Code and Claude Desktop to a running Xcode workspace via mcpbridge. Covers enabling agent access, selecting an IDE instance, and checking the active scheme, build results or SwiftUI preview through the bridge.
 - [Agent hooks in Claude Code, Cursor, and Codex explained](https://www.avanderlee.com/ai-development/agent-hooks-claude-code-cursor-codex) — Antoine van der Lee articles · article catalogue
   **Published:** `2026-11-02`
   **NeKI brief:** Explains event-driven agent hooks through a build-output filtering example and compares configuration across three coding tools. Discusses when scripts can block actions, how failure behavior and timeouts matter, and why recurring stop hooks need limits.
@@ -302,15 +320,123 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
-- [Guidelines and Guardrails Belong in Git](https://allenpike.com/2026/in-repo-agent-instructions) — SwiftLee Weekly · Issue 348 — Article · Topics: AI Development · Code Quality · Developer Career & Practice
-  **Published:** `2026-11-03T15:05:23.000Z`
+- [Don’t Miss These Must-Have Verification Tools for Agentic iOS App Development](https://www.natashatherobot.com/p/verification-tools-for-agentic-ios-app-development) — Those Who Swift · Issue 297 — Article · Topics: AI Development · Swift · Xcode
+  **Published:** `2026-12-16T21:30:49.742Z`
+  **NeKI brief:** Surveys iOS verification tools for coding agents, including Xcode’s MCP tools, simulator checks, accessibility review skills, and SwiftLint.
+- [I Work With LLMs. My Codebase Is Learning to Need Them Less](https://aleahim.com/blog/learning-to-need-llms-less) — Those Who Swift · Issue 296 — Article · Topics: AI Development · Developer Tools · Objective-C & Cocoa
+  **Published:** `2026-12-09T21:30:45.736Z`
+  **NeKI brief:** Uses shell guards and commit-specific authorization to enforce rules that concurrent coding agents repeatedly missed. The author describes workflow controls and presents reduced dependence on models as a goal.
+- [Some Thoughts on Development: Engineering Governance for Medium and Large AI-Driven Projects (Part 1)](https://l.fatbobman.com/w0165-06) — Fatbobman’s Swift Weekly · Issue 165 — Article · Topics: AI Development · Architecture · Developer Career & Practice
+  **Published:** `2026-12-07T12:02:36.683Z`
+  **NeKI brief:** Discusses failure modes observed when coding agents work on larger codebases and ways to constrain decisions during planning. This first part focuses on engineering governance before implementation and calibration.
+- [On-Device Text Recognition with OCRTool in iOS 27](https://www.appcoda.com/ocrtool?ref=createwithswift.com) — Create with Swift · Issue 130 — Article · Topics: AI Development · Foundation & Data Formats · Swift
+  **Published:** `2026-12-04T17:00:00.000Z`
+  **NeKI brief:** Builds a book-cover reader that gives a Foundation Models session on-device Vision OCR. Explains how OCRTool contributes recognized text to a follow-up model operation.
+- [Drew's Xcode MCP Server](https://github.com/drewster99/drews-xcode-mcp) — iOS Dev Tools · iOS Dev Tools: PreviewMD, Drew's Xcode MCP Server, ShotLingo, Echobell — Source repository · Topics: AI Development · Apple Platform Ecosystem · Xcode
+  **Published:** `2026-12-03T18:01:59.448Z`
+  **NeKI brief:** Documents an Xcode MCP server under its current name and distinguishes it from the similarly named projects and the MCP integration shipped with Xcode.
+- [ShotLingo](https://shotlingo.com/) — iOS Dev Tools · iOS Dev Tools: PreviewMD, Drew's Xcode MCP Server, ShotLingo, Echobell — Article · Topics: AI Development · App Distribution & Store Operations
+  **Published:** `2026-12-03T18:01:59.448Z`
+  **NeKI brief:** Builds localized App Store screenshot sets from simulator captures and configurable layouts. Its guide describes mapping images into flat, angled, or handheld frames and exporting device-sized results.
+- [The Curse of Six Logins](https://allenpike.com/2026/five-logins-and-naming-things) — Those Who Swift · Issue 295 — Article · Topics: AI Development · Code Quality
+  **Published:** `2026-12-02T21:30:41.804Z`
+  **NeKI brief:** Describes coding-agent mistakes caused by six meanings of login in a Rails codebase. Introduces a repository glossary to give people and agents explicit names for each concept.
+- [I Accidentally Got Claude Code and Codex Talking](https://samwize.com/2026/11/19/i-accidentally-got-claude-code-and-codex-talking) — Those Who Swift · Issue 295 — Article · Topics: AI Development · Developer Tools
+  **Published:** `2026-12-02T21:30:41.804Z`
+  **NeKI brief:** Describes resuming a Claude Code task from Codex in the PR’s existing worktree. Shows how the author transferred task context and checked the result before continuing related work.
+- [we're now using 79x fewer tokens than Xcode MCP for Simulator navigation](https://www.rocketsim.app/blog/testing-ai-agents-ios-simulator) — SwiftLee Weekly · Issue 352 — Tutorial · Topics: Accessibility · AI Development · Testing
+  **Published:** `2026-12-01T15:07:17.000Z`
+  **NeKI brief:** Benchmarks agent-driven Simulator interactions against a deterministic test app. Uses repeated labels, sparse accessibility data, and visually ambiguous screens to separate tool limitations from inconsistent model decisions.
+- [Agentic Engineering in Teams: Building Practices People Can Trust](https://livsycode.com/best-practices/agentic-engineering-in-teams-building-practices-people-can-trust?ref=createwithswift.com) — Create with Swift · Issue 129 — Article · Topics: AI Development · Code Quality · Swift
+  **Published:** `2026-11-27T18:00:00.000Z`
+  **NeKI brief:** Uses a passing but hard-to-review agent-authored pull request to motivate explicit work boundaries, review ownership, and evidence that covers the intended behavior.
+- [PriceCopilot](https://pricecopilot.app/en) — iOS Dev Tools · iOS Dev Tools: App Store Preview Video Checker, PriceCopilot, AppScreen, Codex Desk — Article · Topics: AI Development · App Distribution & Store Operations · Combine & Reactive Programming
+  **Published:** `2026-11-26T17:30:35.647Z`
+  **NeKI brief:** Organizes App Store prices by territory and combines that view with tools for managing offers and codes. Treat the market comparisons as inputs for research rather than a record of App Store requirements.
+- [WhipDesk](https://whipdesk.com/) — iOS Dev Tools · iOS Dev Tools: App Store Preview Video Checker, PriceCopilot, AppScreen, Codex Desk — Article · Topics: AI Development · Developer Tools · Testing
+  **Published:** `2026-11-26T17:30:35.647Z`
+  **NeKI brief:** Describes self-hosted browser access to local development machines, with support for terminal and desktop agent sessions. The comparison outlines supported agent and machine-access workflows.
+- [What a Read-Only App Store Connect MCP Server Taught Me](https://blakecrosley.com/blog/appstore-connect-mcp-read-only) — Those Who Swift · Issue 294 — Article · Topics: AI Development · App Distribution & Store Operations
+  **Published:** `2026-11-25T21:32:46.071Z`
+  **NeKI brief:** Explains how a read-only App Store Connect MCP client enforces its request scope in code. The case study distinguishes tool annotations from controls on requests, credentials, and redirects.
+- [🧹 Reclaim disk space with Plonge](https://github.com/mattt/plonge) — iOS CI Newsletter · Issue 98 — Source repository · Topics: AI Development · Developer Tools · Personal Essays
+  **Published:** `2026-11-25T00:00:00.000Z`
+  **NeKI brief:** Explains a developer-cache discovery and cleanup tool, including how it uses running-agent information when deciding which paths may still be in use.
+- [Kilobat CLI](https://github.com/seifip/kilobat-cli) — iOS Dev Tools · iOS Dev Tools: ScreenGen, Appsupa, Kilobat CLI, Storeglow — Source repository · Topics: AI Development · Developer Tools
+  **Published:** `2026-11-19T20:20:47.472Z`
+  **NeKI brief:** Documents an open-source macOS network diagnostics CLI with Wi-Fi, DNS, HTTP and per-app connection views. The README separates the terminal tool from optional features in the companion Mac app.
+- [Image attachments with Vision and Foundation Models in iOS 27](https://www.youtube.com/watch?v=I6c_cig0ugA) — Those Who Swift · Issue 293 — Video · Topics: AI Development · Foundation & Data Formats · Swift
+  **Published:** `2026-11-18T21:45:32.263Z`
+  **NeKI brief:** Builds a wine-label reader that sends Vision OCR and an image attachment to a Foundation Models session, then populates a SwiftData-backed form. The linked sample checks vision support and sanitizes generated vintage and alcohol values.
+- [Returned For RevisionSE-0542Package Manager Conditional Plugin](https://github.com/apple/swift-evolution/blob/main/proposals/0542-package-manager-conditional-plugin.md) — SwiftLee Weekly · Issue 350 — Source repository · Topics: AI Development · Developer Tools · Swift
+  **Published:** `2026-11-17T15:04:32.000Z`
+  **NeKI brief:** Proposes SwiftPM build-tool plugin conditions based on host platform, target platform, and package traits. Describes the difference from explicitly invoked command plugins.
+- [Active ReviewSE-0565SE-0565: Allow Deprecating Package Products](https://github.com/apple/swift-evolution/blob/main/proposals/0565-swiftpm-allow-deprecating-package-products.md) — SwiftLee Weekly · Issue 350 — Source repository · Topics: AI Development · Swift · Swift Package Manager
+  **Published:** `2026-11-17T15:04:32.000Z`
+  **NeKI brief:** Proposes deprecation metadata for Swift package products so tools can warn consumers before a library or executable is removed and point to alternatives.
+- [Active ReviewSE-0566Infer generic arguments of result builder attributes](https://github.com/apple/swift-evolution/blob/main/proposals/0566-infer-result-builder-generics.md) — SwiftLee Weekly · Issue 350 — Source repository · Topics: AI Development · Developer Tools · Swift
+  **Published:** `2026-11-17T15:04:32.000Z`
+  **NeKI brief:** Lets Swift infer generic arguments when a result builder is used as an attribute. Examples show how expected value types can supply the element type for an array builder.
+- [Heimdall: Managing App Store Connect Safely with AI Agents](https://l.fatbobman.com/w0162-08) — Fatbobman’s Swift Weekly · Issue 162 — Article · Topics: AI Development · App Distribution & Store Operations · Developer Career & Practice
+  **Published:** `2026-11-16T12:01:24.364Z`
+  **NeKI brief:** Documents an App Store Connect and App Store Server API integration arranged by functional profiles. Describes read-only operation, write confirmation, and audit history for authorized account administration.
+- [Apple Intelligence Group Lab 11/5/26 — Q&A](https://antongubarenko.substack.com/p/apple-intelligence-group-lab-11526) — Create with Swift · Issue 127 — Article · Topics: AI Development · Developer Community & Business · Testing
+  **Published:** `2026-11-13T19:00:00.000Z`
+  **NeKI brief:** Community notes from Apple’s group lab summarize tool-intent opt-in, choosing among exposed actions, background execution, and testing. Includes questions on skill composition, privacy, and Foundation Models.
+- [announcing a similar move](https://shopify.engineering/back-to-native) — iOS Dev Weekly · Issue 776 — Article · Topics: AI Development · Cross-Platform & Web · Swift
+  **Published:** `13th November 2026`
+  **NeKI brief:** Explains why Shopify is moving its mobile apps from React Native back to Swift and Kotlin: coding agents changed native-development economics while platform-specific UI and capabilities increased the value of direct SDK access.
+- [Chime 4 Breakfast](https://www.onekapisch.com/products/chime-4-breakfast) — iOS Dev Tools · iOS Dev Tools: Poses, AppDrift, App Discovery Radar, Screenshot Size Validator — Article · Topics: AI Development · Developer Tools · macOS & AppKit
+  **Published:** `2026-11-12T17:31:04.286Z`
+  **NeKI brief:** Adds a local completion cue for supported AI desktop tools so long coding tasks can run in another window. Documents optional visual cues and signed Mac distribution.
+- [CanyonOS](https://canyonos.ai/) — iOS Dev Tools · iOS Dev Tools: Poses, AppDrift, App Discovery Radar, Screenshot Size Validator — Article · Topics: AI Development
+  **Published:** `2026-11-12T17:31:04.286Z`
+  **NeKI brief:** Describes policy files for agent model and spending rules and exporting tool activity to OpenTelemetry-compatible observability services. The public documentation distinguishes workflow data from optional CLI telemetry.
+- [Hurry Up And Wait](https://benscheirman.com/2026/11/hurry-up-and-wait) — SwiftLee Weekly · Issue 349 — Article · Topics: AI Development · Concurrency
+  **Published:** `2026-11-10T15:04:19.000Z`
+  **NeKI brief:** Questions productivity claims for AI software factories by following work through scope agreement, validation, deployment and operational feedback. Argues that faster coding can move queues downstream and that delivery improves by addressing the current bottleneck.
+- [A2UI](https://go.peterfriese.dev/a2ui-org?s=web&t=ext) — Not only Swift · Issue 110 — Article · Topics: AI Development · Cross-Platform & Web · Graphics, Media & Games
+  **Published:** `2026-11-10`
+  **NeKI brief:** Describes a protocol for rendering agent-selected components through a host application’s native UI and styling.
+- [whenwords](https://go.peterfriese.dev/github-issue-110?s=web&t=ext) — Not only Swift · Issue 110 — Article · Topics: AI Development · Foundation & Data Formats · Testing
+  **Published:** `2026-11-10`
+  **NeKI brief:** Specifies relative time formatting and duration parsing with a language-independent behavior spec and YAML test cases. The repository illustrates how an agent can implement a shared interface in a project’s own language.
+- [💬 Turn Slack and Teams conversations into pull requests](https://github.blog/changelog/2026-11-06-github-copilot-in-slack-and-teams-is-generally-available) — iOS CI Newsletter · Issue 97 — Article · Topics: AI Development · Developer Tools
+  **Published:** `2026-11-08T00:00:00.000Z`
+  **NeKI brief:** Records how the generally available GitHub integration turns a Slack or Teams thread into an issue, change, or pull request. Identifies the collaboration surface where requests begin.
+- [timestamped Q&A summary](https://antongubarenko.substack.com/p/apple-intelligence-group-lab-11426) — iOS Dev Weekly · Issue 775 — Article · Topics: AI Development · App Intents & System Surfaces · Testing
+  **Published:** `6th November 2026`
+  **NeKI brief:** Summarizes developer questions from the November Apple Intelligence Group Lab with time references for App Intents, tool availability, error handling, testing, and localization.
+- [simulator-use](https://simulator-use.dev/) — iOS Dev Tools · iOS Dev Tools: Push Notification Tester, Rejection Decoder, simulator-use — Article · Topics: Accessibility · AI Development · Xcode
+  **Published:** `2026-11-05T19:19:04.493Z`
+  **NeKI brief:** Documents a simulator-control interface for building an app, reading accessibility labels and interacting with visible controls. Publishes benchmark context and comparisons for evaluating persistent versus per-call engine startup.
+- [Glasshand](https://glasshand.com/) — iOS Dev Tools · iOS Dev Tools: Push Notification Tester, Rejection Decoder, simulator-use — Article · Topics: AI Development · Developer Tools · Hardware & Devices
+  **Published:** `2026-11-05T19:19:04.493Z`
+  **NeKI brief:** Describes remotely accessing rented Apple devices from coding agents. The public page distinguishes physical iPhone interaction from hosted Mac workflows.
+- [Floot](https://floot.com/en) — iOS Dev Tools · iOS Dev Tools: Push Notification Tester, Rejection Decoder, simulator-use — Article · Topics: Persistence & Synchronisation
+  **Published:** `2026-11-05T19:19:04.493Z`
+  **NeKI brief:** Documents a managed path for turning a generated project into packages for web, mobile stores and desktop. The public workflow describes the hosted project and service integrations relevant before choosing the tool.
+- [Cognitive Forces](https://massicotte.org/blog/cognitve-forces) — Those Who Swift · Issue 291 — Article · Topics: AI Development · Developer Career & Practice
+  **Published:** `2026-11-04T21:56:06.117Z`
+  **NeKI brief:** Reflects on the way human limits shape the complexity of systems engineers build. Examines what changes when agents can produce software faster than their operators can understand it, and why technical judgment remains difficult to substitute.
+- [Guidelines and Guardrails Belong in Git](https://allenpike.com/2026/in-repo-agent-instructions) — Those Who Swift · Issue 291 — Article · Topics: AI Development · Code Quality · Developer Career & Practice
+  **Published:** `2026-11-04T21:56:06.117Z`
   **NeKI brief:** Argues for versioning team agent guidance alongside deterministic checks, reproducible environments, and review ownership. Explains graduated lint feedback, ratchets, and session observability as ways to improve shared behavior without bloating global instructions.
+- [Closing Up: Why I’m making some of my projects closed-source](https://danielsaidi.com/blog/2026/10/29/closing-up-why-i-m-making-some-of-my-projects-closed-source) — Those Who Swift · Issue 291 — Article · Topics: AI Development · Developer Career & Practice · Developer Community & Business
+  **Published:** `2026-11-04T21:56:06.117Z`
+  **NeKI brief:** Explains a maintainer’s move from permissive open-source libraries to licensed commercial versions amid maintenance fatigue and AI reuse. Clarifies that archived MIT releases remain available, while future maintenance and feature access follow a different model.
+- [Xcode 27.3 adds GitHub Copilot to its built-in coding assistant](https://9to5mac.com/2026/11/03/xcode-27-3-adds-github-copilot-to-its-built-in-coding-assistant) — Those Who Swift · Issue 291 — Article · Topics: AI Development · Developer Tools · Xcode
+  **Published:** `2026-11-04T21:56:06.117Z`
+  **NeKI brief:** Reports that the Xcode 27.3 beta adds GitHub Copilot to the built-in assistant and several task-specific skills. Notes the planned switch from XIP to Apple Encrypted Archive for later Xcode distribution.
+- [Agent Hooks in Claude Code, Cursor, and Codex](https://go.peterfriese.dev/ai-agent-hooks-claude-code-cursor-codex?s=web&t=ext) — Not only Swift · Issue 109 — Article · Topics: AI Development · CI/CD & Automation · Developer Tools
+  **Published:** `2026-11-04`
+  **NeKI brief:** Explains event-driven agent hooks through a build-output filtering example and compares configuration across three coding tools. Discusses when scripts can block actions, how failure behavior and timeouts matter, and why recurring stop hooks need limits.
+- [Caliper: Evals for Agent Skills and MCPs](https://go.peterfriese.dev/tools-caliper-evals-for-agent-skills?s=web&t=ext) — Not only Swift · Issue 109 — Article · Topics: AI Development · Personal Essays · Systems Programming
+  **Published:** `2026-11-04`
+  **NeKI brief:** Documents a harness for evaluating agent skills and MCP tools by running repeatable scenarios, gathering evidence, and comparing agent outcomes.
 - [Bring Receipts](https://kean.blog/post/pr-reviews-are-for-humans) — SwiftLee Weekly · Issue 348 — Article · Topics: AI Development · Code Quality · Developer Career & Practice · Testing
   **Published:** `2026-11-03T15:05:23.000Z`
   **NeKI brief:** Moves agent code review and evidence gathering before opening a pull request. Describes reproduced failures, before-and-after artifacts, independent integration review, and risk tiers that increase human scrutiny for critical areas while preserving merge responsibility.
-- [Closing Up: Why I’m making some of my projects closed-source](https://danielsaidi.com/blog/2026/10/29/closing-up-why-i-m-making-some-of-my-projects-closed-source) — SwiftLee Weekly · Issue 348 — Article · Topics: AI Development · Developer Career & Practice · Developer Community & Business
-  **Published:** `2026-11-03T15:05:23.000Z`
-  **NeKI brief:** Explains a maintainer’s move from permissive open-source libraries to licensed commercial versions amid maintenance fatigue and AI reuse. Clarifies that archived MIT releases remain available, while future maintenance and feature access follow a different model.
 - [Run Multiple Claude Code Agents on the Same Xcode Project](https://l.fatbobman.com/w0160-7) — Fatbobman’s Swift Weekly · Issue 160 — Article · Topics: AI Development · Developer Tools · Testing · Xcode
   **Published:** `2026-11-02T12:03:05.007Z`
   **NeKI brief:** Demonstrates parallel coding agents silently overwriting each other’s app on a shared simulator despite separate worktrees. Uses stamped build numbers to expose the collision, then isolates simulator UDIDs and DerivedData per session.
@@ -482,9 +608,6 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 - [duttish’s comment on Hacker News](https://news.ycombinator.com/item?id=50073633) — iOS Dev Weekly · Issue 772 — Article · Topics: AI Development · Code Quality
   **Published:** `16th October 2026`
   **NeKI brief:** Collects developer responses to Anthropic’s source-control rewrite, including doubts about replacing detailed code review with intent review. Useful as a counterpoint on maintainability and the evidence behind coding-speed claims.
-- [Shopify’s move back to native](https://shopify.engineering/back-to-native) — iOS Dev Weekly · Issue 772 — Article · Topics: AI Development · Cross-Platform & Web · Swift
-  **Published:** `16th October 2026`
-  **NeKI brief:** Explains why Shopify is moving its mobile apps from React Native back to Swift and Kotlin: coding agents changed native-development economics while platform-specific UI and capabilities increased the value of direct SDK access.
 - [ResortPass](https://www.resortpass.com/engineering/articles/why-resortpass-chose-a-native-ios-app) — iOS Dev Weekly · Issue 772 — Article · Topics: AI Development · Architecture · Cross-Platform & Web · SwiftUI
   **Published:** `16th October 2026`
   **NeKI brief:** Explains ResortPass’s Flutter-to-SwiftUI migration through platform behavior, SDK access, and hiring trade-offs. Describes a functionality-preserving rebuild, small modules, and automated architectural checks around coding agents while Android remains on Flutter.

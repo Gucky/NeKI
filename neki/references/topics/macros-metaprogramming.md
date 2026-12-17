@@ -4,11 +4,17 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** Macros, compiler plugins, generated code, and metaprogramming techniques.
 
-- Last collected: `2026-11-03T16:21:49Z`
-- Indexed links shown: **176**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed links shown: **182**
 
 ## Direct-source reading
 
+- [CompilationTesting Case Studies](https://www.pointfree.co/blog/posts/242-compilationtesting-case-studies) — Point-Free · article catalogue
+  **Published:** `2026-12-09T00:00:00Z`
+  **NeKI brief:** Uses CompilationTesting to pin down an unavailable overload's diagnostic, preserve a known compilation issue, and snapshot macro errors and fix-its after type checking. The StructuredQueries examples cover behavior a syntax-only macro test cannot observe.
+- [CompilationTesting 0.1: Now available to everyone](https://www.pointfree.co/blog/posts/241-compilationtesting-0-1-now-available-to-everyone) — Point-Free · article catalogue
+  **Published:** `2026-12-07T00:00:00Z`
+  **NeKI brief:** Introduces the public CompilationTesting release with inline snapshots of compiler diagnostics from Swift snippets. Examples exercise unavailable operators, loaded macro plugins, and compiler settings such as Swift language mode and default actor isolation.
 - [Beta preview: CompilationTesting](https://www.pointfree.co/blog/posts/234-beta-preview-compilationtesting) — Point-Free · article catalogue
   **Published:** `2026-10-26`
   **NeKI brief:** Introduces compiler-diagnostic snapshots for Swift snippets, including code that must fail compilation. Demonstrates dependency and macro-plugin discovery plus language-mode configuration; the explanatory article is public, while the library beta requires Point-Free Max membership.
@@ -305,6 +311,18 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [New Codable Now Lives in swift-serialization](https://forums.swift.org/t/new-codable-now-lives-in-swift-serialization/91400) — Those Who Swift · Issue 296 — Article · Topics: Foundation & Data Formats · Macros & Metaprogramming · Swift
+  **Published:** `2026-12-09T21:30:45.736Z`
+  **NeKI brief:** Announces the move of the experimental Codable alternative into swift-serialization. The initial standalone package targets Embedded Swift and offers macro-generated conformances and format-specific APIs.
+- [SwiftUI @State Is Now a Macro in Xcode 27 - Lazy Initialization and Migration](https://www.sagarunagar.com/blog/swiftui-state-macro-xcode-27?ref=createwithswift.com) — Create with Swift · Issue 129 — Article · Topics: Macros & Metaprogramming · Swift · Xcode
+  **Published:** `2026-11-27T18:00:00.000Z`
+  **NeKI brief:** Explains the move from a property wrapper to an Xcode 27 SwiftUI macro for State. Examines observable reference initialization and initializer forms affected by the change.
+- [Native 128-Bit Decimal Floating-Point Arithmetic](https://forums.swift.org/t/native-128-bit-decimal-floating-point-arithmetic/90827) — Those Who Swift · Issue 294 — Article · Topics: Macros & Metaprogramming · Swift · Testing
+  **Published:** `2026-11-25T21:32:46.071Z`
+  **NeKI brief:** Introduces DecimalAnnex, a native Swift implementation of IEEE 754 decimal128 arithmetic. The author compares storage, special values, precision, and performance with other decimal libraries.
+- [SwiftUI @State Is Now a Macro in Xcode 27](https://www.sagarunagar.com/blog/swiftui-state-macro-xcode-27) — Those Who Swift · Issue 294 — Article · Topics: Macros & Metaprogramming · Swift · Xcode
+  **Published:** `2026-11-25T21:32:46.071Z`
+  **NeKI brief:** Explains the move from a property wrapper to an Xcode 27 SwiftUI macro for State. Examines observable reference initialization and initializer forms affected by the change.
 - [advanced techniques in Swift macros](https://www.pointfree.co/blog/posts/231-advanced-techniques-in-swift-macros?ref=ioscodereview.com) — iOS Code Review · Issue 91 — Tutorial · Topics: Macros & Metaprogramming · Swift
   **Published:** `2026-10-15T16:51:00.000Z`
   **NeKI brief:** Introduces two ways macro expansions can enlist compiler behavior beyond syntax inspection: overload-driven diagnostics and associated-type inference. Uses generated equality and memberwise initializers to explain the concrete limitations addressed by the companion tutorials.

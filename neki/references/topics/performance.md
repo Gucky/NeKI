@@ -4,11 +4,20 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** Profiling, Instruments, rendering cost, launch time, memory, and runtime efficiency.
 
-- Last collected: `2026-11-03T16:26:50Z`
-- Indexed links shown: **541**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed links shown: **565**
 
 ## Direct-source reading
 
+- [xctrace: Parse Xcode Instruments Traces with AI Agents](https://www.avanderlee.com/ai-development/xctrace-parse-xcode-instruments-traces-with-ai-agents) — Antoine van der Lee articles · article catalogue
+  **Published:** `2026-11-30T11:05:00+00:00`
+  **NeKI brief:** Compares three agent analyses of the same Instruments trace and finds recurring export overhead and inconsistent secondary findings. Extracts and ranks the measurements with reusable code, then gives the agent a compact result to investigate.
+- [Xcode MCP vs xcodebuild: Build Speed Compared - SwiftLee](https://www.avanderlee.com/ai-development/xcode-mcp-vs-xcodebuild) — Antoine van der Lee articles · article catalogue
+  **Published:** `2026-11-23T14:54:13+00:00`
+  **NeKI brief:** Benchmarks Xcode MCP builds and tests against xcodebuild on one project and machine. Separates small repeated runs, full test suites, structured diagnostics and the cache effects of switching tools in the same worktree.
+- [Scroll-driven effects in SwiftUI: phases, geometry and scroll state](https://nilcoalescing.com/blog/ScrollDrivenEffectsInSwiftUI) — Nil Coalescing · article catalogue
+  **Published:** `2026-11-19`
+  **NeKI brief:** Compares scroll transitions and geometry-derived visual effects with state driven by scroll geometry and visibility. Uses carousel examples to show when a view-local effect suffices and when an Equatable value or visibility threshold limits state updates.
 - [SwiftUI Performance: Find Redraws in Xcode Instruments - SwiftLee](https://www.avanderlee.com/swiftui/swiftui-performance-xcode-instruments) — Antoine van der Lee articles · article catalogue
   **Published:** `2026-10-19T11:27:45+00:00`
   **NeKI brief:** Profiles a focused interaction with Instruments' SwiftUI template, then follows View Body Updates from hierarchy totals to individual durations and root causes. Distinguishes expensive updates from frequent cheap redraws and calls for repeat measurements after changes.
@@ -698,6 +707,69 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [Community Profile](https://developer.apple.com/news/community-profile-yang-xu) — Fatbobman’s Swift Weekly · Issue 166 — Article · Topics: Developer Community & Business · Performance · Swift
+  **Published:** `2026-12-14T12:02:00.956Z`
+  **NeKI brief:** Profiles the independent developer behind Fatbobman’s Blog and Swift Weekly, including how his SwiftUI and Core Data projects grew into bilingual developer education.
+- [My Swift Package With 200~ Structs, NO Logics (YET) Took More than 5 (sometimes 10) Minutes To Build!](https://l.fatbobman.com/w0166-02) — Fatbobman’s Swift Weekly · Issue 166 — Article · Topics: Performance · Swift · Swift Package Manager
+  **Published:** `2026-12-14T12:02:00.956Z`
+  **NeKI brief:** Profiles a slow build in a package with many compiler-synthesized conformances, checks what the compilation batch labels actually identify, and compares one change to the synthesized coding path with the original build.
+- [Why I Am Moving Typetoon from SwiftUI to Core Animation](https://l.fatbobman.com/w0166-04) — Fatbobman’s Swift Weekly · Issue 166 — Article · Topics: Graphics, Media & Games · Swift · SwiftUI
+  **Published:** `2026-12-14T12:02:00.956Z`
+  **NeKI brief:** Compares a SwiftUI Canvas renderer with a Core Animation implementation of the same scenes on physical Apple devices. Explains where preparation happens in each implementation and flags differences in the visual workload.
+- [December 2026 — Hello Developer](https://developer.apple.com/hello/december26) — iOS Dev Weekly · Issue 780 — Article · Topics: App Distribution & Store Operations · App Intents & System Surfaces · Developer Community & Business
+  **Published:** `11th December 2026`
+  **NeKI brief:** Routes to Apple's December developer news, including the App Store Award winners, Touch on Mac Group Lab replays, and a community profile of Yang Xu.
+- [Gingham Bench: Exploring the Performance Limits of Table Components on Apple Platforms](https://l.fatbobman.com/w0165-05) — Fatbobman’s Swift Weekly · Issue 165 — Article · Topics: Apple Platform Ecosystem · Performance · Swift
+  **Published:** `2026-12-07T12:02:36.683Z`
+  **NeKI brief:** Publishes comparative benchmarks for live-updating native and custom table views across Apple platforms. Describes measurement setup and the limits of comparing table implementations under different tuning and configuration.
+- [Agent Companion](https://agentcompanion.app/) — iOS Dev Tools · iOS Dev Tools: PreviewMD, Drew's Xcode MCP Server, ShotLingo, Echobell — Article · Topics: Developer Tools · Objective-C & Cocoa · Performance
+  **Published:** `2026-12-03T18:01:59.448Z`
+  **NeKI brief:** Indexes existing Claude Code sessions locally and links terminal history to the live session for review. The documentation explains full-text search across profiles and the queue for sessions waiting on user input.
+- [Building a zero-wakeup macOS capture app and cutting Core ML OCR memory by 4×](https://l.fatbobman.com/w0164-03) — Fatbobman’s Swift Weekly · Issue 164 — Article · Topics: macOS & AppKit · Performance
+  **Published:** `2026-11-30T12:03:47.288Z`
+  **NeKI brief:** Profiles an idle macOS screen-capture utility and an on-device OCR pipeline. Describes independent power and latency gates, lower-memory handling for large images, and which targets the implementation still misses.
+- [OhMyShot](https://github.com/MMFoundation/OhMyShot) — Fatbobman’s Swift Weekly · Issue 164 — Source repository · Topics: Developer Tools · Foundation & Data Formats · Performance
+  **Published:** `2026-11-30T12:03:47.288Z`
+  **NeKI brief:** Documents a native macOS capture and OCR tool with local-first data handling, optional model packs, and published measurements for wakeups, memory, and capture performance.
+- [Native 128-Bit Decimal Floating-Point Arithmetic](https://forums.swift.org/t/native-128-bit-decimal-floating-point-arithmetic/90827) — Those Who Swift · Issue 294 — Article · Topics: Macros & Metaprogramming · Swift · Testing
+  **Published:** `2026-11-25T21:32:46.071Z`
+  **NeKI brief:** Introduces DecimalAnnex, a native Swift implementation of IEEE 754 decimal128 arithmetic. The author compares storage, special values, precision, and performance with other decimal libraries.
+- [What if you dump an Xcode Instruments trace file into an agent?](https://www.youtube.com/watch?v=3IEere1pCdI) — SwiftLee Weekly · Issue 351 — Video · Topics: Performance · Xcode
+  **Published:** `2026-11-24T15:09:34.000Z`
+  **NeKI brief:** Do iOS talk on extracting stable performance findings from an Instruments trace. Chapters compare three agent prompts with structured parsing and explain the benchmark’s time and context limits.
+- [Active ReviewSE-0567Relaxed floating-point operators](https://github.com/apple/swift-evolution/blob/main/proposals/0567-relaxed-floating-point-operators.md) — SwiftLee Weekly · Issue 351 — Source repository · Topics: Developer Tools · Performance · Swift
+  **Published:** `2026-11-24T15:09:34.000Z`
+  **NeKI brief:** Defines opt-in floating-point operators that allow the compiler to reassociate expressions. Examples explain the performance trade-off against bit-for-bit reproducibility.
+- [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026?ref=ioscodereview.com) — iOS Code Review · Issue 94 — Article · Topics: Objective-C & Cocoa · Performance · Swift
+  **Published:** `2026-11-23T18:47:34.000Z`
+  **NeKI brief:** Reports the CocoaPods cutoff for new submissions and updates, then surveys Swift package migrations, build performance diagnostics and work on compilation caching. Includes links to the relevant proposals and ecosystem announcements.
+- [Scroll-driven effects in SwiftUI: phases, geometry and scroll state](https://nilcoalescing.com/blog/ScrollDrivenEffectsInSwiftUI?ref=ioscodereview.com) — iOS Code Review · Issue 94 — Article · Topics: Swift · SwiftUI
+  **Published:** `2026-11-23T18:47:34.000Z`
+  **NeKI brief:** Compares scroll transitions and geometry-derived visual effects with state driven by scroll geometry and visibility. Uses carousel examples to show when a view-local effect suffices and when an Equatable value or visibility threshold limits state updates.
+- [Syncnext: Real-Time Video Frame Interpolation on Apple TV](https://l.fatbobman.com/w0163-03) — Fatbobman’s Swift Weekly · Issue 163 — Article · Topics: Graphics, Media & Games · Performance · Testing
+  **Published:** `2026-11-23T12:03:58.692Z`
+  **NeKI brief:** Tests real-time video interpolation approaches on physical Apple TV hardware. Compares format and device constraints, optical-flow quality, and frame-time evidence for representative content.
+- [Xcode Instruments: Profile, Fix, and Verify Performance](https://www.avanderlee.com/debugging/xcode-instruments-time-profiler?ref=createwithswift.com) — Create with Swift · Issue 128 — Article · Topics: Developer Tools · Performance · Xcode
+  **Published:** `2026-11-20T17:00:00.000Z`
+  **NeKI brief:** Uses Instruments Time Profiler to record call stacks, identify hot methods, and verify optimizations against measured samples. The workflow favors profiling representative workloads over guessing.
+- [What’s new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026) — Those Who Swift · Issue 293 — Article · Topics: Objective-C & Cocoa · Performance · Swift
+  **Published:** `2026-11-18T21:45:32.263Z`
+  **NeKI brief:** Reports the CocoaPods cutoff for new submissions and updates, then surveys Swift package migrations, build performance diagnostics and work on compilation caching. Includes links to the relevant proposals and ecosystem announcements.
+- [What’s new in Swift: November 2026 Edition](https://l.fatbobman.com/w0162-03) — Fatbobman’s Swift Weekly · Issue 162 — Article · Topics: Developer Community & Business · Objective-C & Cocoa · Swift
+  **Published:** `2026-11-16T12:01:24.364Z`
+  **NeKI brief:** Reports the CocoaPods cutoff for new submissions and updates, then surveys Swift package migrations, build performance diagnostics and work on compilation caching. Includes links to the relevant proposals and ecosystem announcements.
+- [Heimdall: Managing App Store Connect Safely with AI Agents](https://l.fatbobman.com/w0162-08) — Fatbobman’s Swift Weekly · Issue 162 — Article · Topics: AI Development · App Distribution & Store Operations · Developer Career & Practice
+  **Published:** `2026-11-16T12:01:24.364Z`
+  **NeKI brief:** Documents an App Store Connect and App Store Server API integration arranged by functional profiles. Describes read-only operation, write confirmation, and audit history for authorized account administration.
+- [[Preview] Embedded Swift support in Swift Testing](https://forums.swift.org/t/preview-embedded-swift-support-in-swift-testing/90281) — iOS Dev Weekly · Issue 776 — Article · Topics: Performance · Swift · Testing
+  **Published:** `13th November 2026`
+  **NeKI brief:** Demonstrates experimental Embedded Swift support in Swift Testing on WASI and several hardware targets. The preview describes limitations around parallel tests, tests in type extensions and the values that failure messages can display.
+- [Crossfade](https://crossfade.company/) — iOS Dev Tools · iOS Dev Tools: Poses, AppDrift, App Discovery Radar, Screenshot Size Validator — Article · Topics: Performance
+  **Published:** `2026-11-12T17:31:04.286Z`
+  **NeKI brief:** Connects coding agents to an open Figma document for inspecting selected layers and building editable screens. Includes the environment and measurement details behind the vendor's performance comparison.
+- [Finally, Apple Frees us from Domains](https://www.swiftjectivec.com/finally-apple-frees-us-from-domains) — iOS Dev Weekly · Issue 775 — Article · Topics: AI Development · App Intents & System Surfaces · Performance
+  **Published:** `6th November 2026`
+  **NeKI brief:** Explains why the Siri AI preview is relevant to domain-specific app actions and illustrates the API model through a basketball planning app.
 - [SwiftUI Performance: Find Redraws in Xcode Instruments](https://l.fatbobman.com/w0160-2) — Fatbobman’s Swift Weekly · Issue 160 — Article · Topics: Performance · SwiftUI · Xcode
   **Published:** `2026-11-02T12:03:05.007Z`
   **NeKI brief:** Profiles a focused interaction with Instruments' SwiftUI template, then follows View Body Updates from hierarchy totals to individual durations and root causes. Distinguishes expensive updates from frequent cheap redraws and calls for repeat measurements after changes.

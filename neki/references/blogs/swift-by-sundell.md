@@ -3,9 +3,13 @@
 Third-party source index. It provides source attribution and routing metadata, not republished article content. Verify article conclusions independently before applying them.
 
 - Archive: [https://www.swiftbysundell.com/archive/](https://www.swiftbysundell.com/archive/)
-- Last collected: `2026-11-03T16:21:49Z`
-- Indexed entries: **485**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed entries: **486**
 
+- [The power and limitations of using Swift statements as expressions | Swift by Sundell](https://www.swiftbysundell.com/articles/swift-statements-as-expressions)
+  **Published:** `2026-11-30`
+  **Topics:** Swift
+  **NeKI brief:** Shows how if and switch expressions simplify returns, assignments, and choosing errors to throw. Swift 6.4 examples expose limits on using them as arguments, applying try await, and inferring a common type for a nil branch.
 - [Interesting ways of using Swift optionals](https://www.swiftbysundell.com/articles/interesting-ways-of-using-swift-optionals)
   **Published:** `2026-10-30`
   **Topics:** Functional Programming · Swift

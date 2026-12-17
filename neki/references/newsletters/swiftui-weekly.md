@@ -3,8 +3,50 @@
 Third-party source index. It provides source attribution and routing metadata, not republished article content. Verify article conclusions independently before applying them.
 
 - Archive: [https://weekly.swiftwithmajid.com/archive](https://weekly.swiftwithmajid.com/archive)
-- Last collected: `2026-11-03T16:21:49Z`
-- Indexed entries: **217**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed entries: **219**
+
+## [SwiftUI Weekly - Issue #245](https://weekly.swiftwithmajid.com/p/swiftui-weekly-issue-245)
+
+- Published: `2026-12-08T15:17:57.312Z`
+
+**Topics:** Architecture · Cross-Platform & Web · Foundation & Data Formats · Graphics, Media & Games · Swift · SwiftUI
+
+**NeKI brief:** Compares localization string types for modular Swift apps and collects examples of date-change observation, undo management, adaptive layout, and fold-aware input.
+
+**Selected links:**
+- [Detecting a new day in a SwiftUI app](https://roland.leth.ro/blog/tech/detecting-a-new-day-in-a-swiftui-app) — Article · Topics: Architecture · Swift · SwiftUI
+  **NeKI brief:** Recomputes the start of the current day on foreground entry and handles significant time changes. Useful when a suspended or background-launched app may miss a midnight notification.
+- [Prevent layout overflow with a minimum frame width in SwiftUI](https://nilcoalescing.com/blog/PreventLayoutOverflowWithAMinimumFrameWidthInSwiftUI) — Article · Topics: Foundation & Data Formats · Swift · SwiftUI
+  **NeKI brief:** Diagnoses a scaled-to-fill header image that widens its parent stack and pushes sibling text beyond the screen. Uses a zero minimum-width frame to report the proposed width to the stack and clips the image separately.
+- [How to hide the navigation bar on scroll in SwiftUI](https://sarunw.com/posts/swiftui-hide-navigation-bar-on-scroll) — Article · Topics: Objective-C & Cocoa · Swift · SwiftUI
+  **NeKI brief:** Tests navigation-bar minimization and restoration on scroll, including the interaction with a principal search field and a minimized tab bar. Shows how to keep the top safe area stable as the navigation bar disappears.
+- [One design system in React Native, SwiftUI, Compose and Flutter, from one token file](https://www.appetiteui.com/blog/design-system-react-native-swiftui-compose-flutter) — Article · Topics: Cross-Platform & Web · Swift · SwiftUI
+  **NeKI brief:** Implements the same segmented control in React Native, SwiftUI, Jetpack Compose, and Flutter using a shared token file. Connects Figma names to platform-specific style and component code.
+- [iOS 27.1: DeviceHinge](https://antongubarenko.substack.com/p/ios-271-devicehinge) — Article · Topics: Graphics, Media & Games · Swift · SwiftUI
+  **NeKI brief:** Uses SwiftUI’s DeviceHinge environment data to respond to the physical hinge angle. Contrasts hinge-aware interaction, such as a game control, with keeping layout clear of the fold.
+- [Supporting undo and redo in SwiftUI](https://tanaschita.com/swiftui-undo-redo) — Article · Topics: Swift · SwiftUI
+  **NeKI brief:** Makes a color edit reversible with the environment's UndoManager. Calling the same model method during undo registers its inverse as redo, and manager notifications refresh the availability of custom controls.
+
+## [SwiftUI Weekly - Issue #244](https://weekly.swiftwithmajid.com/p/swiftui-weekly-issue-244)
+
+- Published: `2026-11-23T08:57:42.886Z`
+
+**Topics:** Graphics, Media & Games · Liquid Glass · Personal Essays · Swift · SwiftUI · UIKit
+
+**NeKI brief:** Collects SwiftUI examples on glass styling, width-aware button layouts, scroll-driven effects, list internals, and making custom layouts aware of reserved screen regions.
+
+**Selected links:**
+- [Stack SwiftUI Buttons When Equal Widths Stop Fitting](https://www.theswift.dev/posts/stack-swiftui-buttons-when-equal-widths-stop-fitting) — Article · Topics: Liquid Glass · Swift · SwiftUI
+  **NeKI brief:** Measures the wider button's ideal width at the current text size. Uses the result and the inter-button spacing to decide when equal-width buttons should stack.
+- [iOS 27.1: ReservedRegion](https://antongubarenko.substack.com/p/ios-271-reservedregion) — Article · Topics: Graphics, Media & Games · Swift · SwiftUI
+  **NeKI brief:** Uses reserved-region geometry to keep custom SwiftUI and UIKit content away from the fold and camera cutouts. Demonstrates when the reserved-region API provides information beyond safe-area insets.
+- [SwiftUI Doesn't Have a List. It Wraps Someone Else's](https://aleahim.com/blog/swiftui-has-no-list) — Article · Topics: Swift · SwiftUI
+  **NeKI brief:** Inspects the system views behind SwiftUI List across platforms. Explores how the backing implementation influences row hosting, caching, and prefetching.
+- [SwiftUI Liquid Glass: glassEffect, containers and morphing](https://liquidglassdesign.com/blog/swiftui-liquid-glass) — Article · Topics: Liquid Glass · Swift · SwiftUI
+  **NeKI brief:** Demonstrates glass effects, shared effect containers, animated identity morphing, and glass button styles with version gating and a Material fallback.
+- [Scroll-driven effects in SwiftUI: phases, geometry and scroll state](https://nilcoalescing.com/blog/ScrollDrivenEffectsInSwiftUI) — Article · Topics: Swift · SwiftUI
+  **NeKI brief:** Compares scroll transitions and geometry-derived visual effects with state driven by scroll geometry and visibility. Uses carousel examples to show when a view-local effect suffices and when an Equatable value or visibility threshold limits state updates.
 
 ## [SwiftUI Weekly - Issue #243](https://weekly.swiftwithmajid.com/p/swiftui-weekly-issue-243)
 

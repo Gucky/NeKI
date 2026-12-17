@@ -4,11 +4,14 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** Liquid Glass design, hierarchy, scrolling, and component adaptation on current Apple platforms.
 
-- Last collected: `2026-10-22T14:58:25Z`
-- Indexed links shown: **98**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed links shown: **107**
 
 ## Direct-source reading
 
+- [What is GlassEffectContainer in SwiftUI and how to use it | Sarunw](https://sarunw.com/posts/swiftui-glasseffectcontainer) — Sarunw · article catalogue
+  **Published:** `2026-11-10`
+  **NeKI brief:** Demonstrates grouping custom Liquid Glass shapes with GlassEffectContainer. Compares proximity blending, explicit glassEffectUnion grouping, and matched-geometry or materialize transitions, with tested spacing observations scoped to iOS 27.
 - [When toolbar items share a glass background in iOS 26 | Sarunw](https://sarunw.com/posts/swiftui-toolbar-item-grouping-ios-26) — Sarunw · article catalogue
   **Published:** `2026-10-08`
   **NeKI brief:** Explains when adjacent toolbar items share a Liquid Glass capsule and when prominence or hidden backgrounds separate them. Contrasts fixed and flexible ToolbarSpacer behavior in navigation and bottom bars, including isolating an embedded search field.
@@ -106,6 +109,30 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [iOS App Icon Generator](https://appicons.co/app-icon-generator) — iOS Dev Tools · iOS Dev Tools: Appbooks, SwiftUI HIG Skill, iOS App Icon Generator, Git Pushups — Article · Topics: Liquid Glass · Xcode
+  **Published:** `2026-12-17T17:30:42.077Z`
+  **NeKI brief:** Creates a classic Xcode AppIcon asset set from pasted or uploaded artwork in the browser. The output includes an asset manifest, while layered Liquid Glass icons require a separate Icon Composer workflow.
+- [Liquid Glass Design](https://liquidglassdesign.com/) — iOS Dev Tools · iOS Dev Tools: DuoKit, Liquid Glass Design, App Icon Generator , IPA-Decrypt — Article · Topics: Liquid Glass
+  **Published:** `2026-12-10T17:30:41.100Z`
+  **NeKI brief:** Collects interface examples, prompts, Apple's design guidance and the iOS 27 Figma kit. Native platform references and web experiments can be browsed separately when comparing implementations.
+- [SwiftUI Liquid Glass: glassEffect, containers and morphing](https://l.fatbobman.com/w0163-05) — Fatbobman’s Swift Weekly · Issue 163 — Article · Topics: Liquid Glass · Swift · SwiftUI
+  **Published:** `2026-11-23T12:03:58.692Z`
+  **NeKI brief:** Collects SwiftUI APIs for custom Liquid Glass effects, including grouping, identity-based morphing, and runtime availability. Distinguishes custom surfaces from standard system controls that already apply the material.
+- [GlassIntroKit: Building App Onboarding Animations with Liquid Glass and Metal](https://l.fatbobman.com/w0163-10) — Fatbobman’s Swift Weekly · Issue 163 — Article · Topics: Graphics, Media & Games · Liquid Glass · Swift
+  **Published:** `2026-11-23T12:03:58.692Z`
+  **NeKI brief:** Provides a SwiftUI first-launch introduction implemented with Liquid Glass and Metal across macOS and iOS. The README covers sequencing, accessibility, localization, and example app behavior.
+- [SwiftUI Liquid Glass: glassEffect, containers and morphing](https://liquidglassdesign.com/blog/swiftui-liquid-glass) — SwiftUI Weekly · SwiftUI Weekly - Issue #244 — Article · Topics: Liquid Glass · Swift · SwiftUI
+  **Published:** `2026-11-23T08:57:42.886Z`
+  **NeKI brief:** Demonstrates glass effects, shared effect containers, animated identity morphing, and glass button styles with version gating and a Material fallback.
+- [Stack SwiftUI Buttons When Equal Widths Stop Fitting](https://www.theswift.dev/posts/stack-swiftui-buttons-when-equal-widths-stop-fitting) — SwiftUI Weekly · SwiftUI Weekly - Issue #244 — Article · Topics: Liquid Glass · Swift · SwiftUI
+  **Published:** `2026-11-23T08:57:42.886Z`
+  **NeKI brief:** Measures the wider button's ideal width at the current text size. Uses the result and the inter-button spacing to decide when equal-width buttons should stack.
+- [What is GlassEffectContainer in SwiftUI and how to use it](https://l.fatbobman.com/w0162-04) — Fatbobman’s Swift Weekly · Issue 162 — Article · Topics: Liquid Glass · Swift · SwiftUI
+  **Published:** `2026-11-16T12:01:24.364Z`
+  **NeKI brief:** Demonstrates grouping custom Liquid Glass shapes with GlassEffectContainer. Compares proximity blending, explicit glassEffectUnion grouping, and matched-geometry or materialize transitions, with tested spacing observations scoped to iOS 27.
+- [What is GlassEffectContainer in SwiftUI and how to use it](https://sarunw.com/posts/swiftui-glasseffectcontainer?ref=createwithswift.com) — Create with Swift · Issue 127 — Article · Topics: Liquid Glass · Swift · SwiftUI
+  **Published:** `2026-11-13T19:00:00.000Z`
+  **NeKI brief:** Demonstrates grouping custom Liquid Glass shapes with GlassEffectContainer. Compares proximity blending, explicit glassEffectUnion grouping, and matched-geometry or materialize transitions, with tested spacing observations scoped to iOS 27.
 - [Exploring _UILiquidLensView](https://livsycode.com/swiftui/exploring-_uiliquidlensview) — iOS Dev Weekly · Issue 772 — Article · Topics: Liquid Glass · UIKit
   **Published:** `16th October 2026`
   **NeKI brief:** Reconstructs the private UIKit lens through Objective-C runtime lookup, lifted-state selectors, and separate content views. A circular-menu experiment clarifies its interaction model while explicitly limiting the technique to research and prototypes.

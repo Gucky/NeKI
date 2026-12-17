@@ -3,9 +3,41 @@
 Third-party source index. It provides source attribution and routing metadata, not republished article content. Verify article conclusions independently before applying them.
 
 - Archive: [https://sarunw.com/posts/](https://sarunw.com/posts/)
-- Last collected: `2026-11-03T16:21:49Z`
-- Indexed entries: **491**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed entries: **499**
 
+- [How to hide the navigation bar on scroll in SwiftUI | Sarunw](https://sarunw.com/posts/swiftui-hide-navigation-bar-on-scroll)
+  **Published:** `2026-12-07`
+  **Topics:** Navigation & Deep Linking · SwiftUI
+  **NeKI brief:** Tests navigation-bar minimization and restoration on scroll, including the interaction with a principal search field and a minimized tab bar. Shows how to keep the top safe area stable as the navigation bar disappears.
+- [How to put a large title in the top leading corner in SwiftUI | Sarunw](https://sarunw.com/posts/swiftui-toolbar-title-display-mode-inline-large)
+  **Published:** `2026-12-06`
+  **Topics:** Navigation & Deep Linking · SwiftUI
+  **NeKI brief:** Uses inlineLarge to place a large navigation title in the toolbar and compares what happens to leading and principal actions on iOS 17, 26, and 27. Pushed screens and subtitles illustrate where the title layout changes.
+- [How to minimize the tab bar on scroll in SwiftUI | Sarunw](https://sarunw.com/posts/swiftui-tab-bar-minimize-behavior)
+  **Published:** `2026-12-05`
+  **Topics:** Navigation & Deep Linking · SwiftUI
+  **NeKI brief:** Compares tab-bar minimization policies and the gestures that restore the full bar. Observations from iOS 26 and 27 explain which search or prominent tab remains visible alongside the selected tab.
+- [How the SwiftUI search tab changed in iOS 27 | Sarunw](https://sarunw.com/posts/swiftui-search-tab-ios-27)
+  **Published:** `2026-12-04`
+  **Topics:** Navigation & Deep Linking · SwiftUI
+  **NeKI brief:** Compares a search-role tab on iOS 26.5 and 27.2. Shows how searchTabSelection restores the separate search control and changes focus, and how a prominent tab can take that control's position.
+- [How the search tab looked from iOS 18 to iOS 27 | Sarunw](https://sarunw.com/posts/swiftui-search-tab-timeline)
+  **Published:** `2026-12-03`
+  **Topics:** Navigation & Deep Linking · SwiftUI
+  **NeKI brief:** Traces the appearance of an unchanged search-role tab across iOS 18, 26, and 27, from a normal tab to a dedicated trailing circle and back. Identifies the activation modifier that restores the separate control.
+- [Text + Text is deprecated in SwiftUI | Sarunw](https://sarunw.com/posts/swiftui-text-plus-deprecated)
+  **Published:** `2026-12-02`
+  **Topics:** Localization · SwiftUI
+  **NeKI brief:** Replaces concatenated SwiftUI Text views with interpolation while retaining inline styling. An English and Thai example shows how a single string-catalog entry lets translators reorder text and placeholders.
+- [How to move a navigation title to the leading edge in SwiftUI | Sarunw](https://sarunw.com/posts/swiftui-toolbar-title-alignment)
+  **Published:** `2026-11-12`
+  **Topics:** Accessibility · Hardware & Devices · Navigation & Deep Linking · SwiftUI
+  **NeKI brief:** Uses toolbarTitleAlignment to position a real navigation title per screen while preserving its subtitle and VoiceOver heading. Simulator comparisons cover colliding toolbar items, collapsed large titles, and iPhone Duo's vertical bar.
+- [What is GlassEffectContainer in SwiftUI and how to use it | Sarunw](https://sarunw.com/posts/swiftui-glasseffectcontainer)
+  **Published:** `2026-11-10`
+  **Topics:** Liquid Glass · SwiftUI
+  **NeKI brief:** Demonstrates grouping custom Liquid Glass shapes with GlassEffectContainer. Compares proximity blending, explicit glassEffectUnion grouping, and matched-geometry or materialize transitions, with tested spacing observations scoped to iOS 27.
 - [Size classes inside ArrangementView](https://sarunw.com/posts/arrangementview-inner-size-classes)
   **Published:** `2026-10-26`
   **Topics:** Hardware & Devices · SwiftUI · UIKit

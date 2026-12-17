@@ -4,8 +4,8 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** visionOS, Apple Vision Pro, AR, VR, and spatial interaction.
 
-- Last collected: `2026-10-22T15:00:02Z`
-- Indexed links shown: **103**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed links shown: **104**
 
 ## Direct-source reading
 
@@ -70,6 +70,9 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [App Icon Generator](https://bestlatestapps.com/tools/app-icon-generator) — iOS Dev Tools · iOS Dev Tools: DuoKit, Liquid Glass Design, App Icon Generator , IPA-Decrypt — Article · Topics: Cross-Platform & Web · Testing · Xcode
+  **Published:** `2026-12-10T17:30:41.100Z`
+  **NeKI brief:** Builds app icons from artwork, drawn backgrounds, or system-style glyphs, with separate previews for default, dark and tinted appearances.
 - [Bezel](https://nonstrict.eu/bezel) — iOS Dev Tools · iOS Dev Tools: AppGuidelines, AI Icon Creator, Bezel — Article · Topics: Apple Platform Ecosystem · Developer Tools · Graphics, Media & Games · Spatial Computing
   **Published:** `2026-10-08T19:10:59.212Z`
   **NeKI brief:** Profiles Bezel, a macOS utility for displaying iOS device frames around screenshots and recordings. It is useful when preparing device-specific visuals for App Store listings, documentation, or review material.

@@ -3,8 +3,308 @@
 Third-party source index. It provides source attribution and routing metadata, not republished article content. Verify article conclusions independently before applying them.
 
 - Archive: [https://thosewhoswift.substack.com/archive](https://thosewhoswift.substack.com/archive)
-- Last collected: `2026-11-03T16:21:49Z`
-- Indexed entries: **108**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed entries: **116**
+
+## [Issue 297](https://thosewhoswift.substack.com/p/those-who-swift-issue-297)
+
+- Published: `2026-12-16T21:30:49.742Z`
+
+**Topics:** Accessibility · AI Development · Apple Platform Ecosystem · Developer Community & Business · Swift · SwiftUI
+
+**Sections:** Those Who Swift · Those Who Swift - Issue 297 · Weekly Note ✏️
+
+**NeKI brief:** Examines assumptions that break after suspension, resizing, or platform changes. Links cover refreshing the current day on scene activation, sizing iPhone Duo layouts from available space, testing accessibility across poses, and calling Kotlin APIs through Swift export.
+
+**Selected links:**
+- [Don’t Miss These Must-Have Verification Tools for Agentic iOS App Development](https://www.natashatherobot.com/p/verification-tools-for-agentic-ios-app-development) — Article · Topics: AI Development · Swift · Xcode
+  **NeKI brief:** Surveys iOS verification tools for coding agents, including Xcode’s MCP tools, simulator checks, accessibility review skills, and SwiftLint.
+- [My Atomic Design System Journey in a Legacy UIKit App and How a Simple Blue Button Can Fool an AI Agent](https://emredegirmenci.substack.com/p/the-ai-passed-the-snapshot-test-then) — Article · Topics: AI Development · Testing · UIKit
+  **NeKI brief:** Demonstrates a UIKit design-token mistake where a snapshot can pass while a price label and button use the same semantic color. Explains how checking the result after a token change exposes the coupling.
+- [How to Hide the Navigation Bar on Scroll in SwiftUI](https://sarunw.com/posts/swiftui-hide-navigation-bar-on-scroll) — Article · Topics: Objective-C & Cocoa · Swift · SwiftUI
+  **NeKI brief:** Tests navigation-bar minimization and restoration on scroll, including the interaction with a principal search field and a minimized tab bar. Shows how to keep the top safe area stable as the navigation bar disappears.
+- [Swift Export Goes Beta: A Swift API for Your Shared Kotlin Code](https://blog.jetbrains.com/kotlin/2026/12/swift-export-goes-beta) — Article · Topics: Objective-C & Cocoa · Swift
+  **NeKI brief:** Describes the Kotlin 2.5 Swift export beta, including how suspend functions, flows, and sealed classes map into Swift. Useful when assessing migration away from Objective-C interop.
+- [Apple Opens a Developer Center in Berlin (We Were There), and Text + Text Is Deprecated](https://moelnaggar14.substack.com/p/swiftmo-2) — Article · Topics: Swift · SwiftUI
+  **NeKI brief:** Reports on the Berlin Apple Developer Center and demonstrates how styled Text interpolation can replace Text concatenation in localized SwiftUI strings.
+- [Issue 1: Accessibility and the iPhone Duo](https://buttondown.com/zerotoaccessible/archive/issue-1-accessibility-and-the-iphone-duo) — Article · Topics: Accessibility · Objective-C & Cocoa · Testing
+  **NeKI brief:** Examines whether VoiceOver focus and assistive interactions remain usable when iPhone Duo changes pose or layout. Includes observations from developers who tried accessibility features on the hardware.
+- [The Many Faces of Localizable Strings in Swift](https://swiftwithmajid.com/2026/11/07/the-many-faces-of-localizable-strings-in-swift) — Article · Topics: Localization · Swift · Swift Package Manager
+  **NeKI brief:** Compares String, LocalizedStringKey, and LocalizedStringResource when Swift packages own their localizations. Shows how resources carry the bundle, while String Catalog symbols provide typed keys and interpolation parameters.
+- [Post-Quantum Cryptography on Apple Platforms](https://nshipster.com/post-quantum-cryptography-on-apple-platforms) — Article · Topics: Apple Platform Ecosystem · Networking · Security & Privacy
+  **NeKI brief:** Traces where Apple platforms negotiate post-quantum protection and where app teams still own the migration. Distinguishes TLS key exchange at the termination point, CryptoKit key storage and signatures, and certificate-pinning checks for deployed clients.
+- [After the Moat Collapses: The Reverse-Engineering Frenzy and Its Commercial Perils (Swift Weekly #166)](https://fatbobman.com/en/weekly/issue-166) — Article · Topics: AI Development · Developer Community & Business · Swift
+  **NeKI brief:** Discusses how AI-assisted reverse engineering can shorten the time between seeing a product and reproducing its behavior. The newsletter weighs the consequences for independent developers and includes Swift community reading.
+- [iPhone Duo: First Impressions and How to Adapt Your App](https://www.thomashanning.com/iphone-duo-apps) — Article · Topics: Personal Essays
+  **NeKI brief:** Compares a running app across iPhone Duo displays and uses available width to adapt its card grid. Shows how using system navigation and tab bars lets iOS reposition them across device poses.
+- [Detecting a New Day in a SwiftUI App](https://roland.leth.ro/blog/tech/detecting-a-new-day-in-a-swiftui-app) — Article · Topics: Swift · SwiftUI
+  **NeKI brief:** Recomputes the start of the current day on foreground entry and handles significant time changes. Useful when a suspended or background-launched app may miss a midnight notification.
+- [A Focused tvOS Button Painted Over My Whole Screen, and focusEffectDisabled Didn’t Stop It](https://mcmizzle.com/blog/tvos-button-focus-effect-wont-disable) — Article · Topics: Navigation & Deep Linking
+  **NeKI brief:** Traces a full-screen visual artifact to the tvOS focused button style and replaces the oversized focus target with a focusable gesture surface. Helps distinguish focus routing from focus appearance.
+
+## [Issue 296](https://thosewhoswift.substack.com/p/those-who-swift-issue-296)
+
+- Published: `2026-12-09T21:30:45.736Z`
+
+**Topics:** App Distribution & Store Operations · Foundation & Data Formats · Security & Privacy · Swift · SwiftUI · Testing
+
+**Sections:** Those Who Swift · Those Who Swift - Issue 296 · Weekly Note ✏️
+
+**NeKI brief:** Looks at making behavior verifiable in apps and build systems. The examples include an on-device quiz feature that missed its quality threshold, executable safeguards for coding agents, compiler diagnostic tests, and tighter CI permissions.
+
+**Selected links:**
+- [I Work With LLMs. My Codebase Is Learning to Need Them Less](https://aleahim.com/blog/learning-to-need-llms-less) — Article · Topics: AI Development · Developer Tools · Objective-C & Cocoa
+  **NeKI brief:** Uses shell guards and commit-specific authorization to enforce rules that concurrent coding agents repeatedly missed. The author describes workflow controls and presents reduced dependence on models as a goal.
+- [CompilationTesting 0.1: Now Available to Everyone](https://www.pointfree.co/blog/posts/241-compilationtesting-0-1-now-available-to-everyone) — Article · Topics: Macros & Metaprogramming · Swift · Testing
+  **NeKI brief:** Introduces the public CompilationTesting release with inline snapshots of compiler diagnostics from Swift snippets. Examples exercise unavailable operators, loaded macro plugins, and compiler settings such as Swift language mode and default actor isolation.
+- [New Codable Now Lives in swift-serialization](https://forums.swift.org/t/new-codable-now-lives-in-swift-serialization/91400) — Article · Topics: Foundation & Data Formats · Macros & Metaprogramming · Swift
+  **NeKI brief:** Announces the move of the experimental Codable alternative into swift-serialization. The initial standalone package targets Embedded Swift and offers macro-generated conformances and format-specific APIs.
+- [iOS 27.1: DeviceHinge](https://antongubarenko.substack.com/p/ios-271-devicehinge) — Article · Topics: Graphics, Media & Games · Swift · SwiftUI
+  **NeKI brief:** Uses SwiftUI’s DeviceHinge environment data to respond to the physical hinge angle. Contrasts hinge-aware interaction, such as a game control, with keeping layout clear of the fold.
+- [How I Built Baby Tracker](https://kylebrowning.com/posts/how-i-built-baby-tracker) — Article · Topics: App Services & Extensions · Core Data · Persistence & Synchronisation
+  **NeKI brief:** Describes how a Swift iOS app for caregivers grew out of the need to log quickly and share the same history among several people. The development account covers the app’s scope and how the implementation evolved.
+- [Safe Area and Content Margins in SwiftUI](https://nilcoalescing.com/blog/SafeAreaAndContentMarginsInSwiftUI) — Article · Topics: Hardware & Devices · Swift · SwiftUI
+  **NeKI brief:** Follows safe-area insets from the window through navigation bars, keyboard regions and view modifiers into a scroll view. Compares safeAreaPadding, safeAreaInset and contentMargins by their effects on content, backgrounds and scroll indicators.
+- [28 Claude Code Sessions on One Mac: What Stalled](https://blakecrosley.com/blog/parallel-coding-agents-one-mac-what-stalled) — Article · Topics: Objective-C & Cocoa · Personal Essays
+  **NeKI brief:** Measures foreground and background workloads while 28 coding sessions share one Mac. The benchmark shows why background-priority health checks can stall under load while a foreground task still runs.
+- [Advent of Code 2026](https://forums.swift.org/t/advent-of-code-2026/90339) — Article · Topics: Developer Community & Business · Swift
+  **NeKI brief:** Links the Swift community’s Advent of Code discussion, including a Swift starter project and shared examples from participants.
+- [The Loss and Rebirth of Identity](https://build.ms/2026/11/30/the-loss-and-rebirth-of-identity) — Article · Topics: AI Development · Personal Essays
+  **NeKI brief:** A personal essay about how AI-assisted programming changes the way software developers define their work. It argues for keeping expertise and purpose broader than the act of writing code.
+- [Your CI Runner Is Production](https://appforce1.net/blog/your-ci-runner-is-production) — Article · Topics: App Distribution & Store Operations · Developer Tools · Security & Privacy
+  **NeKI brief:** Treats CI as part of the production release path because it holds signing material and App Store credentials. Covers expiring credentials, reducing token permissions, and pinning GitHub Actions to immutable revisions.
+- [Past and Future of macOS Privacy & Security System Settings](https://lapcatsoftware.com/articles/2026/12/2.html) — Article · Topics: Accessibility · Cross-Platform & Web · Security & Privacy
+  **NeKI brief:** Compares macOS privacy settings before and after the planned split of Device Control and Data Access. Follow it when checking where authorization for accessibility or protected data is configured.
+- [Restoring UI State with SceneStorage in SwiftUI](https://tanaschita.com/swiftui-scene-storage) — Article · Topics: Objective-C & Cocoa · Swift · SwiftUI
+  **NeKI brief:** Compares @SceneStorage with view-local @State and shared @AppStorage using a document search query and sort choice. Shows why a restored scene can maintain its own values independently of other windows.
+- [Match an iOS Crash Frame to the Right dSYM](https://www.theswift.dev/posts/match-an-ios-crash-frame-to-the-right-dsym) — Article · Topics: Swift
+  **NeKI brief:** Uses the binary image UUID from an iOS crash report to find the matching dSYM before symbolication. Demonstrates how a symbol file from the wrong build can still yield a plausible but incorrect function name.
+- [I’m the Author of a Mac Cleaner. Here’s What I Had to Fix About How It Deletes Files](https://dev.to/alextkdev/im-the-author-of-a-mac-cleaner-heres-what-i-had-to-fix-about-how-it-deletes-files-pin) — Article · Topics: macOS & AppKit · Security & Privacy
+  **NeKI brief:** Describes replacing permanent deletion paths with Trash where appropriate and correcting how the app communicates its behavior. The case study brings attention to the promises an app makes when it requests Full Disk Access.
+- [SwiftUI appearsActive: Dim Views in Inactive Windows](https://www.sagarunagar.com/blog/swiftui-appearsactive-inactive-windows) — Article · Topics: Swift · SwiftUI
+  **NeKI brief:** Uses SwiftUI’s appearsActive environment value to make custom views respond to inactive iPad or Mac windows alongside system controls.
+- [Why I Didn’t Ship the On-Device Quiz Generator](https://en.kou-works.jp/blog/on-device-quiz-generator-not-shipped) — Article · Topics: Testing
+  **NeKI brief:** Describes an on-device quiz prototype whose questions failed its quality target and whose self-check missed errors. The shipped feature uses NLTagger to generate fill-in-the-blank exercises from transcripts.
+
+## [Issue 295](https://thosewhoswift.substack.com/p/those-who-swift-issue-295)
+
+- Published: `2026-12-02T21:30:41.804Z`
+
+**Topics:** AI Development · Hardware & Devices · Swift · SwiftUI · Testing · Xcode
+
+**Sections:** Those Who Swift · Those Who Swift - Issue 295 · Weekly Note ✏️
+
+**NeKI brief:** Explores bugs caused by incompatible meanings at component boundaries. The examples include aligning audio timelines, documenting overloaded terms for agent-assisted work, and knowing where Swift accepts if and switch expressions.
+
+**Selected links:**
+- [Xcode MCP vs xcodebuild](https://www.avanderlee.com/ai-development/xcode-mcp-vs-xcodebuild) — Article · Topics: AI Development · Testing · Xcode
+  **NeKI brief:** Benchmarks Xcode MCP builds and tests against xcodebuild on one project and machine. Separates small repeated runs, full test suites, structured diagnostics and the cache effects of switching tools in the same worktree.
+- [My Click Was 12 ms Early, but Only on MP3s](https://en.kou-works.jp/blog/mp3-click-12ms-early) — Article · Topics: Foundation & Data Formats · Graphics, Media & Games
+  **NeKI brief:** Traces a beat click arriving early to MP3 encoder-delay metadata interpreted differently by AVAudioFile and Music Understanding. Uses one decoded PCM timeline for playback and analysis.
+- [The Curse of Six Logins](https://allenpike.com/2026/five-logins-and-naming-things) — Article · Topics: AI Development · Code Quality
+  **NeKI brief:** Describes coding-agent mistakes caused by six meanings of login in a Rails codebase. Introduces a repository glossary to give people and agents explicit names for each concept.
+- [A ‘Weak’ Too Far](https://blog.eternalstorms.at/2026/11/23/a-weak-too-far-debugging-a-swift-miscompilation) — Article · Topics: Developer Tools · Swift
+  **NeKI brief:** Investigates a weak capture in a local Swift closure that behaves differently in Debug and optimized Release builds. Useful when isolating a compiler miscompilation from application logic.
+- [How to Move a Navigation Title to the Leading Edge in SwiftUI](https://sarunw.com/posts/swiftui-toolbar-title-alignment) — Article · Topics: Swift · SwiftUI
+  **NeKI brief:** Uses toolbarTitleAlignment to position a real navigation title per screen while preserving its subtitle and VoiceOver heading. Simulator comparisons cover colliding toolbar items, collapsed large titles, and iPhone Duo's vertical bar.
+- [I Accidentally Got Claude Code and Codex Talking](https://samwize.com/2026/11/19/i-accidentally-got-claude-code-and-codex-talking) — Article · Topics: AI Development · Developer Tools
+  **NeKI brief:** Describes resuming a Claude Code task from Codex in the PR’s existing worktree. Shows how the author transferred task context and checked the result before continuing related work.
+- [Bazel 10: Automatic Output Base Cleanup](https://adincebic.com/2026/11/22/bazel-automatic-output-base-cleanup.html) — Article · Topics: Cross-Platform & Web · Developer Tools
+  **NeKI brief:** Explains a Bazel 10 flag that removes a workspace’s output base on server shutdown. Useful for checking cleanup trade-offs when many short-lived Git worktrees create separate build directories.
+- [Mastering Sheets in SwiftUI](https://mzeeshan.me/blog/mastering-swiftui-sheets) — Article · Topics: Swift · SwiftUI
+  **NeKI brief:** Shows how to present secondary tasks as SwiftUI sheets and choose among detents and related presentation modifiers. Helps connect presentation behavior with what the user needs to do next.
+- [My Code, My Rules](https://fatbobman.com/en/weekly/issue-164) — Article · Topics: Concurrency
+  **NeKI brief:** Discusses developer ownership when coding agents write much of a codebase. The issue considers how teams can keep their preferred design choices understandable and inspectable as the project grows.
+- [Distinctive Patterns for Categorical Data in Swift Charts](https://nilcoalescing.com/blog/DistinctivePatternsForCategoricalDataInSwiftCharts) — Article · Topics: Swift
+  **NeKI brief:** Builds tiled line, dot and checkerboard fills for Swift Charts and applies them through the foreground-style scale so the legend matches. Resolves each style against Differentiate Without Color while retaining the category's color.
+- [The Power and Limitations of Using Swift Statements as Expressions](https://www.swiftbysundell.com/articles/swift-statements-as-expressions) — Article · Topics: Maps & Location · Swift
+  **NeKI brief:** Shows how if and switch expressions simplify returns, assignments, and choosing errors to throw. Swift 6.4 examples expose limits on using them as arguments, applying try await, and inferring a common type for a nil branch.
+- [Cognitive Debt](https://livsycode.com/best-practices/cognitive-debt-keeping-your-codebase-understandable-in-the-age-of-ai) — Article · Topics: AI Development · Testing
+  **NeKI brief:** Uses a stale account refresh to show how plausible abstractions can hide which operation owns state. Offers practices for preserving understanding during review of AI-generated changes.
+- [swift-service-lifecycle](https://ivantokar.com/posts/swift-service-lifecycle-making-service-lifetime-part-of-swift-structured-concurrency) — Article · Topics: Concurrency · Swift
+  **NeKI brief:** Models multiple server components under a shared structured-concurrency lifetime. Explains how swift-service-lifecycle coordinates cancellation, service errors, and graceful shutdown.
+- [Introducing the Server Side Cloud Swift SDK](https://cloud.google.com/blog/topics/developers-practitioners/introducing-the-server-side-cloud-swift-sdk) — Article · Topics: Networking · Swift
+  **NeKI brief:** Introduces Google's server-side Swift client libraries through SwiftPM setup, Application Default Credentials, async requests, and paginated sequences. Explains the shared authentication and retry packages, and why administrative Cloud credentials belong on servers rather than inside iOS apps.
+- [Some Thoughts Following a Crazy Custom Keyboards Weekend](https://danielsaidi.com/blog/2026/11/24/some-thoughts-following-the-last-crazy-weekend-of-custom-keyboards) — Article · Topics: Hardware & Devices · Product Design
+  **NeKI brief:** Discusses custom iOS keyboards and the user experience of starting dictation directly in the keyboard. The maintainer reflects on platform constraints and implications for KeyboardKit.
+- [Transactions in SwiftUI](https://wesleydegroot.nl/blog/transactions-in-swiftui) — Article · Topics: Swift · SwiftUI
+  **NeKI brief:** Uses SwiftUI transactions to control animation scope and selectively suppress inherited animation. Includes how a custom view or representable can inspect the current transaction.
+
+## [Issue 294](https://thosewhoswift.substack.com/p/those-who-swift-issue-294)
+
+- Published: `2026-11-25T21:32:46.071Z`
+
+**Topics:** App Distribution & Store Operations · Swift · SwiftUI · Systems Programming · Testing · Xcode
+
+**Sections:** Those Who Swift · Those Who Swift - Issue 294 · Weekly note ✏️
+
+**NeKI brief:** Collects examples of limiting how far a change can reach. The issue discusses the Swift cancellation-scope proposal, read-only App Store Connect tooling, scoped SwiftUI scroll effects, and repository instructions for coding agents.
+
+**Selected links:**
+- [Working With AGENTS.md: What I Learned](https://azamsharp.com/2026/11/12/working-with-agents-md-what-i-learned.html) — Article · Topics: Cross-Platform & Web · Testing · Xcode
+  **NeKI brief:** Experiments with repository instructions for Codex in Xcode. Observes how the agent applies conventions when AGENTS.md changes during a conversation.
+- [Native 128-Bit Decimal Floating-Point Arithmetic](https://forums.swift.org/t/native-128-bit-decimal-floating-point-arithmetic/90827) — Article · Topics: Macros & Metaprogramming · Swift · Testing
+  **NeKI brief:** Introduces DecimalAnnex, a native Swift implementation of IEEE 754 decimal128 arithmetic. The author compares storage, special values, precision, and performance with other decimal libraries.
+- [xcmutate: Mutation Testing for Swift](https://forums.swift.org/t/i-built-a-mutation-testing-tool-for-swift-to-check-whether-ai-written-tests-actually-test-anything/91043) — Article · Topics: AI Development · Swift · Testing
+  **NeKI brief:** Introduces xcmutate, which changes source expressions and reruns tests to see whether they detect the behavioral change. The discussion covers screening changed code and sharing work across CI jobs.
+- [SwiftUI @State Is Now a Macro in Xcode 27](https://www.sagarunagar.com/blog/swiftui-state-macro-xcode-27) — Article · Topics: Macros & Metaprogramming · Swift · Xcode
+  **NeKI brief:** Explains the move from a property wrapper to an Xcode 27 SwiftUI macro for State. Examines observable reference initialization and initializer forms affected by the change.
+- [How We Rebuilt the Shopify App in 12 Weeks](https://shopify.engineering/shopify-app-rebuild) — Article · Topics: Cross-Platform & Web · Swift · Testing
+  **NeKI brief:** Describes Shopify’s migration from React Native to Swift and Kotlin and the review, simulator, and test workflows used to validate agent-generated code across a large app.
+- [How to Be a 10x Engineer in 2027 and Beyond](https://serce.me/posts/2026-11-19-how-to-become-a-10x-engineer-in-2027-and-beyond) — Article · Topics: AI Development · Developer Career & Practice · Personal Essays
+  **NeKI brief:** An engineering career essay about improving impact with AI tools. The author argues that understanding constraints and choosing valuable work matter more than running a larger number of agents.
+- [What a Read-Only App Store Connect MCP Server Taught Me](https://blakecrosley.com/blog/appstore-connect-mcp-read-only) — Article · Topics: AI Development · App Distribution & Store Operations
+  **NeKI brief:** Explains how a read-only App Store Connect MCP client enforces its request scope in code. The case study distinguishes tool annotations from controls on requests, credentials, and redirects.
+- [Scroll-Driven Effects in SwiftUI: Phases, Geometry and Scroll State](https://nilcoalescing.com/blog/ScrollDrivenEffectsInSwiftUI) — Article · Topics: Swift · SwiftUI
+  **NeKI brief:** Compares scroll transitions and geometry-derived visual effects with state driven by scroll geometry and visibility. Uses carousel examples to show when a view-local effect suffices and when an Equatable value or visibility threshold limits state updates.
+- [Inside swiftc: How Swift Turns Source Into SIL, LLVM IR and Machine Code](https://dev.to/dhee161286/inside-swiftc-how-swift-turns-source-into-sil-llvm-ir-and-machine-code-556a) — Article · Topics: Swift · Systems Programming
+  **NeKI brief:** Runs one Swift example through SIL, LLVM IR, and assembly. Use it to connect a compiler pipeline stage with what you see while investigating build time or optimization.
+- [MVC, MVP, MVVM, VIPER: Which Ones Matter for SwiftUI?](https://www.swiftyplace.com/blog/architecture-comparison-swiftui) — Article · Topics: Architecture · Swift · SwiftUI
+  **NeKI brief:** Compares MVC, MVP, MVVM, and VIPER by the responsibilities each separates. The author evaluates where those boundaries help in a SwiftUI project.
+- [Server-Sent Events in Vapor](https://kylebrowning.com/posts/server-sent-events-in-vapor) — Article · Topics: Swift
+  **NeKI brief:** Implements an event stream in Vapor with HTTP responses that remain open for one-way progress updates. Covers the Server-Sent Events wire format and the client’s reconnect behavior.
+- [SE-0568: Task Cancellation Scopes](https://forums.swift.org/t/se-0568-task-cancellation-scopes/90920) — Article · Topics: Concurrency · Swift
+  **NeKI brief:** Discussion of SE-0568, which proposes task cancellation scopes for cancelling a portion of asynchronous work without cancelling its enclosing task.
+- [Managing Scroll Position in SwiftUI](https://tanaschita.com/swiftui-scroll-position) — Article · Topics: Swift · SwiftUI
+  **NeKI brief:** Binds a photo grid to an ID-based ScrollPosition for reading the visible item and jumping to an item or edge. Stable photo IDs also give SwiftUI a way to retain context across grid reflow.
+- [Trust and Authorship](https://www.massicotte.org/blog/trust-and-authorship) — Article · Topics: AI Development · Graphics, Media & Games
+  **NeKI brief:** Examines how disclosure of AI assistance affects credit and trust in creative work. Uses examples from publishing and indie games to ask what readers expect from an author.
+- [cron & Calendar.RecurrenceRule](https://nshipster.com/cron-and-calendar-recurrencerule) — Article · Topics: Foundation & Data Formats
+  **NeKI brief:** Uses Thanksgiving and Easter rules to compare cron day-field matching with Foundation's Calendar.RecurrenceRule and iCalendar RRULE. Shows why a first-Sunday rule behaves differently from cron step syntax, and where an external calendar calculation is still needed.
+- [Safe Systems Programming With Mutable Value Semantics](https://www.youtube.com/watch?v=op51SyyPJmw) — Video · Topics: Swift
+  **NeKI brief:** Dave Abrahams presents Hylo at IWACO 2026 as a case study in using mutable value semantics for systems and generic programming.
+
+## [Issue 293](https://thosewhoswift.substack.com/p/those-who-swift-issue-293)
+
+- Published: `2026-11-18T21:45:32.263Z`
+
+**Topics:** Cross-Platform & Web · Performance · Persistence & Synchronisation · Swift · SwiftData · Testing
+
+**Sections:** Those Who Swift · Those Who Swift - Issue 293 · Weekly note ✏️
+
+**NeKI brief:** Examines what makes an exit from a dependency sustainable, using CocoaPods’ publication sunset, Wave’s move to native mobile apps, and a Swift rewrite of a static website. Other reading covers embedded Swift Testing, test coverage quality, Simulator QA and SwiftUI context menus.
+
+**Selected links:**
+- [What’s new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026) — Article · Topics: Objective-C & Cocoa · Performance · Swift
+  **NeKI brief:** Reports the CocoaPods cutoff for new submissions and updates, then surveys Swift package migrations, build performance diagnostics and work on compilation caching. Includes links to the relevant proposals and ecosystem announcements.
+- [Wave Is Now Native on iPhone and Android](https://wave.co/updates/wave-goes-native) — Article · Topics: AI Development · Cross-Platform & Web · Swift
+  **NeKI brief:** Describes Wave’s React Native replacement with Swift and Kotlin apps, with recordings and account state preserved through a normal update. Explains why the team found two native codebases practical and gives the company’s own launch and scrolling results.
+- [This Website Is Now Made in Swift](https://sindresorhus.com/blog/swift-website) — Article · Topics: Cross-Platform & Web · Swift · SwiftUI
+  **NeKI brief:** Rebuilds an Astro site as static HTML generated in Swift using Elementary. Models routes as checked Swift members, validates generated links and element IDs, and emits CSS for the components each page uses.
+- [Hurry Up And Wait](https://benscheirman.com/2026/11/hurry-up-and-wait) — Article · Topics: AI Development · Concurrency · Testing
+  **NeKI brief:** Questions productivity claims for AI software factories by following work through scope agreement, validation, deployment and operational feedback. Argues that faster coding can move queues downstream and that delivery improves by addressing the current bottleneck.
+- [Blacksmith Testbox for iOS development](https://rizwan.dev/blog/2026-11-14_blacksmith-testbox-for-ios) — Article · Topics: Dependency Injection · Developer Tools · Testing
+  **NeKI brief:** Exercises an iOS build and localized Simulator screenshot sweep on a persistent cloud GitHub Actions runner. Explains the use of repository setup and dependencies, a failed initial macOS configuration, and the trade-offs of shell access without Xcode’s visual tools.
+- [Xcode Instruments: Profile, Fix, and Verify Performance](https://www.avanderlee.com/debugging/xcode-instruments-time-profiler) — Article · Topics: Developer Tools · Performance · Xcode
+  **NeKI brief:** Uses Instruments Time Profiler to record call stacks, identify hot methods, and verify optimizations against measured samples. The workflow favors profiling representative workloads over guessing.
+- [Image attachments with Vision and Foundation Models in iOS 27](https://www.youtube.com/watch?v=I6c_cig0ugA) — Video · Topics: AI Development · Foundation & Data Formats · Swift
+  **NeKI brief:** Builds a wine-label reader that sends Vision OCR and an image attachment to a Foundation Models session, then populates a SwiftData-backed form. The linked sample checks vision support and sanitizes generated vintage and alcohol values.
+- [Shipping Solo](https://dxn.studio/blog/shipping-solo) — Article · Topics: AI Development · App Distribution & Store Operations · Objective-C & Cocoa
+  **NeKI brief:** Describes a one-person Apple app studio’s division of work between implementation agents and human release decisions. Includes separate tasks for research and code, a requirement for verifiable evidence, and limits on what automated drafts publish.
+- [96% line coverage, and three questions it can’t answer](https://silentspice.substack.com/p/96-percent-line-coverage-three-questions) — Article · Topics: Swift · Testing
+  **NeKI brief:** Audits a heavily covered Swift parser and finds a test that executes code while swallowing errors and asserting nothing. Looks for expected values independently derived from a reference implementation or specification, and suggests reviewing what each test actually promises.
+- [Mastering Context Menus in SwiftUI: Every Style, With Examples](https://mzeeshan.me/blog/mastering-swiftui-context-menus) — Article · Topics: Swift · SwiftUI
+  **NeKI brief:** Collects SwiftUI context menu patterns with examples for grouped actions, control groups, toggles, submenus and custom previews. Includes the list-wide API that receives selected row IDs and can also define a primary action.
+- [#file vs #filePath in Swift Tests - Cleaner, Cacheable Builds](https://www.sagarunagar.com/blog/swift-file-vs-filepath-tests) — Article · Topics: Swift · Testing
+  **NeKI brief:** Shows how absolute #filePath strings can make test artifacts depend on the checkout location. Uses #fileID for source labels and distinguishes fixture code that genuinely needs a file path or a bundled resource.
+- [What Am I Going to Do With Deep Dish Swift?](https://joshholtz.com/blog/2026/11/11/what-am-i-going-to-do-with-deep-dish-swift.html) — Article · Topics: Cross-Platform & Web · Developer Community & Business · Swift
+  **NeKI brief:** Reflects on running Deep Dish Swift for five years, including the personal cost, sponsor support and community relationships behind the event. Confirms plans for the 2027 edition while leaving the longer-term decision open.
+- [Preview: Embedded Swift support in Swift Testing](https://forums.swift.org/t/preview-embedded-swift-support-in-swift-testing/90281) — Article · Topics: Graphics, Media & Games · Swift · Testing
+  **NeKI brief:** Demonstrates experimental Embedded Swift support in Swift Testing on WASI and several hardware targets. The preview describes limitations around parallel tests, tests in type extensions and the values that failure messages can display.
+- [Pitch #2: Called-once function types](https://forums.swift.org/t/pitch-2-called-once-function-types/90515) — Article · Topics: Swift
+  **NeKI brief:** Pitches separate function attributes for exactly-once and at-most-once calls. Explains how compiler-checked closure use could permit safe consumption of noncopyable values and sending of captured values, with interoperability and escaping behavior still part of the proposal.
+- [A Better Kokoro Voice for iPhone: 5, 10, and 15 Second Core ML Exports](https://adamwulf.me/2026/11/kokoro-coreml-masked-export) — Article · Topics: Testing
+  **NeKI brief:** Compares short Core ML windows for Kokoro text-to-speech on iPhone, with listening tests for timing, artifacts and short replies. Explains token masking, inference chunking, and a Float16 compatibility change for Intel Macs.
+- [I gave Claude a Mac mini...](https://www.natashatherobot.com/p/claude-mac-mini) — Article · Topics: Testing
+  **NeKI brief:** Describes moving agent-driven Simulator runs to a rented Mac mini, then adding a queue when parallel Simulators saturated the host. Also records headless build tools and changes to reduce avoidable work in the author’s own test loop.
+- [Script the steps of manual QA, not the verdict](https://en.kou-works.jp/blog/scripted-manual-qa-simulator) — Article · Topics: Testing
+  **NeKI brief:** Automates release-review setup with a separate XCUITest scheme, controlling Simulator settings and saving screenshots at specific checkpoints. Keeps visual judgment with the reviewer and retains real-device checks for media and iCloud behavior.
+
+## [Issue 292](https://thosewhoswift.substack.com/p/those-who-swift-issue-292)
+
+- Published: `2026-11-11T21:30:49.723Z`
+
+**Topics:** App Distribution & Store Operations · macOS & AppKit · Observation & State Management · Swift · SwiftUI · Testing
+
+**Sections:** Those Who Swift · Those Who Swift - Issue 292 · Weekly note ✏️
+
+**NeKI brief:** Urges developers to verify new APIs on the devices and OS versions they target, using SwiftUI inspector regressions, Liquid Glass observations, cross-platform animation measurements and a Simulator audio-routing change. Curated reading also covers filtered list reordering and agent-assisted release QA.
+
+**Selected links:**
+- [What is GlassEffectContainer in SwiftUI and how to use it](https://sarunw.com/posts/swiftui-glasseffectcontainer) — Article · Topics: Liquid Glass · Swift · SwiftUI
+  **NeKI brief:** Demonstrates grouping custom Liquid Glass shapes with GlassEffectContainer. Compares proximity blending, explicit glassEffectUnion grouping, and matched-geometry or materialize transitions, with tested spacing observations scoped to iOS 27.
+- [How SwiftUI Animates, and Where It Is Not Like UIKit](https://aleahim.com/blog/how-swiftui-animates) — Article · Topics: Swift · SwiftUI · UIKit
+  **NeKI brief:** Compares SwiftUI, UIKit and AppKit animations using thread traces, simulator runs and physical devices. Documents platform differences when the main thread is blocked and identifies conclusions that come from measurements rather than a documented implementation contract.
+- [GSoC 2026 Showcase](https://www.swift.org/blog/gsoc-2026-showcase) — Article · Topics: Concurrency · Objective-C & Cocoa · Swift
+  **NeKI brief:** Summarizes Google Summer of Code work on links from DocC previews into source, a Swift concurrency runtime task registry, and symbol lookup support in SwiftSyntax. Points to the contributors and projects behind each improvement.
+- [Reorder Filtered SwiftUI Lists Without Moving Hidden Rows](https://www.theswift.dev/posts/reorder-filtered-swiftui-lists-without-moving-hidden-rows) — Article · Topics: Developer Community & Business · Swift · SwiftUI
+  **NeKI brief:** Derives a move from the visible subset of a manually ordered SwiftUI list, then writes the reordered values only into those rows’ positions in the full list. Handles changing membership and clarifies when a sorted view should avoid drag reordering.
+- [Release Testing with Agents](https://kean.blog/post/release-testing-with-agents) — Article · Topics: Accessibility · AI Development · Testing
+  **NeKI brief:** Turns a Pocket Casts release checklist into Simulator scenarios that agents run across accessibility, locale and appearance settings. Compares visual investigation with conventional regression tests and describes human triage before filing issues.
+- [Being a meat proxy for AI should be grounds for getting people fired](https://swiftrocks.com/being-a-meat-proxy-for-ai-should-be-grounds-for-getting-people-fired) — Article · Topics: AI Development · Developer Tools · Testing
+  **NeKI brief:** Argues that delegating implementation or review to an agent still leaves its human owner responsible for verifying claims and understanding the change. Describes the review burden when untested answers are passed through as completed work.
+- [Showing a Bundled Help Guide in Your SwiftUI App](https://swiftdevjournal.com/posts/show-help-guide-swiftui) — Article · Topics: Cross-Platform & Web · Swift · SwiftUI
+  **NeKI brief:** Bundles a static HTML help guide with a SwiftUI app and resolves its start page from the app resources. Explains folder inclusion in Xcode and loading the local content in a web view on iOS or macOS.
+- [Presenting contextual controls with SwiftUI’s inspector](https://tanaschita.com/swiftui-inspector) — Article · Topics: Swift · SwiftUI
+  **NeKI brief:** Builds a contextual inspector that adapts between a trailing column and a sheet. The author reports iOS 27.2 issues with reopening after swipe dismissal, column width, and programmatic detent changes.
+- [The simulator is crackling again: what changed with Device Hub and how to fix it](https://skarol.dev/posts/simulator-audio-crackle) — Article · Topics: Navigation & Deep Linking · Xcode
+  **NeKI brief:** Traces recurring Simulator audio crackle to per-device routing under Device Hub. Checks what survives reboot, cloning and erasing a Simulator, then presents a workaround for setting a virtual audio output on newly booted devices.
+- [Parsing a past time from text in Swift](https://roland.leth.ro/blog/tech/parsing-a-past-time-from-text-in-swift) — Article · Topics: Swift
+  **NeKI brief:** Builds a small date heuristic for a meal logger that chooses the most recent past interpretation of ambiguous times. Treats explicit day phrases and edits to entries on an existing date as separate cases.
+- [The effect of fixedSize() on view sizing and layout in SwiftUI](https://nilcoalescing.com/blog/TheEffectOfFixedSizeOnViewSizingAndLayoutInSwiftUI) — Article · Topics: Swift · SwiftUI
+  **NeKI brief:** Explains fixedSize as an unspecified size proposal and shows how text, flexible shapes and stacks resolve their ideal sizes. Uses axis-specific examples to preserve wrapped text and demonstrates when an inflexible child overflows its parent.
+- [Introducing Adaptive Dark Mode](https://webkit.org/blog/18541/introducing-adaptive-dark-mode) — Article · Topics: Graphics, Media & Games
+  **NeKI brief:** Introduces Safari’s Adaptive Dark Mode beta and explains which light content it can transform, how it interprets colors and how opting into a native dark color scheme changes the rendering path.
+- [The iPhone Duo is fun](https://christianselig.com/2026/11/iphone-duo-is-fun) — Article · Topics: Graphics, Media & Games
+  **NeKI brief:** Records a developer’s first ten days with a folding iPhone, from using the outer display as a camera viewfinder to reading and browsing on the inner screen. Notes hardware and interaction trade-offs as a first-person account.
+
+## [Devs for Devs: Research First - Making AI Read Apple's Docs Before It Writes Code](https://thosewhoswift.substack.com/p/devs-for-devs-research-first-making)
+
+- Published: `2026-11-08T21:30:38.671Z`
+
+**Topics:** Apple Platform Ecosystem · Cross-Platform & Web · Developer Community & Business · Developer Tools · Objective-C & Cocoa · Security & Privacy
+
+**Sections:** Those Who Swift · Why AI gets Apple frameworks wrong · The Idea: Research → Plan → Code
+
+**NeKI brief:** Baher Tamer describes separating Apple documentation research, planning and implementation into distinct prompts. The research step records sources, SDK and deployment-target constraints, and questions for the developer to review before any code changes.
+
+**Selected links:**
+- [apple-research-skill](https://github.com/BaherTamer/apple-research-skill) — Source repository · Topics: Apple Platform Ecosystem · Developer Tools · Objective-C & Cocoa
+  **NeKI brief:** Provides an Apple-platform research skill that assembles primary documentation, release notes and WWDC materials into a report. Checks installed toolchain and deployment settings, records unresolved questions, and stops before planning or implementation.
+
+## [Issue 291](https://thosewhoswift.substack.com/p/those-who-swift-issue-291)
+
+- Published: `2026-11-04T21:56:06.117Z`
+
+**Topics:** App Intents & System Surfaces · Developer Tools · Swift · SwiftUI · Testing · Xcode
+
+**Sections:** Those Who Swift · Those Who Swift - Issue 291 · Weekly note ✏️
+
+**NeKI brief:** Looks at the gap between a passing check and a working feature. Examples include an iPhone audio bug hidden by fakes, a static design that misses interaction details, and repository-owned checks that keep agent work verifiable. Other reading covers UIKit safe areas on iPhone Duo and touch on Mac.
+
+**Selected links:**
+- [Guidelines and Guardrails Belong in Git](https://allenpike.com/2026/in-repo-agent-instructions) — Article · Topics: AI Development · Code Quality · Developer Career & Practice
+  **NeKI brief:** Argues for versioning team agent guidance alongside deterministic checks, reproducible environments, and review ownership. Explains graduated lint feedback, ratchets, and session observability as ways to improve shared behavior without bloating global instructions.
+- [Closing Up: Why I’m making some of my projects closed-source](https://danielsaidi.com/blog/2026/10/29/closing-up-why-i-m-making-some-of-my-projects-closed-source) — Article · Topics: AI Development · Developer Career & Practice · Developer Community & Business
+  **NeKI brief:** Explains a maintainer’s move from permissive open-source libraries to licensed commercial versions amid maintenance fatigue and AI reuse. Clarifies that archived MIT releases remain available, while future maintenance and feature access follow a different model.
+- [Xcode 27.3 adds GitHub Copilot to its built-in coding assistant](https://9to5mac.com/2026/11/03/xcode-27-3-adds-github-copilot-to-its-built-in-coding-assistant) — Article · Topics: AI Development · Developer Tools · Xcode
+  **NeKI brief:** Reports that the Xcode 27.3 beta adds GitHub Copilot to the built-in assistant and several task-specific skills. Notes the planned switch from XIP to Apple Encrypted Archive for later Xcode distribution.
+- [Cognitive Forces](https://massicotte.org/blog/cognitve-forces) — Article · Topics: AI Development · Developer Career & Practice
+  **NeKI brief:** Reflects on the way human limits shape the complexity of systems engineers build. Examines what changes when agents can produce software faster than their operators can understand it, and why technical judgment remains difficult to substitute.
+- [Why Your App Looks Right but Feels Wrong](https://livsycode.com/best-practices/why-your-app-looks-right-but-feels-wrong) — Article · Topics: Personal Essays · Testing
+  **NeKI brief:** Explains why visual agreement with a mockup leaves questions about transitions, navigation and changing content unanswered. Shows how conventional platform behavior and testing the running interface can guide reusable components across layouts.
+- [Interesting ways of using Swift optionals](https://www.swiftbysundell.com/articles/interesting-ways-of-using-swift-optionals) — Article · Topics: Functional Programming · Swift
+  **NeKI brief:** Explores Optional.take(), direct enum switching with a nil case, and map/flatMap chains that avoid nested unwrapping. Builds a reusable isNil(or:) predicate to express state checks while keeping optional-handling code concise.
+- [Don’t Launch to an Empty Room](https://www.swiftjectivec.com/dont-launch-to-an-empty-room) — Article · Topics: App Distribution & Store Operations · Developer Community & Business
+  **NeKI brief:** Proposes building an audience before an indie app launches: collect interested emails, find communities matching the intended customers, then invite the list to preorder. Separates an interest list from gating an advertised TestFlight behind email collection.
+- [UIKit from SwiftUI on the iPhone Duo](https://furbo.org/2026/11/03/uikit-from-swiftui-on-the-iphone-duo) — Article · Topics: Swift · SwiftUI · UIKit
+  **NeKI brief:** Diagnoses displaced UIKit bar and scroll indicators in a table presented from SwiftUI on iPhone Duo. Follows the inherited SwiftUI safe area across the representable boundary and lets the UIKit controller handle the insets.
+- [What my UI tests could not hear](https://silentspice.substack.com/p/what-my-ui-tests-could-not-hear) — Article · Topics: Testing
+  **NeKI brief:** Traces an iPhone playback failure that did not affect UI tests because automated coverage deliberately substituted fake audio players. Explains why the signed-build smoke check listens for the real output while retaining the faster fake-backed tests.
+- [The role of layout priority in SwiftUI containers](https://nilcoalescing.com/blog/TheRoleOfLayoutPriorityInSwiftUIContainers) — Article · Topics: SwiftUI
+  **NeKI brief:** Distinguishes how stacks allocate space by priority from how ZStack derives its own size. Shows custom Layout access to subview priorities and explains why lazy containers, list rows, and ViewThatFits follow different sizing or selection policies.
+- [Touch on Mac for Developers: 36 Points, Recognizers, Sidecar](https://blakecrosley.com/blog/touch-on-mac-for-developers) — Article · Topics: Testing
+  **NeKI brief:** Synthesizes Apple’s touch guidance for macOS, with AppKit recognizers, minimum target sizes, hover alternatives and Sidecar testing. Separates behavior observed in inspected SDKs from capabilities still described in preview material.
 
 ## [Devs for Devs: AI Won't Replace You. Ignoring It Might.](https://thosewhoswift.substack.com/p/devs-for-devs-ai-wont-replace-you)
 

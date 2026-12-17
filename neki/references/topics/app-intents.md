@@ -4,11 +4,17 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** App Intents, App Shortcuts, Siri, Spotlight, widgets, controls, and related system surfaces.
 
-- Last collected: `2026-10-22T14:54:11Z`
-- Indexed links shown: **146**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed links shown: **155**
 
 ## Direct-source reading
 
+- [The evolution of Siri integration on iOS](https://nilcoalescing.com/blog/TheEvolutionOfSiriIntegrationOnIOS) — Nil Coalescing · article catalogue
+  **Published:** `2026-12-17`
+  **NeKI brief:** Traces the path from SiriKit domains and donated shortcuts through App Intents, App Shortcuts and schemas. Explains how the Siri AI developer preview adds tool intents, Spotlight-indexed entities and app skills, with different deployment constraints from existing integrations.
+- [Finally, Apple Frees us from Domains | Swiftjective-C](https://swiftjectivec.com/Finally-Apple-Frees-us-from-Domains) — Swiftjective-C · article catalogue
+  **Published:** `2026-11-04T00:00:00-06:00`
+  **NeKI brief:** Uses a coaching app to illustrate the Siri AI developer preview's move beyond predefined domains. The example pairs custom App Intents with a Markdown App Skill that explains when to combine actions and ask follow-up questions.
 - [Build Siri experiences across apps, Part 2: Content Transfer | Sarunw](https://sarunw.com/posts/build-siri-experiences-across-apps-part-2-content-transfer) — Sarunw · article catalogue
   **Published:** `2026-09-21`
   **NeKI brief:** Extends onscreen App Entity awareness into cross-app content transfer through Transferable and IntentValueRepresentation. The receiving app decides whether shared content identifies an existing entity or should become a new one.
@@ -212,6 +218,27 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
+- [Quite Handy](https://quitehandy.app/) — iOS Dev Tools · iOS Dev Tools: Appbooks, SwiftUI HIG Skill, iOS App Icon Generator, Git Pushups — Article · Topics: App Intents & System Surfaces · Combine & Reactive Programming · Developer Tools
+  **Published:** `2026-12-17T17:30:42.077Z`
+  **NeKI brief:** Combines local screen markup with color sampling, contrast checks, OCR and captures on macOS. Its public guide explains keyboard triggers for drawing and spotlighting interface details during a review.
+- [December 2026 — Hello Developer](https://developer.apple.com/hello/december26) — iOS Dev Weekly · Issue 780 — Article · Topics: App Distribution & Store Operations · App Intents & System Surfaces · Developer Community & Business
+  **Published:** `11th December 2026`
+  **NeKI brief:** Routes to Apple's December developer news, including the App Store Award winners, Touch on Mac Group Lab replays, and a community profile of Yang Xu.
+- [Finally, Apple Frees us from Domains](https://go.peterfriese.dev/swift-finally-apple-frees-us-from-domains?s=web&t=ext) — Not only Swift · Issue 110 — Article · Topics: AI Development · App Intents & System Surfaces · Developer Community & Business
+  **Published:** `2026-11-10`
+  **NeKI brief:** Explains why the Siri AI preview is relevant to domain-specific app actions and illustrates the API model through a basketball planning app.
+- [apple/xcode-project-format](https://go.peterfriese.dev/swift-xcode-project-format?s=web&t=ext) — Not only Swift · Issue 110 — Article · Topics: App Intents & System Surfaces · Swift · Xcode
+  **Published:** `2026-11-10`
+  **NeKI brief:** Provides Apple's Swift library for reading, writing, and manipulating Xcode's JSON-based project.xcproj files. Use it to inspect the format's actual schema and supported transformations rather than reverse-engineering generated JSON.
+- [The AI Assistant Paradox: Apple Can Build the Platform, but Can It Convince Developers?](https://l.fatbobman.com/w0161-08) — Fatbobman’s Swift Weekly · Issue 161 — Article · Topics: AI Development · App Intents & System Surfaces · Combine & Reactive Programming
+  **Published:** `2026-11-09T12:04:05.430Z`
+  **NeKI brief:** Compares operating-system-integrated and independent AI assistants through permissions, user trust, and third-party platform incentives. Examines whether developer adoption follows naturally from platform access.
+- [Finally, Apple Frees us from Domains](https://www.swiftjectivec.com/finally-apple-frees-us-from-domains) — iOS Dev Weekly · Issue 775 — Article · Topics: AI Development · App Intents & System Surfaces · Performance
+  **Published:** `6th November 2026`
+  **NeKI brief:** Explains why the Siri AI preview is relevant to domain-specific app actions and illustrates the API model through a basketball planning app.
+- [timestamped Q&A summary](https://antongubarenko.substack.com/p/apple-intelligence-group-lab-11426) — iOS Dev Weekly · Issue 775 — Article · Topics: AI Development · App Intents & System Surfaces · Testing
+  **Published:** `6th November 2026`
+  **NeKI brief:** Summarizes developer questions from the November Apple Intelligence Group Lab with time references for App Intents, tool availability, error handling, testing, and localization.
 - [iOS 27: App Intents TestingModern testing of IntentsAnton’s SubstackAnton Gubarenko](https://antongubarenko.substack.com/p/ios-27-app-intents-testing) — iOS Code Review · Issue 92 — Article · Topics: App Intents & System Surfaces · Testing
   **Published:** `2026-10-20T17:12:00.000Z`
   **NeKI brief:** Tests App Intents through a live app's registered definitions in a UI Testing target, rather than directly calling perform(). Covers stable entity references, query results, chained intents, and debug-only setup intents without automating Shortcuts screens.

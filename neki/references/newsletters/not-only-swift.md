@@ -3,8 +3,72 @@
 Third-party source index. It provides source attribution and routing metadata, not republished article content. Verify article conclusions independently before applying them.
 
 - Archive: [https://peterfriese.dev/newsletter/](https://peterfriese.dev/newsletter/)
-- Last collected: `2026-11-03T16:26:50Z`
-- Indexed entries: **33**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed entries: **35**
+
+## [Issue 110](https://peterfriese.dev/newsletter/issues/110)
+
+- Published: `2026-11-10`
+
+**Topics:** Architecture · Cross-Platform & Web · Graphics, Media & Games · Swift · SwiftUI · Xcode
+
+**Sections:** Not only Swift · Who reviews all the mobile code AI writes? · Swift
+
+**NeKI brief:** Pairs the Siri AI preview with new tooling for Xcode project files, embeddable Swift interpretation, and SwiftUI onboarding. Other reading covers generative UI, local Firebase emulation, and validation of agent-assisted mobile development.
+
+**Selected links:**
+- [Finally, Apple Frees us from Domains](https://go.peterfriese.dev/swift-finally-apple-frees-us-from-domains?s=web&t=ext) — Article · Topics: AI Development · App Intents & System Surfaces · Developer Community & Business
+  **NeKI brief:** Explains why the Siri AI preview is relevant to domain-specific app actions and illustrates the API model through a basketball planning app.
+- [apple/xcode-project-format](https://go.peterfriese.dev/swift-xcode-project-format?s=web&t=ext) — Article · Topics: App Intents & System Surfaces · Swift · Xcode
+  **NeKI brief:** Provides Apple's Swift library for reading, writing, and manipulating Xcode's JSON-based project.xcproj files. Use it to inspect the format's actual schema and supported transformations rather than reverse-engineering generated JSON.
+- [Reflex: an architecture for building mobile apps with agents](https://go.peterfriese.dev/ai-shopify-reflex-architecture?s=web&t=ext) — Article · Topics: AI Development · Architecture · Objective-C & Cocoa
+  **NeKI brief:** Describes Shopify’s use of a shared behavior suite to validate native app logic across iOS and Android without requiring an emulator for each test.
+- [whenwords](https://go.peterfriese.dev/github-issue-110?s=web&t=ext) — Article · Topics: AI Development · Foundation & Data Formats · Testing
+  **NeKI brief:** Specifies relative time formatting and duration parsing with a language-independent behavior spec and YAML test cases. The repository illustrates how an agent can implement a shared interface in a project’s own language.
+- [State-of-the-art code reviews for less than $2](https://go.peterfriese.dev/ai-doist-code-reviews-under-2-dollars?s=web&t=ext) — Article · Topics: AI Development · Code Quality · Testing
+  **NeKI brief:** Describes testing and operating automated code review at Todoist, including its shared evaluation harness, deployment options, and reported cost trade-offs.
+- [Kiln: Live Swift / SwiftUI interpreter you can embed in any iOS or macOS app](https://go.peterfriese.dev/swiftui-kiln-live-swiftui-interpreter?s=web&t=ext) — Article · Topics: Swift · SwiftUI
+  **NeKI brief:** Documents an embeddable Swift interpreter with SwiftUI support, including sample hosts for evaluating code inside a native app.
+- [A2UI](https://go.peterfriese.dev/a2ui-org?s=web&t=ext) — Article · Topics: AI Development · Cross-Platform & Web · Graphics, Media & Games
+  **NeKI brief:** Describes a protocol for rendering agent-selected components through a host application’s native UI and styling.
+- [SwiftUI version of A2UI](https://go.peterfriese.dev/a2ui-swiftui?s=web&t=ext) — Article · Topics: Cross-Platform & Web · Swift · SwiftUI
+  **NeKI brief:** Documents the A2UI Swift renderer and gives a source-level starting point for examining how generated components are represented and displayed in SwiftUI.
+- [Introducing a Brand New OnboardingKit](https://go.peterfriese.dev/swiftui-introducing-a-brand-new-onboardingkit?s=web&t=ext) — Article · Topics: Swift · SwiftUI
+  **NeKI brief:** Introduces the current commercial OnboardingKit and explains the relationship between this SwiftUI onboarding SDK and the prior open-source project.
+- [Firenook: A faster drop-in for the Firebase emulators](https://go.peterfriese.dev/firebase-firenook-faster-firebase-emulators?s=web&t=ext) — Article · Topics: Swift · SwiftUI
+  **NeKI brief:** Introduces a replacement for the Firebase Local Emulator Suite that reuses common Firebase configuration and SDK integration and supports persistent local data.
+- [Hunger Beats Tenure: Advice for Junior Engineers](https://go.peterfriese.dev/code-hunger-beats-tenure?s=web&t=ext) — Article · Topics: Developer Career & Practice
+  **NeKI brief:** Describes an engineering hiring manager’s move away from traditional coding interviews and emphasizes curiosity, initiative, and learning speed for junior applicants.
+
+## [Issue 109](https://peterfriese.dev/newsletter/issues/109)
+
+- Published: `2026-11-04`
+
+**Topics:** AI Development · Concurrency · Developer Community & Business · Graphics, Media & Games · Swift · SwiftUI
+
+**Sections:** Not only Swift · Who reviews all the mobile code AI writes? · Swift
+
+**NeKI brief:** Surveys Swift optionals and event-delivery patterns, explains SwiftUI layout priorities, and offers practical reading on agent hooks, review evidence, and measuring the effect of skills and MCP tools.
+
+**Selected links:**
+- [Interesting Ways of Using Swift Optionals](https://go.peterfriese.dev/swift-interesting-ways-of-using-swift-optionals?s=web&t=ext) — Article · Topics: AI Development · Developer Community & Business · Swift
+  **NeKI brief:** Explores Optional.take(), direct enum switching with a nil case, and map/flatMap chains that avoid nested unwrapping. Builds a reusable isNil(or:) predicate to express state checks while keeping optional-handling code concise.
+- [How to Use Communication Patterns in Swift](https://go.peterfriese.dev/swift-how-to-use-communication-pattern-in-swift?s=web&t=ext) — Article · Topics: Combine & Reactive Programming · Concurrency · Swift
+  **NeKI brief:** Compares delegate callbacks, closures, notifications, Combine, Observation and asynchronous streams as distinct ways to deliver changes across Swift components.
+- [Agent Hooks in Claude Code, Cursor, and Codex](https://go.peterfriese.dev/ai-agent-hooks-claude-code-cursor-codex?s=web&t=ext) — Article · Topics: AI Development · CI/CD & Automation · Developer Tools
+  **NeKI brief:** Explains event-driven agent hooks through a build-output filtering example and compares configuration across three coding tools. Discusses when scripts can block actions, how failure behavior and timeouts matter, and why recurring stop hooks need limits.
+- [Bring Receipts: PR Reviews Are for Humans](https://go.peterfriese.dev/ai-bring-receipts-pr-reviews-are-for-humans?s=web&t=ext) — Article · Topics: AI Development · Code Quality · Personal Essays
+  **NeKI brief:** Moves agent code review and evidence gathering before opening a pull request. Describes reproduced failures, before-and-after artifacts, independent integration review, and risk tiers that increase human scrutiny for critical areas while preserving merge responsibility.
+- [Caliper: Evals for Agent Skills and MCPs](https://go.peterfriese.dev/tools-caliper-evals-for-agent-skills?s=web&t=ext) — Article · Topics: AI Development · Personal Essays · Systems Programming
+  **NeKI brief:** Documents a harness for evaluating agent skills and MCP tools by running repeatable scenarios, gathering evidence, and comparing agent outcomes.
+- [Orchestrating a One-Person Software Factory](https://go.peterfriese.dev/ai-orchestrating-a-one-person-software-factory?s=web&t=ext) — Article · Topics: AI Development · Concurrency
+  **NeKI brief:** Describes a one-person software operation using agents and examines how simultaneous work streams increase coordination demands for the developer.
+- [I Returned My Duo](https://go.peterfriese.dev/fun-i-returned-my-duo?s=web&t=ext) — Article · Topics: Hardware & Devices · Personal Essays
+  **NeKI brief:** Reports a personal comparison of iPhone Duo and iPhone 18 Pro Max after six days of use, with the device trade-offs that led the author to return the Duo.
+- [slides on my SpeakerDeck](https://go.peterfriese.dev/slides-on-my-speakerdeck?s=web&t=ext) — Article · Topics: Swift
+  **NeKI brief:** Slides trace communication mechanisms across Swift frameworks and explain how their ownership and delivery models affect day-to-day event handling.
+- [The Role of Layout Priority in SwiftUI Containers](https://go.peterfriese.dev/swiftui-the-role-of-layout-priority-in-swiftui-containers?s=web&t=ext) — Article · Topics: Swift · SwiftUI
+  **NeKI brief:** Distinguishes how stacks allocate space by priority from how ZStack derives its own size. Shows custom Layout access to subview priorities and explains why lazy containers, list rows, and ViewThatFits follow different sizing or selection policies.
 
 ## [Issue 108](https://peterfriese.dev/newsletter/issues/108)
 

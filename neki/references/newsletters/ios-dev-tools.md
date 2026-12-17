@@ -3,8 +3,204 @@
 Third-party source index. It provides source attribution and routing metadata, not republished article content. Verify article conclusions independently before applying them.
 
 - Archive: [https://iosdevtools.substack.com/archive](https://iosdevtools.substack.com/archive)
-- Last collected: `2026-11-03T16:21:49Z`
-- Indexed entries: **175**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed entries: **182**
+
+## [iOS Dev Tools: Appbooks, SwiftUI HIG Skill, iOS App Icon Generator, Git Pushups](https://iosdevtools.substack.com/p/ios-dev-tools-appbooks-swiftui-hig)
+
+- Published: `2026-12-17T17:30:42.077Z`
+
+**Topics:** App Distribution & Store Operations · Developer Tools · macOS & AppKit · Objective-C & Cocoa · Swift · SwiftUI
+
+**Sections:** Appbooks · SwiftUI HIG Skill · iOS App Icon Generator
+
+**NeKI brief:** Surveys browser-based store-report bookkeeping, an Apple design-guideline review skill, and a classic Xcode icon generator. Other leads support coordinating coding agents, accessing a development Mac, and reviewing interface details on screen.
+
+**Selected links:**
+- [SwiftUI HIG Skill](https://github.com/ozdemirburak/swiftui-hig-skill) — Source repository · Topics: App Distribution & Store Operations · Swift · SwiftUI
+  **NeKI brief:** Documents a coding-agent skill that pairs locally available Apple design and review guidance with a Swift and property-list scanner. The README describes project checks and their reporting modes, including CI-friendly output.
+- [Quite Handy](https://quitehandy.app/) — Article · Topics: App Intents & System Surfaces · Combine & Reactive Programming · Developer Tools
+  **NeKI brief:** Combines local screen markup with color sampling, contrast checks, OCR and captures on macOS. Its public guide explains keyboard triggers for drawing and spotlighting interface details during a review.
+- [iOS App Icon Generator](https://appicons.co/app-icon-generator) — Article · Topics: Liquid Glass · Xcode
+  **NeKI brief:** Creates a classic Xcode AppIcon asset set from pasted or uploaded artwork in the browser. The output includes an asset manifest, while layered Liquid Glass icons require a separate Icon Composer workflow.
+- [Zots](https://www.zots.dev/) — Article · Topics: Developer Tools · Navigation & Deep Linking
+  **NeKI brief:** Describes coordinating multiple coding-agent clients, sharing project skills across the team, and routing work when a teammate's agent has capacity. The public page separates its individual macOS workflow from paid team functions.
+- [DualMac](https://dualmac.app/) — Article · Topics: Developer Tools · Hardware & Devices
+  **NeKI brief:** Documents an iPhone and iPad client for macOS Screen Sharing over the user's network. It offers keyboard and trackpad input, including a split screen for controlling a Mac from an iPhone in portrait.
+- [Appbooks](https://oktaspot.com/appbooks) — Article · Topics: App Distribution & Store Operations
+  **NeKI brief:** Converts Apple and Google store statements into a browser-local double-entry ledger, optionally matching payouts to bank deposits. The product documentation distinguishes sample data, reviewable source entries, and exports for accounting tools.
+- [Plan Shelf](https://planshelf.app/) — Article · Topics: Developer Tools
+  **NeKI brief:** Keeps separate task lists beside terminal agent sessions. Capturing short follow-up tasks and moving the next one into an agent session makes it a lead for tracking parallel coding work.
+
+## [iOS Dev Tools: DuoKit, Liquid Glass Design, App Icon Generator , IPA-Decrypt](https://iosdevtools.substack.com/p/ios-dev-tools-duokit-liquid-glass)
+
+- Published: `2026-12-10T17:30:41.100Z`
+
+**Topics:** Liquid Glass · macOS & AppKit · Objective-C & Cocoa · Swift · SwiftUI · Testing
+
+**Sections:** DuoKit · Liquid Glass Design · App Icon Generator
+
+**NeKI brief:** Collects iPhone Duo layout helpers, Liquid Glass design references and an icon-production tool. Other leads address pointing agents at a specific Mac control, capturing product friction, and reviewing Mac storage or temperature.
+
+**Selected links:**
+- [DuoKit](https://github.com/rafael-b-g/DuoKit) — Source repository · Topics: Developer Tools · Swift · SwiftUI
+  **NeKI brief:** Offers Swift helpers to identify iPhone Duo poses and match device or layout configurations. The source explains its fit for Duo-specific interaction alongside Apple's broader guidance on adaptable layouts.
+- [App Icon Generator](https://bestlatestapps.com/tools/app-icon-generator) — Article · Topics: Cross-Platform & Web · Testing · Xcode
+  **NeKI brief:** Builds app icons from artwork, drawn backgrounds, or system-style glyphs, with separate previews for default, dark and tinted appearances.
+- [MacOS Cleaner](https://github.com/AlexTkDev/MacOSCleaner) — Source repository · Topics: Developer Tools · Swift · SwiftUI
+  **NeKI brief:** Documents an open-source SwiftUI utility for macOS storage cleanup and application removal. Its README states Apple silicon and macOS requirements, preview-before-delete behavior, and use of Trash by default.
+- [Shotik](https://shotik.app/) — Article · Topics: App Distribution & Store Operations · Developer Tools
+  **NeKI brief:** Starts an app improvement review from a store listing and offers a connected code workflow for deeper findings. Describes its free store-only check and the limited set of project metadata the service receives.
+- [Liquid Glass Design](https://liquidglassdesign.com/) — Article · Topics: Liquid Glass
+  **NeKI brief:** Collects interface examples, prompts, Apple's design guidance and the iOS 27 Figma kit. Native platform references and web experiments can be browsed separately when comparing implementations.
+- [Loupe](https://loupemac.app/) — Article · Topics: Personal Essays
+  **NeKI brief:** Lets a person point at a control in a running Mac app and attach targeted feedback for their coding agent. The public example distinguishes a simulated browser preview from the native workflow.
+- [Heatglass](https://heatglass.app/) — Article · Topics: Maps & Location
+  **NeKI brief:** Maps Mac temperature sensor readings onto a visual model of the machine. Describes a read-only diagnostic view intended to relate a hot sensor to the location of the component.
+
+## [iOS Dev Tools: PreviewMD, Drew's Xcode MCP Server, ShotLingo, Echobell](https://iosdevtools.substack.com/p/ios-dev-tools-previewmd-drews-xcode)
+
+- Published: `2026-12-03T18:01:59.448Z`
+
+**Topics:** AI Development · App Distribution & Store Operations · Objective-C & Cocoa · Swift · Testing · Xcode
+
+**Sections:** PreviewMD · Drew's Xcode MCP Server · ShotLingo
+
+**NeKI brief:** Covers Markdown preview with Quick Look, agent access to Xcode, localized store screenshot production, and operational notifications. Related links describe automated mobile test runs, pull-request translation, and macOS workflow utilities.
+
+**Selected links:**
+- [Drew's Xcode MCP Server](https://github.com/drewster99/drews-xcode-mcp) — Source repository · Topics: AI Development · Apple Platform Ecosystem · Xcode
+  **NeKI brief:** Documents an Xcode MCP server under its current name and distinguishes it from the similarly named projects and the MCP integration shipped with Xcode.
+- [Echobell](https://echobell.one/) — Article · Topics: App Distribution & Store Operations · CI/CD & Automation · Cross-Platform & Web
+  **NeKI brief:** Routes webhooks or mail to a mobile alert queue. Describes shared channels and escalation methods with examples involving CI failures, outages and App Review updates.
+- [Agent Companion](https://agentcompanion.app/) — Article · Topics: Developer Tools · Objective-C & Cocoa · Performance
+  **NeKI brief:** Indexes existing Claude Code sessions locally and links terminal history to the live session for review. The documentation explains full-text search across profiles and the queue for sessions waiting on user input.
+- [ShotLingo](https://shotlingo.com/) — Article · Topics: AI Development · App Distribution & Store Operations
+  **NeKI brief:** Builds localized App Store screenshot sets from simulator captures and configurable layouts. Its guide describes mapping images into flat, angled, or handheld frames and exporting device-sized results.
+- [Mobile Agent Testers](https://github.com/pierridotite/mobile-agent-testers) — Source repository · Topics: AI Development · Developer Tools · Testing
+  **NeKI brief:** Runs parallel mobile UX test scenarios on hosted runners and documents how results become reproducible testing leads. Treat the runner coverage and test-persona results as repository-provided examples.
+- [Keyclash](https://keyclash.app/) — Article · Topics: Developer Tools · Hardware & Devices · Maps & Location
+  **NeKI brief:** Maps keyboard shortcuts used by installed Mac apps and highlights assignments shared by more than one app. The examples expose conflicts between terminal, window-manager and productivity shortcuts.
+- [PreviewMD](https://github.com/ychani/PreviewMD) — Source repository · Topics: Developer Tools · Security & Privacy
+  **NeKI brief:** Provides Finder Quick Look for Markdown and a separate reader for browsing files and folders. The README distinguishes the preview extension from the standalone application and documents its installation and privacy behavior.
+- [Localhero](https://localhero.ai/) — Article · Topics: AI Development · Developer Career & Practice
+  **NeKI brief:** Puts machine-generated translation changes into pull requests and exposes a separate web review workflow. Explains how teams can edit strings in context before accepting the changes.
+- [Snuggly](https://snuggly.uikraft.com/) — Article · Topics: macOS & AppKit
+  **NeKI brief:** Keeps an encrypted local clipboard history and prepares copied text or links for reuse. The page shows its menu-bar shortcut flow for returning to previously copied snippets.
+
+## [iOS Dev Tools: App Store Preview Video Checker, PriceCopilot, AppScreen, Codex Desk](https://iosdevtools.substack.com/p/ios-dev-tools-app-store-preview-video)
+
+- Published: `2026-11-26T17:30:35.647Z`
+
+**Topics:** AI Development · App Distribution & Store Operations · Graphics, Media & Games · Objective-C & Cocoa · Swift · Testing
+
+**Sections:** App Store Preview Video Checker · PriceCopilot · AppScreen
+
+**NeKI brief:** Examines browser-local app-preview validation, regional App Store pricing, and panorama-based store graphics. The tooling section continues with local Codex history, remote collaboration, and identifying agents or processes that still need attention.
+
+**Selected links:**
+- [PriceCopilot](https://pricecopilot.app/en) — Article · Topics: AI Development · App Distribution & Store Operations · Combine & Reactive Programming
+  **NeKI brief:** Organizes App Store prices by territory and combines that view with tools for managing offers and codes. Treat the market comparisons as inputs for research rather than a record of App Store requirements.
+- [WhipDesk](https://whipdesk.com/) — Article · Topics: AI Development · Developer Tools · Testing
+  **NeKI brief:** Describes self-hosted browser access to local development machines, with support for terminal and desktop agent sessions. The comparison outlines supported agent and machine-access workflows.
+- [KeepMacAwake](https://keepmacawake.com/) — Article · Topics: AI Development · macOS & AppKit · Testing
+  **NeKI brief:** Controls a timed MacBook wake session for tasks such as builds and exports. The public FAQ explains the supported conditions and distinguishes keeping the computer awake from remote control of the coding agent.
+- [App Store Preview Video Checker](https://launchindieapps.com/tools/app-store-preview-video-checker) — Article · Topics: App Distribution & Store Operations · Graphics, Media & Games
+  **NeKI brief:** Checks an uploaded preview video's format, duration and device-specific dimensions in the browser. It explains why a raw screen recording's size may differ from Apple's accepted preset.
+- [Codex Desk](https://github.com/blucca/codex-desk) — Source repository · Topics: Developer Tools · Objective-C & Cocoa
+  **NeKI brief:** Searches local Codex history and relates a task's response to its original shell or tool evidence. The repository demonstrates linking back to the exact prior investigation or resuming it in Codex.
+- [DeskFleet](https://www.deskfleet.org/) — Article · Topics: Testing
+  **NeKI brief:** Presents a shared interface for seeing and collaborating on agent work across a team's machines. Its sample workflow shows an agent acting on an assigned test device and a team member reviewing progress.
+- [AgentDE](https://agentde.github.io/agentde) — Article · Topics: Developer Tools
+  **NeKI brief:** Collects session status and permission prompts across projects and opens the corresponding active terminal. Documents reading the Claude Code session registry and accepting other clients through hooks.
+- [Seshka](https://www.seshka.dev/) — Article · Topics: macOS & AppKit
+  **NeKI brief:** Associates orphaned development servers and watchers with the worktrees and agent sessions that started them. Shows port, age and memory information so a developer can decide what to clean up.
+- [LayAuto4](https://layautoapp.com/) — Article · Topics: Developer Tools
+  **NeKI brief:** Groups app windows, browser tabs and terminal sessions by work context. Includes integration examples for selecting an agent project and returning to the corresponding group.
+- [AppScreen](https://appscreen.pro/) — Article · Topics: App Distribution & Store Operations · Cross-Platform & Web
+  **NeKI brief:** Lays out multiple store slides on a single browser canvas so captions or art can span slides. Exports one image per slide for platform and device-specific slots including iPhone Duo and Apple Watch.
+
+## [iOS Dev Tools: ScreenGen, Appsupa, Kilobat CLI, Storeglow](https://iosdevtools.substack.com/p/ios-dev-tools-screengen-appsupa-kilobat)
+
+- Published: `2026-11-19T20:20:47.472Z`
+
+**Topics:** AI Development · App Distribution & Store Operations · Developer Tools · macOS & AppKit · Objective-C & Cocoa · Swift
+
+**Sections:** ScreenGen · Appsupa · Kilobat CLI
+
+**NeKI brief:** Collects tools for preparing localized store creative, researching app categories and diagnosing Mac networking. Other selections compare monitoring active coding sessions and returning to an earlier project from the menu bar.
+
+**Selected links:**
+- [Appsupa](https://www.appsupa.com/) — Article · Topics: App Distribution & Store Operations · Objective-C & Cocoa
+  **NeKI brief:** Presents store keyword, ranking and competitor research across the Apple and Google marketplaces. Treat the displayed revenue estimates and market comparisons as commercial research inputs.
+- [Resume Bar](https://github.com/porco-rs/resume-bar) — Source repository · Topics: Developer Tools · macOS & AppKit
+  **NeKI brief:** Keeps resumable Claude Code and Codex sessions grouped by project in a local Mac menu bar. The README documents supported terminal apps and the Apple-silicon and macOS requirements.
+- [Tendbar](https://github.com/DabuSoft-pl/tendbar) — Source repository · Topics: Developer Tools
+  **NeKI brief:** Lists Claude Code sessions by active, complete, attention-needed or failed state and links each one to its terminal. The repository describes shortcuts and usage-limit visibility.
+- [ScreenGen](https://screengen.appstare.net/) — Article · Topics: AI Development · App Distribution & Store Operations
+  **NeKI brief:** Starts store graphics from layouts that keep screenshots, lettering and colors editable across size and language variants. The public workflow distinguishes source composition from device-specific exports.
+- [Kilobat CLI](https://github.com/seifip/kilobat-cli) — Source repository · Topics: AI Development · Developer Tools
+  **NeKI brief:** Documents an open-source macOS network diagnostics CLI with Wi-Fi, DNS, HTTP and per-app connection views. The README separates the terminal tool from optional features in the companion Mac app.
+- [Storeglow](https://storeglow.app/) — Article · Topics: App Distribution & Store Operations · CI/CD & Automation
+  **NeKI brief:** Prepares localized screenshot sets using an existing store listing or a sample project. The product documentation distinguishes account-free editing, account-based export and its unwatermarked tier.
+- [Lasso](https://www.trylasso.online/) — Article · Topics: Developer Tools · Product Design
+  **NeKI brief:** Provides transient live screen markup for demos and UI reviews, including arrows and numbered steps. The public release notes describe controls for capture-preview timing and overlay behavior.
+
+## [iOS Dev Tools: Poses, AppDrift, App Discovery Radar, Screenshot Size Validator](https://iosdevtools.substack.com/p/ios-dev-tools-poses-appdrift-app)
+
+- Published: `2026-11-12T17:31:04.286Z`
+
+**Topics:** App Distribution & Store Operations · Cross-Platform & Web · Objective-C & Cocoa · Swift · Testing · Xcode
+
+**Sections:** The AI Agent for Your RevenueCat Data · Poses · AppDrift
+
+**NeKI brief:** Highlights an iPhone Duo simulator testing helper, store-keyword and competitor research, and screenshot-size validation. Additional links cover Figma integration, long-running coding tasks, space management and hosted Xcode workflows.
+
+**Selected links:**
+- [Poses](https://github.com/naftaly/poses) — Source repository · Topics: Developer Tools · Objective-C & Cocoa · Testing
+  **NeKI brief:** Documents a test helper that sets named hinge poses in an iPhone Duo simulator. Includes its Xcode runtime requirements, a simulator self-test and a distinction between the helper and an Apple-supported automation interface.
+- [Chime 4 Breakfast](https://www.onekapisch.com/products/chime-4-breakfast) — Article · Topics: AI Development · Developer Tools · macOS & AppKit
+  **NeKI brief:** Adds a local completion cue for supported AI desktop tools so long coding tasks can run in another window. Documents optional visual cues and signed Mac distribution.
+- [Offstage Cloud](https://offstage.cloud/) — Article · Topics: AI Development · Security & Privacy · Testing
+  **NeKI brief:** Describes agent-initiated builds and simulator interactions on hosted Macs. Its examples include replaying a remote test run to see what happened in the simulated app.
+- [Sluice](https://sluiceapp.com/) — Article · Topics: macOS & AppKit · Xcode
+  **NeKI brief:** Explains a scheduled Mac cleanup workflow through a case where build data filled a release machine. Use the vendor page to identify the classes of cache and workspace data it targets.
+- [AppDrift](https://appdrift.co/) — Article · Topics: App Distribution & Store Operations · Combine & Reactive Programming · Objective-C & Cocoa
+  **NeKI brief:** Combines per-country keyword research with editing and localizing store records. Describes keeping keyword popularity and the corresponding listing draft in the same workspace.
+- [App Discovery Radar](https://kamnevapps.com/app-discovery-radar) — Article · Topics: App Distribution & Store Operations · Cross-Platform & Web · Objective-C & Cocoa
+  **NeKI brief:** Creates HTML and CSV reports for comparing public store data and monitoring changes to competitor listings. Documents the saved comparison baseline and charges per completed report.
+- [CanyonOS](https://canyonos.ai/) — Article · Topics: AI Development
+  **NeKI brief:** Describes policy files for agent model and spending rules and exporting tool activity to OpenTelemetry-compatible observability services. The public documentation distinguishes workflow data from optional CLI telemetry.
+- [Crossfade](https://crossfade.company/) — Article · Topics: Performance
+  **NeKI brief:** Connects coding agents to an open Figma document for inspecting selected layers and building editable screens. Includes the environment and measurement details behind the vendor's performance comparison.
+- [Screenshot Size Validator](https://storestudio.app/tools/screenshot-size-validator) — Article · Topics: App Distribution & Store Operations
+  **NeKI brief:** Checks image dimensions and transparency locally for iPhone, iPad and each iPhone Duo display. Explains which metadata it cannot infer and links to Apple's full screenshot specifications.
+
+## [iOS Dev Tools: Push Notification Tester, Rejection Decoder, simulator-use](https://iosdevtools.substack.com/p/ios-dev-tools-push-notification-tester)
+
+- Published: `2026-11-05T19:19:04.493Z`
+
+**Topics:** AI Development · App Distribution & Store Operations · App Services & Extensions · Objective-C & Cocoa · Swift · Testing
+
+**Sections:** The AI Agent for Your RevenueCat Data · Push Notification Tester · Rejection Decoder
+
+**NeKI brief:** Surveys APNs payload validation, a community index of App Store rejection cases, and accessibility-driven simulator control. Further selections cover remote devices, cross-platform deployment and Mac utilities for developer workflows.
+
+**Selected links:**
+- [simulator-use](https://simulator-use.dev/) — Article · Topics: Accessibility · AI Development · Xcode
+  **NeKI brief:** Documents a simulator-control interface for building an app, reading accessibility labels and interacting with visible controls. Publishes benchmark context and comparisons for evaluating persistent versus per-call engine startup.
+- [Glasshand](https://glasshand.com/) — Article · Topics: AI Development · Developer Tools · Hardware & Devices
+  **NeKI brief:** Describes remotely accessing rented Apple devices from coding agents. The public page distinguishes physical iPhone interaction from hosted Mac workflows.
+- [Push Notification Tester](https://bestlatestapps.com/tools/push-notification-tester) — Article · Topics: App Services & Extensions · Testing
+  **NeKI brief:** Builds and validates APNs payloads in the browser, including optional notification-extension and background fields. The tool separates inspecting payloads from sending a real notification using a supplied key.
+- [Carbon](https://github.com/AlexDemzz/carbon) — Source repository · Topics: AI Development · Developer Tools · macOS & AppKit
+  **NeKI brief:** Captures meetings as local Markdown files for later review or use with an external coding assistant. The README explains the native menu-bar workflow and the absence of a hosted transcription account.
+- [Rejection Decoder](https://rejectiondecoder.com/) — Article · Topics: App Distribution & Store Operations
+  **NeKI brief:** Matches App Review messages to guideline references and related public reports. The site identifies developer-reported outcomes and missing outcomes, so it is useful for examples without treating the case list as authoritative policy.
+- [TimeMachineEjector](https://github.com/wata/TimeMachineEjector) — Source repository · Topics: Developer Tools · macOS & AppKit
+  **NeKI brief:** Documents a Mac menu-bar utility that detects when Time Machine backup and cleanup finish before ejecting the external disk. Explains the installation and background monitoring purpose.
+- [Floot](https://floot.com/en) — Article · Topics: Persistence & Synchronisation
+  **NeKI brief:** Documents a managed path for turning a generated project into packages for web, mobile stores and desktop. The public workflow describes the hosted project and service integrations relevant before choosing the tool.
 
 ## [iOS Dev Tools: Simulator Broker, SwiftPieces, Appstead](https://iosdevtools.substack.com/p/ios-dev-tools-simulator-broker-swiftpieces)
 

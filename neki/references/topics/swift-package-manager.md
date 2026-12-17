@@ -4,11 +4,14 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 **Scope:** Swift packages, manifests, plugins, dependency resolution, and package distribution.
 
-- Last collected: `2026-11-03T16:21:49Z`
-- Indexed links shown: **329**
+- Last collected: `2026-12-17T22:04:27Z`
+- Indexed links shown: **343**
 
 ## Direct-source reading
 
+- [The many faces of localizable strings in Swift | Swift with Majid](https://swiftwithmajid.com/2026/11/07/the-many-faces-of-localizable-strings-in-swift) — Swift with Majid · article catalogue
+  **Published:** `2026-11-07T00:00:00+00:00`
+  **NeKI brief:** Compares String, LocalizedStringKey, and LocalizedStringResource when Swift packages own their localizations. Shows how resources carry the bundle, while String Catalog symbols provide typed keys and interpolation parameters.
 - [What’s New in Swift 6.4?](https://www.kodeco.com/53754585-what-s-new-in-swift-6-4) — Kodeco / Ray Wenderlich archive · article catalogue
   **Published:** `2026-10-30T18:00:16Z`
   **NeKI brief:** Tours Swift 6.4 changes with migration examples for availability checks, memberwise initializers, diagnostics, asynchronous cleanup, and cancellation shielding. Later pages cover XCTest interoperability, weighted progress reporting, and the unified Swift Build toolchain.
@@ -307,9 +310,48 @@ Third-party reading leads collected from NeKI sources. The links may be useful p
 
 ## Newsletter and related leads
 
-- [Active ReviewSE-0560Build configuration conditionals for target dependencies](https://github.com/apple/swift-evolution/blob/main/proposals/0560-swiftpm-build-configuration-conditional-target-dependencies.md) — SwiftLee Weekly · Issue 348 — Source repository · Topics: Swift · Swift Package Manager
-  **Published:** `2026-11-03T15:05:23.000Z`
+- [My Swift Package With 200~ Structs, NO Logics (YET) Took More than 5 (sometimes 10) Minutes To Build!](https://l.fatbobman.com/w0166-02) — Fatbobman’s Swift Weekly · Issue 166 — Article · Topics: Performance · Swift · Swift Package Manager
+  **Published:** `2026-12-14T12:02:00.956Z`
+  **NeKI brief:** Profiles a slow build in a package with many compiler-synthesized conformances, checks what the compilation batch labels actually identify, and compares one change to the synthesized coding path with the original build.
+- [Detecting a new day in a SwiftUI app](https://roland.leth.ro/blog/tech/detecting-a-new-day-in-a-swiftui-app) — SwiftUI Weekly · SwiftUI Weekly - Issue #245 — Article · Topics: Architecture · Swift · SwiftUI
+  **Published:** `2026-12-08T15:17:57.312Z`
+  **NeKI brief:** Recomputes the start of the current day on foreground entry and handles significant time changes. Useful when a suspended or background-launched app may miss a midnight notification.
+- [version 1.0 in 2016](https://blog.cocoapods.org/CocoaPods-1.0) — iOS Dev Weekly · Issue 779 — Article · Topics: Developer Career & Practice · Objective-C & Cocoa · Swift
+  **Published:** `4th December 2026`
+  **NeKI brief:** This release announcement introduces CocoaPods 1.0 and the maturation of dependency management for Apple-platform projects. It provides historical context for the workflows and compatibility expectations that shaped modern Swift and Objective-C package integration.
+- [[Pitch] Colocated Tests](https://forums.swift.org/t/pitch-colocated-tests/91282) — iOS Dev Weekly · Issue 779 — Article · Topics: Swift · Testing
+  **Published:** `4th December 2026`
+  **NeKI brief:** Proposes allowing SwiftPM tests beside the code they exercise. The forum discussion is evidence of a design under consideration, including questions about access to implementation details and target layout.
+- [FloconSwift](https://github.com/openflocon/FloconSwift) — Fatbobman’s Swift Weekly · Issue 164 — Source repository · Topics: Developer Tools · Swift · Swift Package Manager
+  **Published:** `2026-11-30T12:03:47.288Z`
+  **NeKI brief:** Documents the Swift SDK that connects a developer’s iOS or macOS app to Flocon’s desktop debugger. Lists supported platforms and diagnostic surfaces for Swift applications.
+- [🧹 Reclaim disk space with Plonge](https://github.com/mattt/plonge) — iOS CI Newsletter · Issue 98 — Source repository · Topics: AI Development · Developer Tools · Personal Essays
+  **Published:** `2026-11-25T00:00:00.000Z`
+  **NeKI brief:** Explains a developer-cache discovery and cleanup tool, including how it uses running-agent information when deciding which paths may still be in use.
+- [Returned For RevisionSE-0549Package Manager HTTP Proxy Configuration](https://github.com/apple/swift-evolution/blob/main/proposals/0549-swiftpm-proxy-configuration.md) — SwiftLee Weekly · Issue 351 — Source repository · Topics: Cross-Platform & Web · Developer Tools · Swift
+  **Published:** `2026-11-24T15:09:34.000Z`
+  **NeKI brief:** Proposes cross-platform HTTP and HTTPS proxy settings for SwiftPM’s built-in HTTP client. The design discusses precedence and bypass rules, with corporate networks and CI among its motivations.
+- [AcceptedSE-0560Build configuration conditionals for target dependencies](https://github.com/apple/swift-evolution/blob/main/proposals/0560-swiftpm-build-configuration-conditional-target-dependencies.md) — SwiftLee Weekly · Issue 351 — Source repository · Topics: Swift · Swift Package Manager
+  **Published:** `2026-11-24T15:09:34.000Z`
   **NeKI brief:** Proposes conditional SwiftPM target dependencies for debug and release configurations. Explains combining configuration, platform, and trait conditions while keeping dependency resolution unchanged and guarding source references separately when a target is omitted.
+- [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026?ref=ioscodereview.com) — iOS Code Review · Issue 94 — Article · Topics: Objective-C & Cocoa · Performance · Swift
+  **Published:** `2026-11-23T18:47:34.000Z`
+  **NeKI brief:** Reports the CocoaPods cutoff for new submissions and updates, then surveys Swift package migrations, build performance diagnostics and work on compilation caching. Includes links to the relevant proposals and ecosystem announcements.
+- [What’s new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026) — Those Who Swift · Issue 293 — Article · Topics: Objective-C & Cocoa · Performance · Swift
+  **Published:** `2026-11-18T21:45:32.263Z`
+  **NeKI brief:** Reports the CocoaPods cutoff for new submissions and updates, then surveys Swift package migrations, build performance diagnostics and work on compilation caching. Includes links to the relevant proposals and ecosystem announcements.
+- [Returned For RevisionSE-0542Package Manager Conditional Plugin](https://github.com/apple/swift-evolution/blob/main/proposals/0542-package-manager-conditional-plugin.md) — SwiftLee Weekly · Issue 350 — Source repository · Topics: AI Development · Developer Tools · Swift
+  **Published:** `2026-11-17T15:04:32.000Z`
+  **NeKI brief:** Proposes SwiftPM build-tool plugin conditions based on host platform, target platform, and package traits. Describes the difference from explicitly invoked command plugins.
+- [Active ReviewSE-0565SE-0565: Allow Deprecating Package Products](https://github.com/apple/swift-evolution/blob/main/proposals/0565-swiftpm-allow-deprecating-package-products.md) — SwiftLee Weekly · Issue 350 — Source repository · Topics: AI Development · Swift · Swift Package Manager
+  **Published:** `2026-11-17T15:04:32.000Z`
+  **NeKI brief:** Proposes deprecation metadata for Swift package products so tools can warn consumers before a library or executable is removed and point to alternatives.
+- [What’s new in Swift: November 2026 Edition](https://l.fatbobman.com/w0162-03) — Fatbobman’s Swift Weekly · Issue 162 — Article · Topics: Developer Community & Business · Objective-C & Cocoa · Swift
+  **Published:** `2026-11-16T12:01:24.364Z`
+  **NeKI brief:** Reports the CocoaPods cutoff for new submissions and updates, then surveys Swift package migrations, build performance diagnostics and work on compilation caching. Includes links to the relevant proposals and ecosystem announcements.
+- [Allowing Multiple Major Versions of a Package](https://l.fatbobman.com/w0161-01) — Fatbobman’s Swift Weekly · Issue 161 — Article · Topics: Swift · Swift Package Manager
+  **Published:** `2026-11-09T12:04:05.430Z`
+  **NeKI brief:** Proposes resolving more than one major version of a Swift package when disjoint requirements meet in a dependency graph. Discusses module aliasing, Swift-only scope for the initial design, and an opt-in implementation.
 - [open-source OnboardingKit](https://github.com/danielsaidi/OnboardingKit) — iOS Dev Weekly · Issue 774 — Source repository · Topics: Developer Community & Business · Developer Tools · Swift Package Manager
   **Published:** `30th October 2026`
   **NeKI brief:** Records the original OnboardingKit repository’s move to a commercial successor and its permanent public-archive status. Useful when identifying the maintenance boundary of older integrations and distinguishing the archived project from the actively developed SDK.
